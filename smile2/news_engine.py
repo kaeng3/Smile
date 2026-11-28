@@ -276,13 +276,40 @@ def anchored_editorial_event(title):
     return None
 
 
+def same_quantified_gap(title_a, title_b, codes_a, codes_b, numeric_a, numeric_b):
+    # Reports of a target can omit the gap percentage or abbreviate the country.
+    # Require the same company, market, measure and explicit time horizon.
+    if len(codes_a) != 1 or codes_a != codes_b:
+        return False
+    names = (("중국", "中"), ("미국", "美"), ("일본", "日"), ("유럽",), ("인도",), ("한국", "韓"))
+    regions_a, regions_b = (
+        {region[0] for region in names if any(alias in title for alias in region)}
+        for title in (title_a, title_b)
+    )
+    if len(regions_a) != 1 or regions_a != regions_b:
+        return False
+    gap = r"(원가|가격|비용|수익률)\s*(?:[\d.]+\s*%\s*)?(?:격차|차이)"
+    measure_a, measure_b = (re.search(gap, title) for title in (title_a, title_b))
+    if not measure_a or not measure_b or measure_a[1] != measure_b[1]:
+        return False
+    horizon = r"\d+\s*년\s*(?:이내|내|안|승부수)"
+    if not all(re.search(horizon, title) for title in (title_a, title_b)):
+        return False
+    if not any(unit == "년" for _, _, unit in numeric_a & numeric_b):
+        return False
+    if not (numeric_a <= numeric_b or numeric_b <= numeric_a):
+        return False
+    return not any(re.search(r"(?:격차|차이)\s*(?:확대|벌어|늘어)", title) for title in (title_a, title_b))
+
+
 def same_day_editorial(a, b):
     published_a = parse_time(a["published_at"])
     published_b = parse_time(b["published_at"])
     if not published_a or not published_b:
         return False
     same_day = published_a.date() == published_b.date()
-    if abs(published_a - published_b) > timedelta(hours=12 if same_day else 2):
+    elapsed = abs(published_a - published_b)
+    if elapsed > timedelta(hours=12):
         return False
     title_a, title_b = editorial_title(a), editorial_title(b)
     anchor_a, anchor_b = anchored_editorial_event(title_a), anchored_editorial_event(title_b)
@@ -319,7 +346,10 @@ def same_day_editorial(a, b):
     # candidate, counterparty or product that distinguishes the stories.
     tokens_a, tokens_b = normalize(title_a).split(), normalize(title_b).split()
     if len(tokens_a) >= 5 and sorted(tokens_a) == sorted(tokens_b):
-        return numeric_a == numeric_b
+        return numeric_a == numeric_b and (same_day or elapsed <= timedelta(hours=2))
+    if (published_a - timedelta(hours=8)).date() == (published_b - timedelta(hours=8)).date():
+        if same_quantified_gap(title_a, title_b, codes_a, codes_b, numeric_a, numeric_b):
+            return True
     if not same_day:
         return False
     edits = [op for op in SequenceMatcher(None, tokens_a, tokens_b, autojunk=False).get_opcodes()

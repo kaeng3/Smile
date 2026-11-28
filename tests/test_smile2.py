@@ -201,6 +201,22 @@ class NewsTests(unittest.TestCase):
                 for i, title in enumerate(titles)]
         self.assertEqual(build(rows)["event_count"], 1)
 
+    def test_quantified_target_rewrites_cross_midnight_without_merging_other_targets(self):
+        titles = [
+            ("장재훈 현대차그룹 부회장 “中 업체와 원가 30% 격차…3년 내 최대한 좁힐 것”", "27T17:17"),
+            ("[中광저우모터쇼] 장재훈 현대차그룹 부회장 “3년내 중국車업체와 원가 격차 줄일 것”", "27T15:44"),
+            ("장재훈 현대차 부회장 “중국과 원가 30% 차이…3년 내 최대한 좁힐 것”", "28T00:34"),
+            ("현대차그룹 부회장 “중국과 원가 30% 차이…3년내 격차 줄일 것”", "27T15:38"),
+            ("현대차그룹 부회장 “미국과 원가 30% 차이…3년내 격차 줄일 것”", "27T15:38"),
+            ("현대차그룹 부회장 “중국과 원가 40% 차이…3년내 격차 줄일 것”", "27T15:38"),
+        ]
+        rows = [row(title, f"https://example.org/{i}", published_at=f"2026-11-{time}:00+09:00",
+                    stocks=[["현대차", "005380"]]) for i, (title, time) in enumerate(titles)]
+        events = build(rows)["events"]
+        self.assertEqual(sorted(e["article_count"] for e in events), [1, 1, 4])
+        event = next(e for e in events if e["article_count"] == 4)
+        self.assertEqual({a["url"] for a in event["articles"]}, {r["url"] for r in rows[:4]})
+
     def test_url_dedup(self):
         r=build([row("기업 수주", "https://example.org/a?utm_source=x"),row("기업 수주","https://example.org/a")])
         self.assertEqual(r["unique_url_count"],1)
