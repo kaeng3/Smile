@@ -184,9 +184,22 @@ class NewsTests(unittest.TestCase):
              "[표] 거래소 외국인 순매수도 상위종목(27일)"),
         ]:
             with self.subTest(title=first):
-                rows = [row(title, f"https://example.org/{i}", published_at="2026-11-27T17:00:00+09:00")
-                        for i, title in enumerate((first, duplicate, distinct))]
+                times = ["2026-11-27T17:00:00+09:00"] * 3
+                if "뉴욕증시" in first:
+                    times = ["2026-11-27T23:43:00+09:00", "2026-11-28T00:04:00+09:00",
+                             "2026-11-28T00:10:00+09:00"]
+                rows = [row(title, f"https://example.org/{i}", published_at=published)
+                        for i, (title, published) in enumerate(zip((first, duplicate, distinct), times))]
                 self.assertEqual(sorted(e["article_count"] for e in build(rows)["events"]), [1, 2])
+
+    def test_same_property_name_and_sale_stage_match_different_leads(self):
+        titles = [
+            "DL이앤씨, 부산 ‘e편한세상 센텀 리버루체’ 이달 분양 예정",
+            "센텀·동래 생활권 품었다…'e편한세상 센텀 리버루체' 분양 예정",
+        ]
+        rows = [row(title, f"https://example.org/{i}", published_at="2026-11-27T17:00:00+09:00")
+                for i, title in enumerate(titles)]
+        self.assertEqual(build(rows)["event_count"], 1)
 
     def test_url_dedup(self):
         r=build([row("기업 수주", "https://example.org/a?utm_source=x"),row("기업 수주","https://example.org/a")])

@@ -279,14 +279,15 @@ def anchored_editorial_event(title):
 def same_day_editorial(a, b):
     published_a = parse_time(a["published_at"])
     published_b = parse_time(b["published_at"])
-    if not published_a or not published_b or published_a.date() != published_b.date():
+    if not published_a or not published_b:
         return False
-    if abs(published_a - published_b) > timedelta(hours=12):
+    same_day = published_a.date() == published_b.date()
+    if abs(published_a - published_b) > timedelta(hours=12 if same_day else 2):
         return False
     title_a, title_b = editorial_title(a), editorial_title(b)
     anchor_a, anchor_b = anchored_editorial_event(title_a), anchored_editorial_event(title_b)
     if anchor_a or anchor_b:
-        if anchor_a is None or anchor_a != anchor_b:
+        if not same_day or anchor_a is None or anchor_a != anchor_b:
             return False
         if anchor_a[0] == "buyback_execution":
             title_a = title_a.replace("두 배", "2배")
@@ -319,6 +320,8 @@ def same_day_editorial(a, b):
     tokens_a, tokens_b = normalize(title_a).split(), normalize(title_b).split()
     if len(tokens_a) >= 5 and sorted(tokens_a) == sorted(tokens_b):
         return numeric_a == numeric_b
+    if not same_day:
+        return False
     edits = [op for op in SequenceMatcher(None, tokens_a, tokens_b, autojunk=False).get_opcodes()
              if op[0] != "equal"]
     if len(edits) == 1:
@@ -333,6 +336,13 @@ def same_day_editorial(a, b):
     )
     if not numeric_compatible:
         return False
+    # A quoted name and matching action can survive a wholly rewritten lead.
+    quoted_action = r"[‘“'\"]([^’”'\"]+)[’”'\"]\s*(?:이달\s*)?(분양\s*예정)"
+    project_a, project_b = (re.search(quoted_action, title) for title in (title_a, title_b))
+    if project_a and project_b:
+        name_a, name_b = (title_characters(project[1]) for project in (project_a, project_b))
+        if len(name_a) >= 8 and name_a == name_b:
+            return True
     if title_character_overlap(title_characters(title_a), title_characters(title_b)):
         return True
     if numeric_a != numeric_b:
