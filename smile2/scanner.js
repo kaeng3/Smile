@@ -9,7 +9,7 @@
 
     function json(file) {
         if (!pending.has(file)) {
-            pending.set(file, fetch('../' + file).then(response => {
+            pending.set(file, fetch(file.startsWith('./') ? file : '../' + file).then(response => {
                 if (!response.ok) throw new Error(String(response.status));
                 return response.json();
             }));
@@ -101,7 +101,7 @@
 
     const strategies = [['v2', '양음양 v2전략', '김일청의_양음양기법_v2전략_'],
         ['podosi', '포도시 차트', '김일청의_포도시차트_'],
-        ['b500m', '500억/150억 기준봉', '이동평균선과_500억봉_및_150억봉_분석보고서_']];
+        ['b500m', '500억/150억 기준봉', '이동평균선과_500억봉_및_150억봉_분석보고서_'], ['beta', '이일홍 후보 찾기 β']];
 
     async function scans() {
         const history = await json('scan_history.json');
@@ -112,8 +112,10 @@
         }
         let day = dates[0];
         let strategy = strategies[0][0];
+        let beta;
+        let betaGroup;
         function choices(label, options, change) {
-            add(panel, 'h3', label, 'scan-label');
+            const title = add(panel, 'h3', label, 'scan-label');
             const group = add(panel, 'div', null, 'scan-choices');
             group.setAttribute('role', 'group');
             group.setAttribute('aria-label', label);
@@ -128,15 +130,35 @@
                     render();
                 });
             }
+            return [title, group];
         }
-        choices('최근 5거래일', dates.map(value => [value, date(value)]), value => { day = value; });
-        choices('실전 전략', strategies, value => { strategy = value; });
+        const dateChoices = choices('최근 5거래일', dates.map(value => [value, date(value)]), value => { day = value; });
+        choices('실전 전략', strategies, value => {
+            strategy = value;
+            if (strategy === 'beta' && !beta) {
+                json('candidate-beta-daily.json').catch(() => json('./candidate-beta.json')).then(data => {
+                    beta = data;
+                    betaGroup = data.groups.find(([name]) => name === '이일홍 후보')?.[0] || data.groups[0][0];
+                    if (strategy === 'beta') render();
+                }, () => {
+                    pending.delete('candidate-beta-daily.json');
+                    pending.delete('./candidate-beta.json');
+                    if (strategy === 'beta') output.textContent = '조회 기록을 불러오지 못했습니다. 탭을 다시 선택해 주세요.';
+                });
+            }
+        });
         const controls = add(panel, 'div', null, 'controls scan-search');
         const query = add(add(controls, 'label', '종목명 또는 코드'), 'input');
         query.type = 'search';
         const output = add(panel, 'div');
         function render() {
             output.replaceChildren();
+            for (const control of dateChoices) control.style.display = strategy === 'beta' ? 'none' : '';
+            if (strategy === 'beta') {
+                if (beta) renderBeta();
+                else add(output, 'p', '조회 기록을 불러오는 중입니다.', 'small');
+                return;
+            }
             const all = history[day]?.[strategy] || [];
             const results = all.filter(item => normalize(item.name + ' ' + item.code).includes(normalize(query.value)));
             const [, label, prefix] = strategies.find(([key]) => key === strategy);
@@ -168,6 +190,42 @@
                 }
                 if (item.comment || item.result_desc) add(row, 'p', item.comment || item.result_desc, 'scan-comment');
                 stock(row, item.code, item.name, '종목 상세');
+            }
+        }
+        function renderBeta() {
+            const section = add(output, 'section');
+            section.id = 'chat-stocks';
+            add(section, 'h3', (beta.examined ? '이일홍 자동 스캔 · ' : '이일홍 채팅방 조회 기록 · ') + beta.day);
+            if (beta.examined) add(section, 'p', beta.examined.toLocaleString('ko-KR') + '종목 검사 · 정규장 일봉 기준', 'small');
+            const fields = add(section, 'div', null, 'scan-choices');
+            fields.setAttribute('role', 'group');
+            fields.setAttribute('aria-label', '조회 분류');
+            for (const [name, stocks] of beta.groups) {
+                const button = add(fields, 'button', name + ' (' + stocks.length + ')');
+                button.type = 'button';
+                button.setAttribute('aria-pressed', String(name === betaGroup));
+                button.addEventListener('click', () => {
+                    betaGroup = name;
+                    render();
+                    output.querySelector('[aria-pressed="true"]').focus();
+                });
+            }
+            const [, stocks] = beta.groups.find(([name]) => name === betaGroup);
+            const matches = stocks.filter(([code, name]) => normalize(name + ' ' + code).includes(normalize(query.value)));
+            add(section, 'p', matches.length ? matches.length + '종목 · 종목을 펼치면 일봉을 그립니다.' : '검색 결과가 없습니다.', 'small');
+            const grid = add(section, 'div', null, 'scan-grid');
+            for (const [code, name, pattern] of matches) {
+                const card = add(grid, 'details', null, 'event scan-card');
+                add(card, 'summary', name + ' · ' + code);
+                if (pattern) add(card, 'p', pattern.state, 'small');
+                const chart = add(card, 'div');
+                stock(card, code, name, '종목 상세 및 과거 재료');
+                card.addEventListener('toggle', () => {
+                    if (!card.open || chart.hasChildNodes()) return;
+                    const records = beta.bars[code];
+                    if (records?.length) candleChart(chart, records, pattern || {});
+                    else add(chart, 'p', '기준일 일봉 자료가 없습니다.', 'small');
+                });
             }
         }
         query.addEventListener('input', render);
@@ -345,30 +403,9 @@
         });
     }
 
-    function showChatStocks() {
-        const groups = [
-            ['윗꼬리 양봉 후 거감음봉', [['282720', '금양그린파워'], ['004540', '깨끗한나라']]],
-            ['장대양봉 후 거감음봉', [['250030', '진코스텍'], ['406820', '뷰티스킨'], ['417010', '나노팀']]],
-            ['이일홍 후보', [['048410', '현대바이오'], ['050890', '쏠리드'], ['174900', '앱클론'], ['298380', '에이비엘바이오'], ['340450', '지씨지놈'], ['039490', '키움증권'], ['005940', 'NH투자증권'], ['140410', '메지온']]],
-            ['조정 후 회복', [['277810', '레인보우로보틱스'], ['108490', '로보티즈'], ['457190', '이수스페셜티케미컬'], ['319400', '현대무벡스'], ['125490', '한라캐스트'], ['290550', '디케이티'], ['491000', '리브스메드']]],
-            ['기존 추적·별도 조회', [['060720', 'KH바텍'], ['192820', '코스맥스'], ['218410', 'RFHIC'], ['476830', '알지노믹스'], ['448900', '한국피아이엠'], ['264850', '이랜시스'], ['078590', '휴림에이텍']]]
-        ];
-        const section = document.createElement('details');
-        section.id = 'chat-stocks';
-        section.className = 'event';
-        panel.before(section);
-        add(section, 'summary', '이일홍 채팅방 조회 종목 · 2026-11-27');
-        for (const [label, stocks] of groups) {
-            add(section, 'h3', label);
-            const list = add(section, 'ul');
-            for (const [code, name] of stocks) stock(add(list, 'li'), code, name, name + ' · ' + code);
-        }
-    }
-
     const pages = {'themes.html': themes, 'candidates.html': scans, 'history.html': history};
     const run = pages[location.pathname.split('/').pop()];
     if (!panel || !run) return;
-    if (run === scans) showChatStocks();
     const status = panel.querySelector('[role=status]');
     run().then(() => status.remove(), () => {
         status.textContent = '기존 스캐너 자료를 불러오지 못했습니다.';

@@ -31,18 +31,19 @@ class Rules:
             or self.near_breakout_pct<0 or self.ma5_distance_pct<0):
             raise ValueError("Invalid rules")
 
-def bars(records):
+def bars(records,*,require_value=True):
     if not isinstance(records,list):
         raise ValueError("Expected records list")
     out=[]
     for r in records:
         d=date.fromisoformat(r["day"]).isoformat()
-        x={k:float(r[k]) for k in ("open","high","low","close","volume","value")}
-        if not all(isfinite(v) for v in x.values()):
+        x={k:float(r[k]) for k in ("open","high","low","close","volume")}
+        value=float(r["value"]) if require_value or r.get("value") is not None else None
+        if not all(isfinite(v) for v in x.values()) or (value is not None and not isfinite(value)):
             raise ValueError("Non-finite bar")
-        if not 0<x["low"]<=min(x["open"],x["close"])<=max(x["open"],x["close"])<=x["high"] or min(x["volume"],x["value"])<0:
+        if not 0<x["low"]<=min(x["open"],x["close"])<=max(x["open"],x["close"])<=x["high"] or x["volume"]<0 or (value is not None and value<0):
             raise ValueError("Invalid OHLCV/value")
-        out.append({"day":d,**x})
+        out.append({"day":d,**x,"value":value})
     out.sort(key=lambda r:r["day"])
     if len({r["day"] for r in out})!=len(out):
         raise ValueError("Duplicate trading date")
@@ -89,8 +90,8 @@ def strong(b,i,r):
     m=metrics(b,i)
     return m["body_pct"]>=r.body_pct and m["volume_ratio_prev"] is not None and m["volume_ratio_prev"]>=r.volume_ratio_min
 
-def scan(records,r,extensions=None):
-    b=bars(records)
+def scan(records,r,extensions=None,*,require_value=True):
+    b=bars(records,require_value=require_value)
     if len(b)<2:
         return []
     i=len(b)-1
