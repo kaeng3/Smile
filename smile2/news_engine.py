@@ -6,6 +6,7 @@ import re
 import unicodedata
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from .contract_identity import contract_identity, compatible_contract
@@ -112,9 +113,63 @@ def privacy_incident(title):
     size=re.search(r"(\d[\d,]*)\s*명",title)
     return name,int(size[1].replace(",","")) if size else None
 
+US_MARKET = r"(?:뉴욕\s*증시|미국\s*증시|미\s*증시|美\s*증시)"
+NASDAQ_MOVE = re.compile(
+    r"나스닥(?:\s*종합(?:지수)?|\s*지수)?(?:은|이)?\s*([+-]?\d+(?:\.\d+)?)\s*%"
+    r"\s*(상승|급등|반등|강세|올라|↑|하락|급락|약세|내려|↓)"
+)
+
+
+def us_market_move(article):
+    title = unicodedata.normalize("NFKC", article["title"])
+    title = re.sub(r"^\[(?:속보|종합|단독|해외시황)\]\s*", "", title)
+    market = re.match(rf"^(?:\[{US_MARKET}\]|{US_MARKET})", title)
+    if not market:
+        # Some publishers put the market label at the end of the recap.
+        market = re.search(rf"\[(?:{US_MARKET}|뉴욕\s*마감)\]\s*$", title)
+        if not market:
+            return None
+    move = NASDAQ_MOVE.search(title)
+    if not move:
+        return None
+    subject_start = market.end() if market.start() == 0 else 0
+    subject = title[subject_start:move.start()]
+    if not re.search(r"(?i)\bai\b|기술주|반도체주|일제히|3대\s*지수|상승세|하락세", subject):
+        return None
+    if re.search(r"\d\s*%", subject):
+        return None
+    published = parse_time(article["published_at"])
+    # 18:00 KST is before either US cash-market open and after Korean
+    # morning coverage of the previous US session.
+    session = (published - timedelta(hours=18)).date() if published else None
+    if re.search(r"장중|개장|출발|선물|시간\s*외|프리마켓|애프터마켓|전망|예상|지난주|지난달", title):
+        return session, None
+    number, word = move.groups()
+    direction = -1 if word in ("하락", "급락", "약세", "내려", "↓") else 1
+    if number.startswith("-" if direction > 0 else "+"):
+        return session, None
+    return session, (direction, abs(Decimal(number)))
+
+
 def similar(a,b):
     if abs((clock(a)-clock(b)).total_seconds())>48*3600:
         return False
+    market_a, market_b = us_market_move(a), us_market_move(b)
+    if market_a or market_b:
+        if not market_a or not market_b or not market_a[0] or market_a[0] != market_b[0]:
+            return False
+        if market_a[1] is not None and market_b[1] is not None:
+            direction_a, rate_a = market_a[1]
+            direction_b, rate_b = market_b[1]
+            coarse, precise = sorted((rate_a, rate_b), key=lambda rate: -rate.as_tuple().exponent)
+            # Match 2.3 with 2.31 while keeping conflicting hundredths apart.
+            return direction_a == direction_b and (
+                coarse == precise or (
+                    coarse.as_tuple().exponent == -1 and precise.as_tuple().exponent == -2
+                    and precise.quantize(coarse, rounding=ROUND_HALF_UP) == coarse
+                )
+            )
+        return market_a == market_b and a["title"] == b["title"]
     if compatible_contract(a,b):
         return True
     pa,pb=privacy_incident(a["title"]),privacy_incident(b["title"])
@@ -190,7 +245,7 @@ def build(rows):
                        "stocks":stocks,
                        "themes":sorted({t for a in articles for t in a["themes"]}),
                        "articles":articles,"status":"candidate_not_verified"})
-    return {"schema":1,"method":"conservative_title_clustering_v2_contract_anchor",
+    return {"schema":1,"method":"conservative_title_clustering_v3_us_market_session",
             "input_count":len(rows),"accepted_count":len(prepared),
             "unique_url_count":len(by_url),"event_count":len(result),
             "missing_published_at":sum(a["published_at"] is None for a in prepared),
