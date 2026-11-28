@@ -5,6 +5,7 @@ import json
 import re
 import unicodedata
 from collections import defaultdict
+from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, ROUND_HALF_UP
 from html import unescape
@@ -164,6 +165,23 @@ def editorial_title(article):
     return re.sub(r"\s*\((?:종합|종합2보)\)\s*$", "", title)
 
 
+KOREAN_COUNT = re.compile(
+    r"(?<![\d.])(?:(\d+(?:\.\d+)?)\s*만\s*)?"
+    r"(?:(\d+)\s*천\s*)?(\d[\d,]*\s*)?(?=명|건|개|주)"
+)
+
+
+def normalize_title_counts(title):
+    def count(match):
+        ten_thousands, thousands, rest = match.groups()
+        if not (ten_thousands or thousands or rest):
+            return match[0]
+        value = (Decimal(ten_thousands or "0") * 10000 + int(thousands or "0") * 1000
+                 + int((rest or "0").strip().replace(",", "")))
+        return format(value.normalize(), "f")
+    return KOREAN_COUNT.sub(count, title)
+
+
 def headline_numbers(title):
     return sorted(
         (sign, Decimal(number.replace(",", "")), unit)
@@ -171,6 +189,71 @@ def headline_numbers(title):
             r"([+-]?)(\d[\d,]*(?:\.\d+)?)\s*(%|조|억|만|원|달러|명|건|주|일|년|배)?", title
         )
     )
+
+
+TITLE_CONFLICT = re.compile(
+    r"반대|찬성|반박|부인|해명|거부|확정|종결|기각|인용|유죄|무죄|상고|항소|파기|취소|정정|"
+    r"위험|감축|축소|확대|의혹|가능성|미확정|불발|중단|보류|실패|철회|승인|검토|예정|"
+    r"첫\s*발표|최초\s*발표|과징금|손해배상|재발\s*방지|복구\s*완료|사실무근|유출\s*없|침해\s*없"
+)
+
+
+def title_characters(title):
+    return "".join(normalize(normalize_title_counts(title)).split())
+
+
+def title_character_overlap(a, b):
+    # Keep shared strings, rather than counting the same syllable repeated in
+    # unrelated positions. Require both a substantial overlap and a shared phrase.
+    grams_a = {a[i:i+2] for i in range(len(a) - 1)}
+    grams_b = {b[i:i+2] for i in range(len(b) - 1)}
+    common = len(grams_a & grams_b)
+    if common < 14 or common / min(len(grams_a), len(grams_b)) < 0.64:
+        return False
+    return SequenceMatcher(None, a, b, autojunk=False).find_longest_match().size >= 8
+
+
+def same_subject_with_shared_count(title_a, title_b, numbers_a, numbers_b):
+    # A headline may omit a secondary count or express a total in rounded
+    # form. Only explicit rounded person/item counts can match a nearby total.
+    counted_units = {"명", "건", "개", "주"}
+    counts_a = {n for n in numbers_a if n[2] in counted_units}
+    counts_b = {n for n in numbers_b if n[2] in counted_units}
+    if not counts_a or not counts_b or numbers_a - counts_a != numbers_b - counts_b:
+        return False
+
+    def coarse(title):
+        source = re.findall(r"\d+\.\d+\s*만\s*(?:명|건|개|주)|(?:\d+만\s*)?\d[\d,]*\s*(?:명|건|개|주)(?=\s*넘)", title)
+        return {n for fragment in source for n in headline_numbers(normalize_title_counts(fragment))}
+
+    coarse_a, coarse_b = coarse(title_a), coarse(title_b)
+    matches = [
+        (a, b) for a in counts_a for b in counts_b
+        if a == b or (a[0] == b[0] and a[2] == b[2] and (
+            (a in coarse_a and a[1] % 1000 == 0 and 0 <= b[1] - a[1] < 500)
+            or (b in coarse_b and b[1] % 1000 == 0 and 0 <= a[1] - b[1] < 500)
+        ))
+    ]
+    # Both titles can omit counts, but conflicting unmatched counts on both
+    # sides indicate separate reports.
+    if not matches or ({a for a, _ in matches} != counts_a and {b for _, b in matches} != counts_b):
+        return False
+
+    def subject_and_words(title):
+        title = re.sub(r"^(?:\[[^\]]+\]|['\"][^'\"]+['\"])\s*", "", title)
+        subject = re.match(r"([0-9a-zA-Z가-힣]{3,})(?=[,\s])", title)
+        if not subject:
+            return "", "", set()
+        letters = re.sub(r"[^a-z가-힣]", "", title[subject.end():].casefold())
+        return subject[1].casefold(), letters, {letters[i:i+2] for i in range(len(letters) - 1)}
+
+    subject_a, letters_a, words_a = subject_and_words(title_a)
+    subject_b, letters_b, words_b = subject_and_words(title_b)
+    common = len(words_a & words_b)
+    if not subject_a or subject_a != subject_b or common < 4:
+        return False
+    return (common / min(len(words_a), len(words_b)) >= 0.26
+            and SequenceMatcher(None, letters_a, letters_b, autojunk=False).find_longest_match().size >= 4)
 
 
 def anchored_editorial_event(title):
@@ -215,13 +298,39 @@ def same_day_editorial(a, b):
         title = re.sub(r"(?<=[a-zA-Z])(?=[가-힣])", " ", title)
         return tokens(re.sub(r"(\d+\s*명)(?:으)?로\b", r"\1", title))
 
-    if headline_numbers(title_a) != headline_numbers(title_b):
-        return False
+    numeric_a, numeric_b = (set(headline_numbers(normalize_title_counts(title))) for title in (title_a, title_b))
     if stage(title_a) != stage(title_b):
         return False
     # Preserve opposite assertions even when the rest of the headline is identical.
-    conflict = r"반대|찬성|반박|부인|해명|거부|확정|종결|기각|인용|유죄|무죄|상고|항소|파기|취소|정정|위험|감축|축소|확대|의혹|가능성|미확정|불발|중단|보류|실패"
-    if set(re.findall(conflict, title_a)) != set(re.findall(conflict, title_b)):
+    if set(TITLE_CONFLICT.findall(title_a)) != set(TITLE_CONFLICT.findall(title_b)):
+        return False
+    codes_a, codes_b = ({stock[1] for stock in article["stocks"]} for article in (a, b))
+    if codes_a and codes_b and not codes_a & codes_b:
+        return False
+    named_lead = r"^([0-9A-Za-z가-힣]{3,})\s*,"
+    lead_a, lead_b = (re.match(named_lead, title) for title in (title_a, title_b))
+    if lead_a and lead_b and lead_a[1].casefold() != lead_b[1].casefold() and not codes_a & codes_b:
+        return False
+    # A single replacement inside an otherwise identical title can be the
+    # candidate, counterparty or product that distinguishes the stories.
+    tokens_a, tokens_b = normalize(title_a).split(), normalize(title_b).split()
+    edits = [op for op in SequenceMatcher(None, tokens_a, tokens_b, autojunk=False).get_opcodes()
+             if op[0] != "equal"]
+    if len(edits) == 1:
+        op, i, end_i, j, end_j = edits[0]
+        if op == "replace" and i > 0 and end_i < len(tokens_a) and end_i-i == end_j-j == 1:
+            if re.fullmatch(r"[가-힣]{2,5}", tokens_a[i]) and re.fullmatch(r"[가-힣]{2,5}", tokens_b[j]):
+                return False
+    if same_subject_with_shared_count(title_a, title_b, numeric_a, numeric_b):
+        return True
+    numeric_compatible = numeric_a == numeric_b or (
+        numeric_a and numeric_b and (numeric_a <= numeric_b or numeric_b <= numeric_a)
+    )
+    if not numeric_compatible:
+        return False
+    if title_character_overlap(title_characters(title_a), title_characters(title_b)):
+        return True
+    if numeric_a != numeric_b:
         return False
     ta, tb = words(title_a), words(title_b)
     common = ta & tb
@@ -313,12 +422,18 @@ def build(rows):
     groups, by_url, index = [], {}, defaultdict(set)
     contract_index=defaultdict(set)
     title_index=defaultdict(set)
+    phrase_index=defaultdict(set)
     for a in prepared:
         if a["url"] in by_url:
             continue
         ts = tokens(a["title"])
         candidates = set().union(*(index[t] for t in ts)) if ts else set()
-        title_key=normalize(editorial_title(a))
+        title = editorial_title(a)
+        letters = title_characters(title)
+        phrases = {letters[i:i+8] for i in range(len(letters) - 7)}
+        for phrase in phrases:
+            candidates.update(phrase_index.get(phrase, ()))
+        title_key=normalize(title)
         if title_key:candidates.update(title_index[title_key])
         key=contract_identity(a)
         if key:candidates.update(contract_index[key])
@@ -331,6 +446,8 @@ def build(rows):
         by_url[a["url"]] = g
         if key:contract_index[key].add(g)
         if title_key:title_index[title_key].add(g)
+        for phrase in phrases:
+            phrase_index[phrase].add(g)
         for t in ts:
             index[t].add(g)
     result=[]
@@ -344,7 +461,7 @@ def build(rows):
                        "stocks":stocks,
                        "themes":sorted({t for a in articles for t in a["themes"]}),
                        "articles":articles,"status":"candidate_not_verified"})
-    return {"schema":1,"method":"conservative_title_clustering_v4_cross_category",
+    return {"schema":1,"method":"conservative_title_clustering_v5_shared_title_text",
             "input_count":len(rows),"accepted_count":len(prepared),
             "unique_url_count":len(by_url),"event_count":len(result),
             "missing_published_at":sum(a["published_at"] is None for a in prepared),

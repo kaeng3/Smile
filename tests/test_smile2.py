@@ -127,6 +127,50 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(result["event_count"], 1)
         self.assertEqual({a["url"] for a in result["events"][0]["articles"]}, {r["url"] for r in rows})
 
+    def test_shared_title_text_clusters_samsung_securities_reports(self):
+        from smile2.taxonomy import group
+
+        titles = [
+            "삼성증권, 개인정보 유출 3927명 추가 확인… 피해 고객 1.2만명",
+            "삼성증권, 개인정보 유출 3927명 추가 확인…해킹 피해 1만2000명 넘어",
+            "삼성증권, 고객정보 유출 3천927명 추가 확인…총 1만2천168명",
+            "삼성증권, VOC 해킹으로 총 1만2168명 개인정보 유출",
+            "삼성증권 고객정보 유출 총 1만 2168명…정밀검증 후 추가 확인",
+            "삼성증권, 고객정보 유출 3927명 추가 확인…총 1만2168명",
+            "'해킹 피해' 삼성증권, 추가 정보유출 확인…총 1만2168명",
+        ]
+        reports = [
+            row(title, f"https://example.org/{i}", cat=category, published_at="2026-11-27T17:00:00+09:00")
+            for i, (title, category) in enumerate(zip(titles, ["기술", "금융", "기타", "기술", "기타", "주요공시", "기술"]))
+        ]
+        variants = [
+            ("삼성증권, VOC 해킹으로 총 8241명 개인정보 유출", "2026-11-27T17:00:00+09:00"),
+            ("미래증권, VOC 해킹으로 총 1만2168명 개인정보 유출", "2026-11-27T17:00:00+09:00"),
+            ("삼성증권, VOC 해킹으로 총 1만2168명 개인정보 유출 손해배상", "2026-11-27T17:00:00+09:00"),
+            ("삼성증권, VOC 해킹으로 총 1만2168명 개인정보 유출 확인", "2026-11-28T17:00:00+09:00"),
+        ]
+        for title, day in variants:
+            with self.subTest(title=title, day=day):
+                other = row(title, "https://example.org/other", published_at=day)
+                events = build(reports + [other])["events"]
+                self.assertEqual(sorted(e["article_count"] for e in events), [1, 7])
+                sections = group(events)
+                tech = next(section for section in sections if section["id"] == "tech")
+                merged = next(e for e in tech["events"] if e["article_count"] == len(reports))
+                self.assertEqual({a["url"] for a in merged["articles"]}, {r["url"] for r in reports})
+
+    def test_shared_title_characters_work_when_words_have_different_spacing(self):
+        titles = [
+            "한빛시, 공공 어린이 재활센터 착공식 개최…주민 참석",
+            "한빛시, 공공어린이재활센터 착공식 개최",
+            "다온시, 공공 어린이 재활센터 착공식 개최…주민 참석",
+        ]
+        rows = [
+            row(title, f"https://example.org/{i}", published_at="2026-11-27T17:00:00+09:00")
+            for i, title in enumerate(titles)
+        ]
+        self.assertEqual(sorted(e["article_count"] for e in build(rows)["events"]), [1, 2])
+
     def test_url_dedup(self):
         r=build([row("기업 수주", "https://example.org/a?utm_source=x"),row("기업 수주","https://example.org/a")])
         self.assertEqual(r["unique_url_count"],1)
