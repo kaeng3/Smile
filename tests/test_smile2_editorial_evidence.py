@@ -1,4 +1,5 @@
 import unittest
+from smile2.material_stage import material_stage
 from smile2.editorial_evidence import evidence_review,official_link,annotate_sections,annotate_event
 class EditorialEvidenceTests(unittest.TestCase):
     def article(self,**kw):
@@ -46,5 +47,21 @@ class EditorialEvidenceTests(unittest.TestCase):
         self.assertEqual(themes["반도체"], [{"terms": ["반도체", "hbm"], "url": other["url"]}])
         self.assertEqual({source["url"] for source in themes["AI"]}, {lead["url"], other["url"]})
         self.assertEqual(e["articles"], [lead, other])
+
+    def test_themes_describe_subject_and_material_describes_what_happened(self):
+        events = [
+            ("삼성SDI, ESS 정부계약 63% 수주", "contract", {"에너지저장장치"}),
+            ("삼성증권, 해킹으로 개인정보 유출", "security_incident", {"사이버보안"}),
+            ("유럽 항공사, 고유가에 운항 중단", "disruption", {"항공 운송", "유가·원유"}),
+            ("경남제약, 40억원 유상증자", "financing", set()),
+        ]
+        for headline, material, themes in events:
+            with self.subTest(headline=headline):
+                article = {**self.article(), "title": headline}
+                e = annotate_event({"headline": headline, "articles": [article]})
+                self.assertIn(material, {signal["id"] for signal in material_stage(e)["signals"]})
+                self.assertEqual({theme["label"] for theme in e["theme_evidence"]}, themes)
+                self.assertEqual({source["url"] for theme in e["theme_evidence"] for source in theme["sources"]},
+                                 {article["url"]} if themes else set())
 
 if __name__=="__main__":unittest.main()
