@@ -25,8 +25,8 @@ def evidence_review(e):
     c=e.get("classification") or classify(e["headline"],e.get("category",""))
     m=e.get("material_stage") or material_stage(e)
     keys={s["id"] for s in m["signals"]}
-    caution=bool(keys & {"denial","negative","risk"} or m["mixed_stage_cues"])
-    material=bool(keys & {"contract","approval","completed","application","clinical","preliminary","rumor","plan"})
+    caution=bool(keys & {"denial","negative","risk","disruption","closure","security_incident"} or m["mixed_stage_cues"])
+    material=bool(keys & {"contract","approval","completed","application","clinical","preliminary","rumor","plan","certification","launch","financing","buyback"})
     reasons=[]
     if caution:reasons.append("caution")
     if official:reasons.append("official_link")
@@ -50,6 +50,7 @@ TITLE_THEMES = {
     "반도체": ("반도체", "hbm", "dram", "낸드", "파운드리", "웨이퍼", "ai칩", "gpu"),
     "디스플레이": ("디스플레이", "oled"),
     "이차전지": ("이차전지", "2차전지", "배터리", "전고체", "양극재", "음극재"),
+    "에너지저장장치": ("에너지저장장치", "에너지 저장 장치", "ess"),
     "자동차": ("자동차", "전기차", "자율주행", "완성차"),
     "전력·원전": ("전력망", "변압기", "원전", "원자력발전"),
     "재생에너지": ("태양광", "해상풍력", "재생에너지"),
@@ -58,8 +59,13 @@ TITLE_THEMES = {
     "가상자산": ("비트코인", "이더리움", "가상자산", "암호화폐"),
     "스테이블코인": ("스테이블코인",),
     "토큰증권": ("토큰증권", "sto"),
-    "사이버보안": ("사이버보안", "해킹", "개인정보 유출", "고객정보 유출"),
-    "우주·항공": ("인공위성", "우주항공", "우주발사체", "항공기"),
+    "사이버보안": ("사이버보안", "사이버 공격", "해킹", "개인정보 유출", "고객정보 유출", "회원정보 유출"),
+    "항공 운송": ("항공사", "운항 중단", "항공편", "저비용항공", "lcc"),
+    "유가·원유": ("고유가", "국제유가", "국제 유가", "원유", "기름값"),
+    "금리·통화정책": ("기준금리", "금리 인상", "금리 인하", "통화정책"),
+    "건설·부동산": ("재개발", "재건축", "아파트 분양", "분양 예정", "주택시장", "부동산"),
+    "소비·유통": ("화장품", "면세점", "백화점", "편의점", "홈쇼핑"),
+    "우주·항공": ("인공위성", "우주항공", "스페이스x", "우주발사체", "항공기"),
     "국방·방산": ("국방", "방산", "전투기", "군수지원선"),
 }
 
