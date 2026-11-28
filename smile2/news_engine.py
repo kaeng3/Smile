@@ -298,6 +298,9 @@ def same_day_editorial(a, b):
         title = re.sub(r"(?<=[a-zA-Z])(?=[가-힣])", " ", title)
         return tokens(re.sub(r"(\d+\s*명)(?:으)?로\b", r"\1", title))
 
+    # Equivalent wording for a scheduled sale, distinct from an opened sale.
+    title_a = re.sub(r"(분양)\s*예고", r"\1 예정", title_a)
+    title_b = re.sub(r"(분양)\s*예고", r"\1 예정", title_b)
     numeric_a, numeric_b = (set(headline_numbers(normalize_title_counts(title))) for title in (title_a, title_b))
     if stage(title_a) != stage(title_b):
         return False
@@ -314,6 +317,8 @@ def same_day_editorial(a, b):
     # A single replacement inside an otherwise identical title can be the
     # candidate, counterparty or product that distinguishes the stories.
     tokens_a, tokens_b = normalize(title_a).split(), normalize(title_b).split()
+    if len(tokens_a) >= 5 and sorted(tokens_a) == sorted(tokens_b):
+        return numeric_a == numeric_b
     edits = [op for op in SequenceMatcher(None, tokens_a, tokens_b, autojunk=False).get_opcodes()
              if op[0] != "equal"]
     if len(edits) == 1:

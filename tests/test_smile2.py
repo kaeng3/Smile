@@ -171,6 +171,23 @@ class NewsTests(unittest.TestCase):
         ]
         self.assertEqual(sorted(e["article_count"] for e in build(rows)["events"]), [1, 2])
 
+    def test_reordered_market_and_scheduled_property_headlines(self):
+        for first, duplicate, distinct in [
+            ("뉴욕증시, AI 관련주 반등에 상승 출발",
+             "AI 관련주 반등에…뉴욕증시 상승 출발",
+             "AI 관련주 반등에…뉴욕증시 상승 마감"),
+            ("DL이앤씨, 부산 ‘e편한세상 센텀 리버루체’ 이달 분양 예정",
+             "DL이앤씨, 부산서 'e편한세상 센텀 리버루체' 분양 예고",
+             "DL이앤씨, 부산서 'e편한세상 센텀 리버루체' 분양 취소"),
+            ("[표] 거래소 기관 순매수도 상위종목(27일)",
+             "[표] 거래소 기관 순매수도 상위종목 (27일)",
+             "[표] 거래소 외국인 순매수도 상위종목(27일)"),
+        ]:
+            with self.subTest(title=first):
+                rows = [row(title, f"https://example.org/{i}", published_at="2026-11-27T17:00:00+09:00")
+                        for i, title in enumerate((first, duplicate, distinct))]
+                self.assertEqual(sorted(e["article_count"] for e in build(rows)["events"]), [1, 2])
+
     def test_url_dedup(self):
         r=build([row("기업 수주", "https://example.org/a?utm_source=x"),row("기업 수주","https://example.org/a")])
         self.assertEqual(r["unique_url_count"],1)
