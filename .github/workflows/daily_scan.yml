@@ -70,9 +70,15 @@ jobs:
       - name: Run regression tests
         run: python -m unittest discover -s tests -v
 
+      - name: Resolve scanner session
+        id: session
+        run: echo "date=$(python cloud_scanner/trading_day.py)" >> "$GITHUB_OUTPUT"
+
       - name: Run Cloud Stock Scan
         id: scan
+        if: steps.session.outputs.date != 'SKIP'
         env:
+          SCAN_DATE: ${{ steps.session.outputs.date }}
           GEMINI_API_KEY: ${{ secrets.SMILE }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
@@ -85,6 +91,14 @@ jobs:
         with:
           path: cloud_scanner/stock_ohlcv_cache.db
           key: stock-db-${{ env.TODAY }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Build daily candidate charts
+        if: steps.scan.outcome == 'success'
+        env:
+          SCAN_DATE: ${{ steps.session.outputs.date }}
+        run: |
+          python -m smile2.daily_candidates --as-of "${SCAN_DATE:0:4}-${SCAN_DATE:4:2}-${SCAN_DATE:6:2}" \
+            --db cloud_scanner/stock_ohlcv_cache.db --prices latest_prices.json --output candidate-beta-daily.json
 
       - name: Upload scan failure log
         if: failure()
