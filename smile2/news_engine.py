@@ -7,6 +7,7 @@ import unicodedata
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, ROUND_HALF_UP
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from .contract_identity import contract_identity, compatible_contract
@@ -99,7 +100,7 @@ def signature(text):
     return re.findall(r"[+-]?\d[\d,.]*(?:%|억원|억|조원|조|만|원|달러)?",text)
 
 def stage(text):
-    return {x for x in ("검토","추진","신청","승인","허가","부인","철회","취소","완료","중단","예정","반려","체결","증가","감소","상승","하락","흑자전환","적자전환") if x in text}
+    return {x for x in ("↑","↓","검토","추진","신청","승인","허가","부인","철회","취소","완료","중단","예정","반려","체결","증가","감소","상승","하락","흑자전환","적자전환") if x in text}
 
 def privacy_incident(title):
     text=normalize(title)
@@ -151,6 +152,96 @@ def us_market_move(article):
     return session, (direction, abs(Decimal(number)))
 
 
+def editorial_title(article):
+    title = unescape(unicodedata.normalize("NFKC", article["title"]))
+    # Aggregators can append the publisher to the same underlying headline.
+    for separator in (" - ", " – ", " | "):
+        head, found, suffix = title.rpartition(separator)
+        if found and suffix.strip().casefold() == article["press"].strip().casefold():
+            title = head.rstrip()
+            break
+    title = re.sub(r"^韓(?=\s*총리)", "한", title)
+    return re.sub(r"\s*\((?:종합|종합2보)\)\s*$", "", title)
+
+
+def headline_numbers(title):
+    return sorted(
+        (sign, Decimal(number.replace(",", "")), unit)
+        for sign, number, unit in re.findall(
+            r"([+-]?)(\d[\d,]*(?:\.\d+)?)\s*(%|조|억|만|원|달러|명|건|주|일|년|배)?", title
+        )
+    )
+
+
+def anchored_editorial_event(title):
+    if re.search(r"철회|취소|번복|부인|정정|미확정|가능성|중단|보류|검토 중", title):
+        return None
+    organization = re.search(r"([가-힣]{2,}(?:협회|연합회))", title)
+    target = re.search(r"([가-힣]{3})\s*(?:대법원장|탄핵)", title)
+    if organization and target and "탄핵" in title and "우려" in title:
+        return "impeachment_concern", organization[1], target[1]
+
+    issuer = re.match(r"([\w]+)\s*,?\s+자사주", title)
+    if not issuer:
+        issuer = re.match(r"([\w]+)\s*,[^…]{0,42}자사주", title)
+    multiplier = re.search(
+        r"자사주\s*(?:일일\s*)?(?:매입|매수)\s*(?:주문량|속도)\s*(\d+|두)\s*배", title
+    )
+    if issuer and multiplier and not re.search(r"소각|매각|축소|감소|처분|한도|이상|미만", title):
+        amount = 2 if multiplier[1] == "두" else int(multiplier[1])
+        return "buyback_execution", issuer[1].casefold(), amount
+    return None
+
+
+def same_day_editorial(a, b):
+    published_a = parse_time(a["published_at"])
+    published_b = parse_time(b["published_at"])
+    if not published_a or not published_b or published_a.date() != published_b.date():
+        return False
+    if abs(published_a - published_b) > timedelta(hours=12):
+        return False
+    title_a, title_b = editorial_title(a), editorial_title(b)
+    anchor_a, anchor_b = anchored_editorial_event(title_a), anchored_editorial_event(title_b)
+    if anchor_a or anchor_b:
+        if anchor_a is None or anchor_a != anchor_b:
+            return False
+        if anchor_a[0] == "buyback_execution":
+            title_a = title_a.replace("두 배", "2배")
+            title_b = title_b.replace("두 배", "2배")
+        return headline_numbers(title_a) == headline_numbers(title_b)
+
+    # A light particle normalization helps match rewrites without discarding people or issuers.
+    def words(title):
+        title = re.sub(r"(?<=[a-zA-Z])(?=[가-힣])", " ", title)
+        return tokens(re.sub(r"(\d+\s*명)(?:으)?로\b", r"\1", title))
+
+    if headline_numbers(title_a) != headline_numbers(title_b):
+        return False
+    if stage(title_a) != stage(title_b):
+        return False
+    # Preserve opposite assertions even when the rest of the headline is identical.
+    conflict = r"반대|찬성|반박|부인|해명|거부|확정|종결|기각|인용|유죄|무죄|상고|항소|파기|취소|정정|위험|감축|축소|확대|의혹|가능성|미확정|불발|중단|보류|실패"
+    if set(re.findall(conflict, title_a)) != set(re.findall(conflict, title_b)):
+        return False
+    ta, tb = words(title_a), words(title_b)
+    common = ta & tb
+    if len(common) < 5:
+        return False
+    # Attribute the same verbatim action to the same officeholder even when
+    # different outlets paraphrase the surrounding quote.
+    speaker = r"^([가-힣]{1,3})\s*(대통령|총리)"
+    left = re.match(speaker, title_a.replace("李", "이").replace("韓", "한"))
+    right = re.match(speaker, title_b.replace("李", "이").replace("韓", "한"))
+    if left and right and left.groups() == right.groups():
+        tail_a = re.split(r"…|\.{2,}", title_a)[-1]
+        tail_b = re.split(r"…|\.{2,}", title_b)[-1]
+        if len(tokens(tail_a)) >= 3 and normalize(tail_a) == normalize(tail_b):
+            return True
+    # Several distinct titles share a company and an action. Require almost
+    # the entire headline to agree before treating a rewrite as the same event.
+    return len(common) / len(ta | tb) >= 0.8 and max(len(ta-tb), len(tb-ta)) <= 1 and (ta <= tb or tb <= ta)
+
+
 def similar(a,b):
     if abs((clock(a)-clock(b)).total_seconds())>48*3600:
         return False
@@ -175,6 +266,14 @@ def similar(a,b):
     pa,pb=privacy_incident(a["title"]),privacy_incident(b["title"])
     if pa and pb and clock(a).date()==clock(b).date() and pa[0]==pb[0]:
         return pa[1] is None or pb[1] is None or pa[1]==pb[1]
+    title_a, title_b = editorial_title(a), editorial_title(b)
+    if title_a != title_b and normalize(title_a) == normalize(title_b):
+        if headline_numbers(title_a) == headline_numbers(title_b) and stage(title_a) == stage(title_b):
+            return True
+    if a["press"] == b["press"] and title_a == title_b:
+        return True
+    if same_day_editorial(a,b):
+        return True
     if signature(a["title"]) != signature(b["title"]) or stage(a["title"]) != stage(b["title"]):
         return False
     if normalize(a["title"]) == normalize(b["title"]):
@@ -219,7 +318,7 @@ def build(rows):
             continue
         ts = tokens(a["title"])
         candidates = set().union(*(index[t] for t in ts)) if ts else set()
-        title_key=normalize(a["title"])
+        title_key=normalize(editorial_title(a))
         if title_key:candidates.update(title_index[title_key])
         key=contract_identity(a)
         if key:candidates.update(contract_index[key])
@@ -245,7 +344,7 @@ def build(rows):
                        "stocks":stocks,
                        "themes":sorted({t for a in articles for t in a["themes"]}),
                        "articles":articles,"status":"candidate_not_verified"})
-    return {"schema":1,"method":"conservative_title_clustering_v3_us_market_session",
+    return {"schema":1,"method":"conservative_title_clustering_v4_cross_category",
             "input_count":len(rows),"accepted_count":len(prepared),
             "unique_url_count":len(by_url),"event_count":len(result),
             "missing_published_at":sum(a["published_at"] is None for a in prepared),

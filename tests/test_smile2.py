@@ -64,6 +64,69 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(build(rows[:2])["event_count"], 1)
         self.assertEqual(build(rows)["event_count"], 2)
 
+    def test_cross_category_editorial_rewrites_preserve_all_links(self):
+        from smile2.taxonomy import group
+
+        families = [
+            ("politics", [
+                "조희대 탄핵 추진에 세계변호사협회도 우려…재검토 촉구",
+                "세계변호사협회, 조희대 대법원장 탄핵 추진 우려…판결 불만으로 탄핵 안 돼",
+            ]),
+            ("politics", [
+                "李 대통령 “자본시장 정상화가 정부 핵심 과제…자본시장대전환위원장에 전권 부여”",
+                "이 대통령 \"자본시장 정상화, 핵심 국정과제…자본시장대전환위원장에 전권 부여\"",
+            ]),
+            ("corp", [
+                "SK하이닉스, 주가 하락에 적극 대응…자사주 매입 주문량 2배 확대",
+                "SK하이닉스, 자사주 일일 매수 주문량 두 배로…주주가치 제고",
+            ]),
+            ("finance", [
+                "iM금융지주, 차기 회장 후보군 황병우 등 3명 압축",
+                "iM금융지주, 차기 회장 후보군 황병우 등 3명으로 압축",
+            ]),
+            ("other", [
+                "'SM 시세조종 혐의' 카카오 김범수 무죄 확정…공소청 상고 포기",
+                "김범수 카카오, SM엔터 시세조종 혐의 무죄 확정…공소청 상고 포기",
+            ]),
+        ]
+        for category, titles in families:
+            with self.subTest(titles=titles):
+                rows = [row(title, f"https://example.org/{i}", published_at="2026-11-28T06:00:00+09:00")
+                        for i, title in enumerate(titles)]
+                sections = group(build(rows)["events"])
+                self.assertEqual(len(sections), 26)
+                events = [event for section in sections for event in section["events"]]
+                self.assertEqual(len(events), 1)
+                self.assertEqual(events[0]["classification"]["category_id"], category)
+                self.assertEqual({a["url"] for a in events[0]["articles"]}, {r["url"] for r in rows})
+
+    def test_cross_category_editorial_preserves_distinct_events(self):
+        pairs = [
+            ("세계변호사협회, 조희대 대법원장 탄핵 우려", "세계변호사협회, 김명수 대법원장 탄핵 우려"),
+            ("세계변호사협회, 조희대 대법원장 탄핵 우려", "세계변호사협회, 조희대 대법원장 탄핵 우려 입장 철회"),
+            ("SK하이닉스, 자사주 매입 주문량 2배 확대", "SK하이닉스, 자사주 매입 주문량 3배 확대"),
+            ("SK하이닉스, 자사주 매입 주문량 2배 확대", "삼성전자, 자사주 매입 주문량 2배 확대"),
+            ("SK하이닉스, 자사주 매입 주문량 2배 확대", "SK하이닉스, 자사주 매입 주문량 2배 확대 계획 취소"),
+            ("iM금융지주, 차기 회장 후보군 황병우 등 3명 압축", "iM금융지주, 차기 회장 후보군 이성호 등 3명 압축"),
+            ("카카오 김범수 시세조종 혐의 무죄 확정", "카카오 김범수 시세조종 혐의 유죄 확정"),
+            ("기업 매출 20%↑", "기업 매출 20%↓"),
+        ]
+        for titles in pairs:
+            with self.subTest(titles=titles):
+                rows = [row(title, f"https://example.org/{i}", published_at="2026-11-28T06:00:00+09:00")
+                        for i, title in enumerate(titles)]
+                self.assertEqual(build(rows)["event_count"], 2)
+
+    def test_publisher_suffix_keeps_direct_and_aggregated_urls(self):
+        title = "뉴욕증시 반등…엔비디아 공시 발표"
+        rows = [
+            dict(row(title, "https://example.org/1"), press="머니투데이"),
+            dict(row(title + " - 머니투데이", "https://news.google.com/rss/2"), press="머니투데이"),
+        ]
+        result = build(rows)
+        self.assertEqual(result["event_count"], 1)
+        self.assertEqual({a["url"] for a in result["events"][0]["articles"]}, {r["url"] for r in rows})
+
     def test_url_dedup(self):
         r=build([row("기업 수주", "https://example.org/a?utm_source=x"),row("기업 수주","https://example.org/a")])
         self.assertEqual(r["unique_url_count"],1)
