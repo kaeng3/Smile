@@ -2,7 +2,7 @@
 from urllib.parse import urlsplit,parse_qs
 import re
 from .official_feeds import FEEDS
-from .taxonomy import classify
+from .taxonomy import classify, hits, normalized
 from .news_engine import normalize, parse_time
 from .material_stage import material_stage
 
@@ -44,8 +44,40 @@ def evidence_review(e):
             "review_reasons":reasons,
             "note":"Official link origin is checked against configured source metadata, not article content. Publisher counts do not establish independence."}
 
+TITLE_THEMES = {
+    "AI": ("ai", "인공지능", "생성형 ai", "llm", "챗봇"),
+    "로봇": ("로봇", "휴머노이드"),
+    "반도체": ("반도체", "hbm", "dram", "낸드", "파운드리", "웨이퍼", "ai칩", "gpu"),
+    "디스플레이": ("디스플레이", "oled"),
+    "이차전지": ("이차전지", "2차전지", "배터리", "전고체", "양극재", "음극재"),
+    "자동차": ("자동차", "전기차", "자율주행", "완성차"),
+    "전력·원전": ("전력망", "변압기", "원전", "원자력발전"),
+    "재생에너지": ("태양광", "해상풍력", "재생에너지"),
+    "조선·해운": ("조선업", "조선소", "해운", "컨테이너선"),
+    "바이오·의료": ("신약", "항암", "치료제", "의료기기", "백신", "바이오"),
+    "가상자산": ("비트코인", "이더리움", "가상자산", "암호화폐"),
+    "스테이블코인": ("스테이블코인",),
+    "토큰증권": ("토큰증권", "sto"),
+    "사이버보안": ("사이버보안", "해킹", "개인정보 유출", "고객정보 유출"),
+    "우주·항공": ("인공위성", "우주항공", "우주발사체", "항공기"),
+    "국방·방산": ("국방", "방산", "전투기", "군수지원선"),
+}
+
+
+def title_theme_evidence(articles):
+    themes = {}
+    for article in articles:
+        title = normalized(article.get("title") or "")
+        for label, terms in TITLE_THEMES.items():
+            matches = hits(title, terms)
+            if matches:
+                themes.setdefault(label, []).append({"terms": matches, "url": article["url"]})
+    return [{"label": label, "sources": sources} for label, sources in sorted(themes.items())]
+
+
 def annotate_event(e):
-    return {**e,"evidence_review":evidence_review(e)}
+    return {**e,"evidence_review":evidence_review(e),
+            "theme_evidence":title_theme_evidence(e.get("articles", []))}
 
 def annotate_sections(sections):
     return [{**s,"events":[annotate_event(e) for e in s["events"]]} for s in sections]

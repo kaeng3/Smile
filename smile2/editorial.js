@@ -45,14 +45,16 @@ if(e.stocks?.length)summaryParts.push("언급 종목: "+e.stocks.slice(0,5).map(
 if(e.article_count>1)summaryParts.push("관련 기사 "+fmt(e.article_count)+"건");
 if(summaryParts.length)a.append(el("p","핵심 단서 (제목 기반): "+summaryParts.join(" / "),"sample-summary"));
 if(m&&m.signals?.length){a.append(el("p","재료 단계 단서: "+m.signals.map(x=>x.label).join(" · ")+(m.review_required?" · 검토 우선":""),"meta"))} 
-if(e.themes?.length)a.append(el("p","관련 테마 (사전 기반): "+e.themes.slice(0,8).map(String).join(" · "),"meta"));
+if(e.theme_evidence?.length)a.append(el("p","관련 테마 (제목 근거): "+e.theme_evidence.map(t=>t.label).join(" · "),"meta theme-labels"));
 for(const s of (e.stocks||[]).slice(0,12)){a.append(el("span",s.name+" "+s.code+" · "+(s.relation==="official_filing_issuer"?"공시 기업":"제목 언급"),"tag"))}
 const d=el("details");d.append(el("summary",e.article_count>1?"관련 보도 "+fmt(e.article_count)+"건 및 분류 근거":"분류 근거 및 원문"));
 const c=e.classification||{};d.append(el("p","분류: "+(c.category_label||"미상")+" · "+(c.review_required?"검토 필요":"제목 단서 기반")+" · "+(c.matched_terms||[]).join(", ")),el("p","기존 분류: "+(c.source_category||"미상")));
 if(m?.signals?.length){d.append(el("p","제목 단서일 뿐 실제 사건 확정 여부 및 가격 영향은 미확인"));for(const signal of m.signals)d.append(el("p",signal.label+" — "+signal.terms.join(", ")))}
 if(v){d.append(el("p","출처 링크 "+fmt(v.source_link_count)+" · 포털 "+fmt(v.portal_link_count)+" · 검색 경유 "+fmt(v.aggregator_link_count)+" · 언론사명 "+fmt(v.publisher_count)+"개 (독립 검증 아님)"));for(const u of v.official_urls||[]){const p=el("p");p.append(link("공식 자료 연결 ↗",u));d.append(p)}}
-for(const row of e.articles||[]){const p=el("p");p.append(link(row.title,row.url),el("span"," · "+(row.press||"출처 미상")));d.append(p)}a.append(d);return a}
-function search(e,q){return !q||[e.headline,...(e.stocks||[]).flatMap(s=>[s.name,s.code]),...(e.themes||[]),...(e.articles||[]).map(a=>a.title)].join(" ").toLowerCase().includes(q)}
+for(const row of e.articles||[]){const p=el("p");p.append(link(row.title,row.url),el("span"," · "+(row.press||"출처 미상")));
+const matches=(e.theme_evidence||[]).flatMap(t=>t.sources.filter(source=>source.url===row.url).map(source=>t.label+" ("+source.terms.join(", ")+")"));
+if(matches.length)p.append(el("span"," · 테마 근거 "+matches.join(" · "),"meta"));d.append(p)}a.append(d);return a}
+function search(e,q){return !q||[e.headline,...(e.stocks||[]).flatMap(s=>[s.name,s.code]),...(e.theme_evidence||[]).map(t=>t.label),...(e.articles||[]).map(a=>a.title)].join(" ").toLowerCase().includes(q)}
 function render(){if(!report)return;const q=$("query").value.trim().toLowerCase(),sections=featured?[{id:"featured",label:"[특징주] 모아보기",events:report.featured.events},...(report.featured.unknown_events?.length?[{id:"featured-unknown",label:"특징주 · 발표 시각 미확인",events:report.featured.unknown_events}]:[])]:unknown?report.unknown_sections:report.sections;let count=0;for(const id of ["toc","toc-mobile","sections"])$(id).replaceChildren();
 if(edition==="post"&&!featured){
     let matches=0;

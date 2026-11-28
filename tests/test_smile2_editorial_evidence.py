@@ -1,5 +1,5 @@
 import unittest
-from smile2.editorial_evidence import evidence_review,official_link,annotate_sections
+from smile2.editorial_evidence import evidence_review,official_link,annotate_sections,annotate_event
 class EditorialEvidenceTests(unittest.TestCase):
     def article(self,**kw):
         return {"url":"https://example.org/a","title":"기업 계약 체결","press":"test","link_kind":"source_url",**kw}
@@ -26,4 +26,25 @@ class EditorialEvidenceTests(unittest.TestCase):
         s=annotate_sections([{"id":"corp","count":1,"events":[e]}])
         self.assertEqual(s[0]["events"][0]["id"],"x")
         self.assertNotIn("evidence_review",e)
+    def test_editorial_themes_require_direct_title_terms(self):
+        for title, legacy in [
+            ("[법안 톺아보기] 차별금지법 대신 평등법 꺼낸 與…20년 만에 국회 문턱 넘나", ["2차전지", "반도체", "이재명"]),
+            ("산업부 장관, 노동특례는 첨단산업 연구개발 한정", ["항암", "2차전지", "원전"]),
+            ("중소상공인협회, 규제 입법 멈추고 금융·폐업 지원을", ["스테이블코인", "가상자산", "자동차"]),
+        ]:
+            with self.subTest(title=title):
+                a = {**self.article(), "title": title}
+                e = annotate_event({"headline": title, "articles": [a], "themes": legacy})
+                self.assertEqual(e["theme_evidence"], [])
+
+    def test_grouped_theme_uses_only_headlines_with_evidence(self):
+        lead = {**self.article(), "title": "AI 안경 다음은 AI 렌즈? 규제 논의", "themes": ["AI", "반도체", "자동차"]}
+        other = {**self.article(), "url": "https://example.org/b", "title": "AI 안경에 HBM 반도체 활용 논의"}
+        e = annotate_event({"headline": lead["title"], "articles": [lead, other]})
+        themes = {item["label"]: item["sources"] for item in e["theme_evidence"]}
+        self.assertEqual(set(themes), {"AI", "반도체"})
+        self.assertEqual(themes["반도체"], [{"terms": ["반도체", "hbm"], "url": other["url"]}])
+        self.assertEqual({source["url"] for source in themes["AI"]}, {lead["url"], other["url"]})
+        self.assertEqual(e["articles"], [lead, other])
+
 if __name__=="__main__":unittest.main()
