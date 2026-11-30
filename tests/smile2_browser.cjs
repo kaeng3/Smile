@@ -75,6 +75,25 @@ const assert=require("node:assert/strict");
   await beta.getByText("깨끗한나라 · 004540",{exact:true}).waitFor();
   assert.equal(await beta.locator(".scan-card").count(),1);
   assert.equal(await page.locator('input[type="file"], #detail, #watch-heading, main footer').count(),0);
+  const oldSnapshot = "**/candidate-beta-daily.json";
+  const box = {start:"2026-11-10",end:"2026-11-10",lower:90,upper:110};
+  const series = peak => [2,3,4,5,6,10].map(day=>({
+    day:"2026-11-"+String(day).padStart(2,"0"),open:98,close:100,volume:day===10?peak:100
+  }));
+  await page.route(oldSnapshot,route=>route.fulfill({json:{
+    day:"2026-11-27",examined:5,groups:[["이일홍 후보",[
+      ["000100","낮은 후보",{state:"첫 꽃 후보",box}],
+      ["000200","완성 제외",{state:"완성 후보",box}],
+      ["000300","높은 후보",{state:"첫 꽃 후보",box}]
+    ]]],bars:{"000100":series(200),"000200":series(800),"000300":series(500)}
+  }}));
+  await page.goto(url+"/candidates.html");
+  await page.getByRole("button",{name:"이일홍 후보 찾기 β"}).click();
+  await page.getByRole("button",{name:"이일홍 후보 (2)"}).waitFor();
+  assert.deepEqual(await page.locator("#chat-stocks .scan-card summary").allTextContents(),
+    ["높은 후보 · 000300","낮은 후보 · 000100"]);
+  await page.getByText(/박스 거래량 5\.0배.*박스 전 5거래일 기준/).waitFor({state:"attached"});
+  await page.unroute(oldSnapshot);
   await page.unroute("**/scan_history.json");
   await page.goto(url+"/history.html");
   await page.locator("#scanner-data").getByRole("searchbox").waitFor();
