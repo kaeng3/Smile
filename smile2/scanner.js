@@ -192,6 +192,20 @@
                 stock(row, item.code, item.name, '종목 상세');
             }
         }
+        function existingBoxVolume(records, box) {
+            if (!records?.length || !box) return null;
+            const volumes = records.filter(row => row.day < box.start && row.volume > 0)
+                .slice(-20).map(row => row.volume).sort((a, b) => a - b);
+            if (volumes.length < 5) return null;
+            const peak = records.filter(row => row.day >= box.start && row.day <= box.end &&
+                box.lower <= Math.min(row.open, row.close) && Math.max(row.open, row.close) <= box.upper)
+                .reduce((best, row) => !best || row.volume >= best.volume ? row : best, null);
+            if (!peak) return null;
+            const middle = Math.floor(volumes.length / 2);
+            const baseline = volumes.length % 2 ? volumes[middle] : (volumes[middle - 1] + volumes[middle]) / 2;
+            return {ratio: peak.volume / baseline, day: peak.day, baseline_sessions: volumes.length};
+        }
+
         function renderBeta() {
             const section = add(output, 'section');
             section.id = 'chat-stocks';
@@ -200,10 +214,19 @@
             const fields = add(section, 'div', null, 'scan-choices');
             fields.setAttribute('role', 'group');
             fields.setAttribute('aria-label', '조회 분류');
-            const groups = beta.groups.map(([name, stocks]) => [
-                name,
-                name === '이일홍 후보' ? stocks.filter(([, , pattern]) => !pattern || pattern.state === '첫 꽃 후보') : stocks
-            ]);
+            const groups = beta.groups.map(([name, stocks]) => {
+                if (name !== '이일홍 후보') return [name, stocks];
+                const firstFlowers = stocks.filter(([, , pattern]) => !pattern || pattern.state === '첫 꽃 후보');
+                if (!firstFlowers.some(([, , pattern]) => pattern)) return [name, firstFlowers];
+                const ranked = firstFlowers.map(([code, label, pattern]) => {
+                    if (!pattern || Object.hasOwn(pattern, 'box_volume_priority')) return [code, label, pattern];
+                    return [code, label, {...pattern, box_volume_priority: existingBoxVolume(beta.bars[code], pattern.box)}];
+                });
+                ranked.sort(([codeA, , a], [codeB, , b]) =>
+                    (b?.box_volume_priority?.ratio || 0) - (a?.box_volume_priority?.ratio || 0) ||
+                    codeA.localeCompare(codeB));
+                return [name, ranked];
+            });
             for (const [name, stocks] of groups) {
                 const button = add(fields, 'button', name + ' (' + stocks.length + ')');
                 button.type = 'button';
