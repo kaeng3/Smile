@@ -200,7 +200,11 @@
             const fields = add(section, 'div', null, 'scan-choices');
             fields.setAttribute('role', 'group');
             fields.setAttribute('aria-label', '조회 분류');
-            for (const [name, stocks] of beta.groups) {
+            const groups = beta.groups.map(([name, stocks]) => [
+                name,
+                name === '이일홍 후보' ? stocks.filter(([, , pattern]) => !pattern || pattern.state === '첫 꽃 후보') : stocks
+            ]);
+            for (const [name, stocks] of groups) {
                 const button = add(fields, 'button', name + ' (' + stocks.length + ')');
                 button.type = 'button';
                 button.setAttribute('aria-pressed', String(name === betaGroup));
@@ -210,7 +214,10 @@
                     output.querySelector('[aria-pressed="true"]').focus();
                 });
             }
-            const [, stocks] = beta.groups.find(([name]) => name === betaGroup);
+            const [, stocks] = groups.find(([name]) => name === betaGroup);
+            if (betaGroup === '이일홍 후보' && stocks.some(([, , pattern]) => pattern?.box_volume_priority)) {
+                add(section, 'p', '박스 안 최대 거래량 ÷ 박스 진입 전 평소 거래량(중앙값) 순', 'small');
+            }
             const matches = stocks.filter(([code, name]) => normalize(name + ' ' + code).includes(normalize(query.value)));
             add(section, 'p', matches.length ? matches.length + '종목 · 종목을 펼치면 일봉을 그립니다.' : '검색 결과가 없습니다.', 'small');
             const grid = add(section, 'div', null, 'scan-grid');
@@ -218,6 +225,11 @@
                 const card = add(grid, 'details', null, 'event scan-card');
                 add(card, 'summary', name + ' · ' + code);
                 if (pattern) add(card, 'p', pattern.state, 'small');
+                const priority = pattern?.box_volume_priority;
+                if (priority) {
+                    add(card, 'p', '박스 거래량 ' + priority.ratio.toFixed(1) + '배 · ' + priority.day +
+                        ' · 박스 전 ' + priority.baseline_sessions + '거래일 기준', 'small');
+                }
                 const chart = add(card, 'div');
                 stock(card, code, name, '종목 상세 및 과거 재료');
                 card.addEventListener('toggle', () => {

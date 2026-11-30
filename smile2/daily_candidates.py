@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import sqlite3
+from statistics import median
 
 from .calendar import session_window
 from .patterns import Rules, bars, scan
@@ -24,6 +25,21 @@ GROUPS = {
 }
 
 
+def box_volume_priority(history, box):
+    if not box:
+        return None
+    prior = [row["volume"] for row in history if row["day"] < box["start"] and row["volume"] > 0][-20:]
+    if len(prior) < 5:
+        return None
+    in_box = [row for row in history if box["start"] <= row["day"] <= box["end"]
+              and box["lower"] <= min(row["open"], row["close"])
+              and max(row["open"], row["close"]) <= box["upper"]]
+    if not in_box:
+        return None
+    peak = max(in_box, key=lambda row: (row["volume"], row["day"]))
+    return {"ratio": peak["volume"] / median(prior), "day": peak["day"], "baseline_sessions": len(prior)}
+
+
 def snapshot(series, names, day, previous):
     groups = {label: [] for label in GROUPS.values()}
     charts = {}
@@ -37,10 +53,17 @@ def snapshot(series, names, day, previous):
         examined += 1
         for pattern in scan(history, RULES, require_value=False):
             label = GROUPS[pattern["strategy"]]
+            if pattern["strategy"] == "이일홍":
+                if pattern["state"] != "첫 꽃 후보":
+                    continue
+                pattern["box_volume_priority"] = box_volume_priority(history, pattern["box"])
             groups[label].append([code, names.get(code) or code, pattern])
             charts[code] = history[-40:]
     if not examined:
         raise ValueError(f"No current, sufficiently long OHLCV series for {day}")
+    groups["이일홍 후보"].sort(key=lambda item: (
+        -(item[2]["box_volume_priority"] or {}).get("ratio", 0), item[0]
+    ))
     return {"day": day, "examined": examined, "groups": list(groups.items()), "bars": charts}
 
 
