@@ -1,0 +1,146 @@
+[
+  {
+    "code": "039490",
+    "name": "키움증권",
+    "close": 255500,
+    "rate": 9.18803418803419,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "437730",
+    "name": "삼현",
+    "close": 69700,
+    "rate": 15.206611570247933,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "060720",
+    "name": "KH바텍",
+    "close": 16570,
+    "rate": 19.72543352601156,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "073490",
+    "name": "LIG아큐버",
+    "close": 48400,
+    "rate": 7.317073170731707,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "046970",
+    "name": "우리로",
+    "close": 6870,
+    "rate": 17.235494880546078,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "389500",
+    "name": "에스비비테크",
+    "close": 43200,
+    "rate": 13.385826771653544,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "340450",
+    "name": "지씨지놈",
+    "close": 11280,
+    "rate": 11.242603550295858,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "203650",
+    "name": "드림시큐리티",
+    "close": 2550,
+    "rate": 13.333333333333334,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "110990",
+    "name": "디아이티",
+    "close": 13170,
+    "rate": 8.573784006595218,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "192440",
+    "name": "슈피겐코리아",
+    "close": 35850,
+    "rate": 14.903846153846153,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "264850",
+    "name": "이랜시스",
+    "close": 5950,
+    "rate": 9.778597785977858,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "025560",
+    "name": "미래산업",
+    "close": 5870,
+    "rate": 19.673802242609582,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "059120",
+    "name": "아진엑스텍",
+    "close": 7650,
+    "rate": 12.5,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "101170",
+    "name": "우림피티에스",
+    "close": 9180,
+    "rate": 11.951219512195122,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "115500",
+    "name": "케이씨에스",
+    "close": 9280,
+    "rate": 12.484848484848484,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "072950",
+    "name": "빛샘전자",
+    "close": 11670,
+    "rate": 8.356545961002785,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "115440",
+    "name": "우리넷",
+    "close": 8110,
+    "rate": 7.417218543046358,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "451250",
+    "name": "삐아",
+    "close": 8390,
+    "rate": 6.06826801517067,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "code": "425040",
+    "name": "티이엠씨",
+    "close": 12800,
+    "rate": 10.726643598615917,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "084670",
+    "name": "동양고속",
+    "close": 40800,
+    "rate": 9.53020134228188,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "402490",
+    "name": "그린리소스",
+    "close": 6120,
+    "rate": 17.91907514450867,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "030960",
+    "name": "양지사",
+    "close": 5630,
+    "rate": 15.487179487179487,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "056360",
+    "name": "코위버",
+    "close": 7820,
+    "rate": 15.5096011816839,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "041460",
+    "name": "한국전자인증",
+    "close": 3700,
+    "rate": 9.144542772861357,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "232830",
+    "name": "아이티센피엔에스",
+    "close": 3560,
+    "rate": 15.960912052117262,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "900270",
+    "name": "헝셩그룹",
+    "close": 1630,
+    "rate": 9.469442578912021,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "140430",
+    "name": "카티스",
+    "close": 2915,
+    "rate": 16.6,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

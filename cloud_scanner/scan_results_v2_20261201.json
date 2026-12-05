@@ -1,0 +1,122 @@
+[
+  {
+    "code": "018880",
+    "name": "한온시스템",
+    "close": 3450,
+    "rate": 8.832807570977918,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "356680",
+    "name": "엑스게이트",
+    "close": 19590,
+    "rate": 8.351769911504425,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "030520",
+    "name": "한컴",
+    "close": 16180,
+    "rate": 16.48668106551476,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "486990",
+    "name": "노타",
+    "close": 14860,
+    "rate": 7.292418772563177,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "203650",
+    "name": "드림시큐리티",
+    "close": 2945,
+    "rate": 15.490196078431373,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "462350",
+    "name": "이노스페이스",
+    "close": 6440,
+    "rate": 6.799336650082918,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "439960",
+    "name": "코스모로보틱스",
+    "close": 6410,
+    "rate": 10.708117443868739,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "0001A0",
+    "name": "덕양에너젠",
+    "close": 6800,
+    "rate": 8.280254777070063,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "129920",
+    "name": "대성하이텍",
+    "close": 10220,
+    "rate": 16.136363636363637,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "138360",
+    "name": "앤로보틱스",
+    "close": 1579,
+    "rate": 7.196198234894773,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "452190",
+    "name": "한빛레이저",
+    "close": 4700,
+    "rate": 14.774114774114775,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "115440",
+    "name": "우리넷",
+    "close": 9180,
+    "rate": 13.19358816276202,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "076610",
+    "name": "해성옵틱스",
+    "close": 955,
+    "rate": 16.463414634146343,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "033340",
+    "name": "좋은사람들",
+    "close": 2205,
+    "rate": 9.158415841584159,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "196700",
+    "name": "웹스",
+    "close": 1107,
+    "rate": 7.163601161665054,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

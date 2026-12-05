@@ -1,0 +1,138 @@
+[
+  {
+    "code": "085620",
+    "name": "미래에셋생명",
+    "close": 25250,
+    "rate": 7.905982905982905,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "490470",
+    "name": "세미파이브",
+    "close": 15230,
+    "rate": 14.253563390847713,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "488900",
+    "name": "비츠로넥스텍",
+    "close": 9160,
+    "rate": 9.963985594237695,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "042370",
+    "name": "비츠로테크",
+    "close": 9580,
+    "rate": 19.006211180124225,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "125020",
+    "name": "티씨머티리얼즈",
+    "close": 4080,
+    "rate": 10.869565217391305,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "199820",
+    "name": "제일일렉트릭",
+    "close": 6550,
+    "rate": 7.907742998352553,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "147830",
+    "name": "제룡산업",
+    "close": 6100,
+    "rate": 7.964601769911504,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "012200",
+    "name": "계양전기",
+    "close": 3410,
+    "rate": 19.649122807017545,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "259630",
+    "name": "엠플러스",
+    "close": 8390,
+    "rate": 7.840616966580977,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "126640",
+    "name": "화신정공",
+    "close": 2725,
+    "rate": 6.862745098039216,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "001210",
+    "name": "금호전기",
+    "close": 7500,
+    "rate": 13.636363636363635,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "225190",
+    "name": "LK삼양",
+    "close": 5390,
+    "rate": 12.058212058212058,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "067170",
+    "name": "오텍",
+    "close": 2555,
+    "rate": 18.561484918793504,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "025550",
+    "name": "한국선재",
+    "close": 2290,
+    "rate": 16.956077630234933,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "226340",
+    "name": "본느",
+    "close": 3475,
+    "rate": 12.277867528271406,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "429270",
+    "name": "시지트로닉스",
+    "close": 2475,
+    "rate": 19.27710843373494,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "070300",
+    "name": "퀀텀레일",
+    "close": 275,
+    "rate": 6.5891472868217065,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

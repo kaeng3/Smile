@@ -1,0 +1,218 @@
+[
+  {
+    "code": "322000",
+    "name": "HD현대에너지솔루션",
+    "close": 90500,
+    "rate": 12.143742255266417,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "011420",
+    "name": "갤럭시아에스엠",
+    "close": 1207,
+    "rate": 11.966604823747682,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "013580",
+    "name": "계룡건설",
+    "close": 29400,
+    "rate": 7.495429616087751,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "006340",
+    "name": "대원전선",
+    "close": 11680,
+    "rate": 7.254361799816346,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "001440",
+    "name": "대한전선",
+    "close": 23750,
+    "rate": 17.866004962779154,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "336260",
+    "name": "두산퓨얼셀",
+    "close": 32950,
+    "rate": 9.46843853820598,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "250060",
+    "name": "모비스",
+    "close": 3275,
+    "rate": 13.91304347826087,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "006910",
+    "name": "보성파워텍",
+    "close": 5010,
+    "rate": 7.510729613733906,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "082800",
+    "name": "비보존 제약",
+    "close": 3050,
+    "rate": 18.446601941747574,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "0007C0",
+    "name": "아크릴",
+    "close": 14050,
+    "rate": 11.155063291139241,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "354320",
+    "name": "알멕",
+    "close": 47850,
+    "rate": 17.42331288343558,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "464080",
+    "name": "에스오에스랩",
+    "close": 9510,
+    "rate": 8.934707903780069,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "488280",
+    "name": "에스투더블유",
+    "close": 13220,
+    "rate": 18.991899189918993,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "134580",
+    "name": "엔키AX",
+    "close": 2470,
+    "rate": 12.52847380410023,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "046970",
+    "name": "우리로",
+    "close": 7150,
+    "rate": 11.457521434138737,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "189300",
+    "name": "인텔리안테크",
+    "close": 66700,
+    "rate": 17.429577464788732,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "033100",
+    "name": "제룡전기",
+    "close": 42650,
+    "rate": 7.43073047858942,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "388050",
+    "name": "지투파워",
+    "close": 8490,
+    "rate": 17.103448275862068,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "056360",
+    "name": "코위버",
+    "close": 6770,
+    "rate": 18.98066783831283,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "217590",
+    "name": "티엠씨",
+    "close": 10060,
+    "rate": 9.11062906724512,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "094940",
+    "name": "푸른로보틱스",
+    "close": 5920,
+    "rate": 10.44776119402985,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "126700",
+    "name": "하이비젼시스템",
+    "close": 8370,
+    "rate": 7.583547557840617,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "053300",
+    "name": "한국정보인증",
+    "close": 6480,
+    "rate": 11.34020618556701,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "062970",
+    "name": "한국첨단소재",
+    "close": 2560,
+    "rate": 13.274336283185843,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "052690",
+    "name": "한전기술",
+    "close": 81700,
+    "rate": 15.722379603399434,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "054920",
+    "name": "한컴위드",
+    "close": 4835,
+    "rate": 17.496962332928312,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "039610",
+    "name": "화성밸브",
+    "close": 5910,
+    "rate": 6.294964028776978,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]
