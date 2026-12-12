@@ -1,0 +1,178 @@
+[
+  {
+    "code": "010170",
+    "name": "대한광통신",
+    "close": 16980,
+    "rate": 13.502673796791445,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "127120",
+    "name": "제이에스링크",
+    "close": 24000,
+    "rate": 19.402985074626866,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "124500",
+    "name": "아이티센글로벌",
+    "close": 24550,
+    "rate": 12.614678899082568,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "060250",
+    "name": "NHN KCP",
+    "close": 13800,
+    "rate": 9.263657957244655,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "125490",
+    "name": "한라캐스트",
+    "close": 14430,
+    "rate": 19.85049833887043,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "397030",
+    "name": "에이프릴바이오",
+    "close": 17820,
+    "rate": 8.924205378973104,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "389500",
+    "name": "에스비비테크",
+    "close": 49800,
+    "rate": 13.053348467650396,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "475400",
+    "name": "씨메스로보틱스",
+    "close": 26650,
+    "rate": 10.351966873706004,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "176750",
+    "name": "듀켐바이오",
+    "close": 7030,
+    "rate": 16.39072847682119,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "488280",
+    "name": "에스투더블유",
+    "close": 17500,
+    "rate": 15.131578947368421,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "445090",
+    "name": "에이직랜드",
+    "close": 16990,
+    "rate": 12.965425531914892,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "403850",
+    "name": "더핑크퐁컴퍼니",
+    "close": 12370,
+    "rate": 11.743450767841011,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "102940",
+    "name": "코오롱생명과학",
+    "close": 12750,
+    "rate": 14.96844003606853,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "289080",
+    "name": "SV인베스트먼트",
+    "close": 2690,
+    "rate": 15.948275862068966,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "067290",
+    "name": "JW신약",
+    "close": 2435,
+    "rate": 9.932279909706546,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "047560",
+    "name": "이스트소프트",
+    "close": 9770,
+    "rate": 9.775280898876403,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "173130",
+    "name": "오파스넷",
+    "close": 8370,
+    "rate": 6.083650190114068,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "038680",
+    "name": "에스넷",
+    "close": 4710,
+    "rate": 8.901734104046243,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "031820",
+    "name": "아이티센씨티에스",
+    "close": 6870,
+    "rate": 12.993421052631579,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "059270",
+    "name": "해성에어로보틱스",
+    "close": 5200,
+    "rate": 10.75612353567625,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "438700",
+    "name": "버넥트",
+    "close": 1709,
+    "rate": 6.879299562226391,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "060230",
+    "name": "제이케이시냅스",
+    "close": 931,
+    "rate": 7.879490150637311,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

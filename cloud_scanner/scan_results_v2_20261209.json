@@ -1,0 +1,58 @@
+[
+  {
+    "code": "030520",
+    "name": "한컴",
+    "close": 20150,
+    "rate": 11.820199778024417,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "092200",
+    "name": "디아이씨",
+    "close": 5840,
+    "rate": 18.94093686354379,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "054920",
+    "name": "한컴위드",
+    "close": 7440,
+    "rate": 13.935681470137826,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "101170",
+    "name": "우림피티에스",
+    "close": 9730,
+    "rate": 11.200000000000001,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "010280",
+    "name": "아이티센엔텍",
+    "close": 8180,
+    "rate": 19.24198250728863,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "396470",
+    "name": "워트",
+    "close": 6990,
+    "rate": 18.274111675126903,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "039740",
+    "name": "한국정보공학",
+    "close": 3515,
+    "rate": 9.501557632398754,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

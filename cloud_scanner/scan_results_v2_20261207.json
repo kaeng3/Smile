@@ -1,0 +1,250 @@
+[
+  {
+    "code": "010130",
+    "name": "고려아연",
+    "close": 1024000,
+    "rate": 14.413407821229049,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "close": 259500,
+    "rate": 9.033613445378151,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "003550",
+    "name": "LG",
+    "close": 103800,
+    "rate": 7.78816199376947,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "004800",
+    "name": "효성",
+    "close": 148900,
+    "rate": 6.891600861450107,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "003380",
+    "name": "하림지주",
+    "close": 12630,
+    "rate": 12.969588550983898,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "012630",
+    "name": "HDC",
+    "close": 22800,
+    "rate": 11.491442542787286,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "032190",
+    "name": "다우데이타",
+    "close": 17990,
+    "rate": 8.177991581479255,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "025770",
+    "name": "한국정보통신",
+    "close": 9350,
+    "rate": 16.00496277915633,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "035510",
+    "name": "신세계 I&C",
+    "close": 15800,
+    "rate": 6.973595125253892,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "214180",
+    "name": "헥토이노베이션",
+    "close": 16470,
+    "rate": 8.569545154911008,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "041020",
+    "name": "폴라리스오피스",
+    "close": 3220,
+    "rate": 18.38235294117647,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "488280",
+    "name": "에스투더블유",
+    "close": 13190,
+    "rate": 6.974858069748581,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "115440",
+    "name": "우리넷",
+    "close": 12110,
+    "rate": 6.41476274165202,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "032940",
+    "name": "원익",
+    "close": 7050,
+    "rate": 7.142857142857142,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "411080",
+    "name": "샌즈랩",
+    "close": 8030,
+    "rate": 11.373092926490985,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "047560",
+    "name": "이스트소프트",
+    "close": 8520,
+    "rate": 7.169811320754717,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "192250",
+    "name": "케이사인",
+    "close": 13100,
+    "rate": 15.62224183583407,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "056360",
+    "name": "코위버",
+    "close": 8750,
+    "rate": 11.892583120204604,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "131370",
+    "name": "알서포트",
+    "close": 1540,
+    "rate": 17.19939117199391,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "049480",
+    "name": "오픈베이스",
+    "close": 2580,
+    "rate": 15.436241610738255,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "038680",
+    "name": "에스넷",
+    "close": 3900,
+    "rate": 13.372093023255813,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "184230",
+    "name": "SGA솔루션즈",
+    "close": 3355,
+    "rate": 11.833333333333334,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "299660",
+    "name": "셀리드",
+    "close": 1805,
+    "rate": 10.262675626145388,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "434480",
+    "name": "모니터랩",
+    "close": 3645,
+    "rate": 13.551401869158877,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "408470",
+    "name": "한패스",
+    "close": 4145,
+    "rate": 10.68090787716956,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "457600",
+    "name": "벡트로보틱스",
+    "close": 3130,
+    "rate": 12.589928057553957,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "027040",
+    "name": "서울전자통신",
+    "close": 2785,
+    "rate": 10.515873015873016,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "356890",
+    "name": "싸이버원",
+    "close": 3080,
+    "rate": 16.666666666666664,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "417860",
+    "name": "오브젠",
+    "close": 7410,
+    "rate": 11.094452773613193,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "140430",
+    "name": "카티스",
+    "close": 3195,
+    "rate": 9.605488850771868,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "317120",
+    "name": "라닉스",
+    "close": 1986,
+    "rate": 14.2692750287687,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

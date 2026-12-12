@@ -1,0 +1,122 @@
+[
+  {
+    "code": "060250",
+    "name": "NHN KCP",
+    "close": 15200,
+    "rate": 10.144927536231885,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "448900",
+    "name": "한국피아이엠",
+    "close": 84400,
+    "rate": 18.53932584269663,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "486990",
+    "name": "노타",
+    "close": 16670,
+    "rate": 10.324288550628722,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "389260",
+    "name": "대명에너지",
+    "close": 13230,
+    "rate": 8.442622950819672,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "304100",
+    "name": "솔트룩스",
+    "close": 18600,
+    "rate": 15.384615384615385,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "199430",
+    "name": "케이엔알시스템",
+    "close": 20500,
+    "rate": 17.748420448018383,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "393890",
+    "name": "더블유씨피",
+    "close": 6660,
+    "rate": 6.220095693779904,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "310200",
+    "name": "애니플러스",
+    "close": 2770,
+    "rate": 11.468812877263582,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "209640",
+    "name": "와이제이링크",
+    "close": 4135,
+    "rate": 6.847545219638243,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "089850",
+    "name": "유비벨록스",
+    "close": 4705,
+    "rate": 12.965186074429772,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "058730",
+    "name": "다스코",
+    "close": 2925,
+    "rate": 6.557377049180328,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "289220",
+    "name": "자이언트스텝",
+    "close": 2235,
+    "rate": 12.086258776328988,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "290270",
+    "name": "휴네시온",
+    "close": 4200,
+    "rate": 11.258278145695364,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "290720",
+    "name": "푸드나무",
+    "close": 1000,
+    "rate": 17.785630153121318,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "317240",
+    "name": "TS트릴리온",
+    "close": 4255,
+    "rate": 18.52367688022284,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

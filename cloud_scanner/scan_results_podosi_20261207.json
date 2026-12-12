@@ -1,0 +1,642 @@
+[
+  {
+    "code": "010120",
+    "name": "LS ELECTRIC",
+    "close": 152800,
+    "rate": -1.8625561978163132,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "298040",
+    "name": "효성중공업",
+    "close": 2199000,
+    "rate": 1.4766958929395477,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "267260",
+    "name": "HD현대일렉트릭",
+    "close": 550000,
+    "rate": 4.166666666666666,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "352820",
+    "name": "하이브",
+    "close": 172700,
+    "rate": -2.4293785310734464,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "016360",
+    "name": "삼성증권",
+    "close": 79900,
+    "rate": 1.653944020356234,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "039490",
+    "name": "키움증권",
+    "close": 225000,
+    "rate": 1.1235955056179776,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "001440",
+    "name": "대한전선",
+    "close": 21150,
+    "rate": 0.9546539379474941,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "103590",
+    "name": "일진전기",
+    "close": 62400,
+    "rate": -1.7322834645669292,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "004800",
+    "name": "효성",
+    "close": 148900,
+    "rate": 6.891600861450107,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "226950",
+    "name": "올릭스",
+    "close": 97500,
+    "rate": -11.121239744758432,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "489790",
+    "name": "한화비전",
+    "close": 42750,
+    "rate": -0.46565774155995343,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "001720",
+    "name": "신영증권",
+    "close": 127600,
+    "rate": 0.7103393843725335,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "319400",
+    "name": "현대무벡스",
+    "close": 18490,
+    "rate": 1.148796498905908,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "237690",
+    "name": "에스티팜",
+    "close": 81000,
+    "rate": 3.0534351145038165,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "281740",
+    "name": "레이크머티리얼즈",
+    "close": 11020,
+    "rate": -2.47787610619469,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "388720",
+    "name": "유일로보틱스",
+    "close": 60400,
+    "rate": 1.0033444816053512,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "466100",
+    "name": "클로봇",
+    "close": 22800,
+    "rate": -0.8695652173913043,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "189300",
+    "name": "인텔리안테크",
+    "close": 59800,
+    "rate": -0.9933774834437087,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "090360",
+    "name": "로보스타",
+    "close": 64300,
+    "rate": 0.7836990595611284,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "033100",
+    "name": "제룡전기",
+    "close": 38800,
+    "rate": -0.7672634271099744,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "050890",
+    "name": "쏠리드",
+    "close": 9500,
+    "rate": 0.5291005291005291,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "060250",
+    "name": "NHN KCP",
+    "close": 12200,
+    "rate": 3.127641589180051,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "490470",
+    "name": "세미파이브",
+    "close": 13010,
+    "rate": -1.8113207547169812,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "187660",
+    "name": "페니트리움바이오",
+    "close": 6970,
+    "rate": -0.14326647564469913,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 3 (224선 돌파 후 120선 지지)"
+  },
+  {
+    "code": "125490",
+    "name": "한라캐스트",
+    "close": 11890,
+    "rate": -1.7355371900826446,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 3 (224선 돌파 후 120선 지지)"
+  },
+  {
+    "code": "017900",
+    "name": "광전자",
+    "close": 7240,
+    "rate": -1.7639077340569878,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "397030",
+    "name": "에이프릴바이오",
+    "close": 15130,
+    "rate": -2.3870967741935485,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "069540",
+    "name": "빛과전자",
+    "close": 3665,
+    "rate": -2.1361815754339117,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "042000",
+    "name": "카페24",
+    "close": 16960,
+    "rate": -0.4694835680751174,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "348340",
+    "name": "뉴로메카",
+    "close": 17200,
+    "rate": 0.4086398131932283,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "372320",
+    "name": "큐로셀",
+    "close": 24150,
+    "rate": -4.166666666666666,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "199800",
+    "name": "툴젠",
+    "close": 35100,
+    "rate": -1.2658227848101267,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "206650",
+    "name": "유바이오로직스",
+    "close": 8690,
+    "rate": -0.11494252873563218,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "064260",
+    "name": "다날",
+    "close": 3930,
+    "rate": 3.421052631578948,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "354320",
+    "name": "알멕",
+    "close": 45900,
+    "rate": 6.744186046511628,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "425040",
+    "name": "티이엠씨",
+    "close": 12060,
+    "rate": -5.78125,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "488900",
+    "name": "비츠로넥스텍",
+    "close": 8680,
+    "rate": -7.659574468085106,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "042370",
+    "name": "비츠로테크",
+    "close": 8930,
+    "rate": -3.040173724212812,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "001250",
+    "name": "GS글로벌",
+    "close": 2795,
+    "rate": 2.1937842778793417,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "037270",
+    "name": "YG PLUS",
+    "close": 3180,
+    "rate": -1.2422360248447204,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "024840",
+    "name": "KBI메탈",
+    "close": 4615,
+    "rate": -2.8421052631578947,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "0008Z0",
+    "name": "에스엔시스",
+    "close": 20850,
+    "rate": 4.25,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "094480",
+    "name": "갤럭시아머니트리",
+    "close": 4840,
+    "rate": 3.418803418803419,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "082800",
+    "name": "비보존 제약",
+    "close": 2935,
+    "rate": 0.17064846416382254,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "308430",
+    "name": "셀비온",
+    "close": 12940,
+    "rate": -2.118003025718608,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "012860",
+    "name": "모베이스전자",
+    "close": 2270,
+    "rate": -3.404255319148936,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "464080",
+    "name": "에스오에스랩",
+    "close": 8860,
+    "rate": -0.5611672278338945,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "270660",
+    "name": "에브리봇",
+    "close": 12090,
+    "rate": -2.263540824575586,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "094820",
+    "name": "일진파워",
+    "close": 9800,
+    "rate": 0.2044989775051125,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "402030",
+    "name": "코난테크놀로지",
+    "close": 11400,
+    "rate": 2.5179856115107913,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "388050",
+    "name": "지투파워",
+    "close": 7600,
+    "rate": -2.187902187902188,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "059120",
+    "name": "아진엑스텍",
+    "close": 7180,
+    "rate": -5.401844532279315,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 3 (224선 돌파 후 120선 지지)"
+  },
+  {
+    "code": "046120",
+    "name": "오르비텍",
+    "close": 3545,
+    "rate": -4.5760430686406455,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "432720",
+    "name": "퀄리타스반도체",
+    "close": 8370,
+    "rate": -3.348729792147806,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "282720",
+    "name": "금양그린파워",
+    "close": 9740,
+    "rate": -1.116751269035533,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 3 (224선 돌파 후 120선 지지)"
+  },
+  {
+    "code": "138360",
+    "name": "앤로보틱스",
+    "close": 1283,
+    "rate": -3.2428355957767727,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "134580",
+    "name": "엔키AX",
+    "close": 2100,
+    "rate": -4.328018223234624,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "012200",
+    "name": "계양전기",
+    "close": 2885,
+    "rate": -3.0252100840336134,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "338220",
+    "name": "뷰노",
+    "close": 6700,
+    "rate": -2.4745269286754,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "017510",
+    "name": "세명전기",
+    "close": 6060,
+    "rate": 0.6644518272425249,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "402490",
+    "name": "그린리소스",
+    "close": 5340,
+    "rate": -12.745098039215685,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "323990",
+    "name": "박셀바이오",
+    "close": 3880,
+    "rate": -1.2722646310432568,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "066310",
+    "name": "큐에스아이",
+    "close": 9160,
+    "rate": 2.9213483146067416,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 3 (224선 돌파 후 120선 지지)"
+  },
+  {
+    "code": "100590",
+    "name": "머큐리",
+    "close": 4680,
+    "rate": 2.0719738276990185,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "066430",
+    "name": "아이로보틱스",
+    "close": 1850,
+    "rate": -3.1413612565445024,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "085670",
+    "name": "뉴프렉스",
+    "close": 2835,
+    "rate": -1.733102253032929,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "357580",
+    "name": "아모센스",
+    "close": 5680,
+    "rate": -4.857621440536013,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "007610",
+    "name": "선도전기",
+    "close": 3650,
+    "rate": -6.048906048906049,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "217330",
+    "name": "싸이토젠",
+    "close": 2740,
+    "rate": -1.615798922800718,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "389030",
+    "name": "지니너스",
+    "close": 1550,
+    "rate": -5.198776758409786,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "067170",
+    "name": "오텍",
+    "close": 2090,
+    "rate": -2.7906976744186047,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "011330",
+    "name": "유니켐",
+    "close": 5450,
+    "rate": -7.939189189189189,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 3 (224선 돌파 후 120선 지지)"
+  },
+  {
+    "code": "025550",
+    "name": "한국선재",
+    "close": 2105,
+    "rate": 0.47732696897374705,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "027050",
+    "name": "코리아나",
+    "close": 1285,
+    "rate": 3.6290322580645165,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "059270",
+    "name": "해성에어로보틱스",
+    "close": 4220,
+    "rate": -2.20162224797219,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "094940",
+    "name": "푸른로보틱스",
+    "close": 5600,
+    "rate": -0.7092198581560284,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "053450",
+    "name": "세코닉스",
+    "close": 2890,
+    "rate": 2.8469750889679712,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 1 (120선 돌파 후 60선 지지)"
+  },
+  {
+    "code": "406820",
+    "name": "뷰티스킨",
+    "close": 2135,
+    "rate": 0.2347417840375587,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "308170",
+    "name": "씨티알모빌리티",
+    "close": 3045,
+    "rate": -0.32733224222585927,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  },
+  {
+    "code": "065770",
+    "name": "CS",
+    "close": 820,
+    "rate": 9.479305740987984,
+    "match_type": "predictive",
+    "pattern": "포도시 패턴 2 (60선 돌파 후 20선 지지)"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "code": "004020",
+    "name": "현대제철",
+    "close": 31400,
+    "rate": 10.954063604240282,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "004990",
+    "name": "롯데지주",
+    "close": 27250,
+    "rate": 6.862745098039216,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "005440",
+    "name": "현대지에프홀딩스",
+    "close": 12340,
+    "rate": 8.626760563380282,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "003240",
+    "name": "태광산업",
+    "close": 1045000,
+    "rate": 8.066184074457084,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "000210",
+    "name": "DL",
+    "close": 50500,
+    "rate": 8.252947481243302,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "460860",
+    "name": "동국제강",
+    "close": 9700,
+    "rate": 6.359649122807018,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "005010",
+    "name": "휴스틸",
+    "close": 3145,
+    "rate": 12.522361359570661,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "032940",
+    "name": "원익",
+    "close": 7720,
+    "rate": 9.50354609929078,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "067920",
+    "name": "이글루",
+    "close": 10690,
+    "rate": 10.433884297520661,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "170790",
+    "name": "파이오링크",
+    "close": 19140,
+    "rate": 15.024038461538462,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "058850",
+    "name": "KTcs",
+    "close": 2600,
+    "rate": 10.874200426439232,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "038680",
+    "name": "에스넷",
+    "close": 4400,
+    "rate": 12.82051282051282,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "0011A0",
+    "name": "액스비스",
+    "close": 8770,
+    "rate": 10.453400503778337,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "0015S0",
+    "name": "페스카로",
+    "close": 8420,
+    "rate": 10.35386631716907,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "096250",
+    "name": "와이즈넛",
+    "close": 6420,
+    "rate": 11.652173913043478,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "357880",
+    "name": "SKAI",
+    "close": 1269,
+    "rate": 9.965337954939342,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "900270",
+    "name": "헝셩그룹",
+    "close": 1810,
+    "rate": 9.83009708737864,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "290270",
+    "name": "휴네시온",
+    "close": 3850,
+    "rate": 15.789473684210526,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "206560",
+    "name": "덱스터",
+    "close": 2290,
+    "rate": 10.096153846153847,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "065770",
+    "name": "CS",
+    "close": 923,
+    "rate": 12.560975609756097,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]
