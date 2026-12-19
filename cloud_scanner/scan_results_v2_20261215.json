@@ -1,0 +1,34 @@
+[
+  {
+    "code": "462860",
+    "name": "더즌",
+    "close": 2545,
+    "rate": 14.89841986455982,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "039980",
+    "name": "폴라리스AI",
+    "close": 5410,
+    "rate": 15.72192513368984,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "333050",
+    "name": "이노테나",
+    "close": 7250,
+    "rate": 8.85885885885886,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "065500",
+    "name": "오리엔트정공",
+    "close": 2380,
+    "rate": 17.530864197530864,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

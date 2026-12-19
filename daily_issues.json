@@ -1,0 +1,5001 @@
+{
+  "20261211": [
+    {
+      "code": "060250",
+      "name": "NHN KCP",
+      "rate": 9.49,
+      "trading_value": 70760864000.0,
+      "summary": "NHN KCP는 연말 소비 및 NFC 단말기 확대 기대감과 증권사 호평, 해외 결제 증가 등이 겹치며 상승했다.",
+      "analysis": {
+        "stock": "NHN KCP",
+        "main_material": {
+          "title": "연말 소비 및 NFC 단말기 확대 기대감",
+          "reason": "연말 소비 시즌과 NFC 단말기 보급 확대에 대한 기대감이 부각되며 주가가 상승했다.",
+          "event_type": "NEW",
+          "theme": [
+            "전자결제",
+            "NFC단말기"
+          ],
+          "origin_date": "2026-12-11"
+        },
+        "secondary_materials": [
+          {
+            "title": "키움증권 중소형주 최선호주 신규 제시",
+            "event_type": "NEW"
+          },
+          {
+            "title": "해외 가맹점 결제 실적 증가",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "한국정보통신",
+            "reason": "전자결제 관련주 전반적 강세 시 함께 언급됨",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[특징주] 전자결제 관련주 전반적 강세…한국정보통신 17%↑ NHN KCP 9%↑",
+            "date": "2026-12-10 11:34"
+          },
+          {
+            "headline": "[특징주] NHN KCP, 연말 소비·NFC 단말기 확대 기대감에 1만5000원 돌파",
+            "date": "2026-12-11 13:54"
+          },
+          {
+            "headline": "NHN KCP 주가 9%대 도약…키움증권 중소형주 최선호주 신규 제시",
+            "date": "2026-12-11 14:12"
+          },
+          {
+            "headline": "NHN KCP, 해외 가맹점 결제 75% 늘어…정규장 거래대금 701억원",
+            "date": "2026-12-11 16:02"
+          }
+        ],
+        "summary": "NHN KCP는 연말 소비 및 NFC 단말기 확대 기대감과 증권사 호평, 해외 결제 증가 등이 겹치며 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "[특징주] 전자결제 관련주 전반적 강세…한국정보통신 17%↑ NHN KCP 9%↑",
+        "NHN KCP 자회사 링크 해킹, 매장 PIN·결제 내역 유출",
+        "[특징주] NHN KCP, 연말 소비·NFC 단말기 확대 기대감에 1만5000원 돌파",
+        "NHN KCP 주가 9%대 도약…키움증권 중소형주 최선호주 신규 제시",
+        "NHN KCP, 해외 가맹점 결제 75% 늘어…정규장 거래대금 701억원"
+      ],
+      "articles": [
+        {
+          "time": "12/10",
+          "date": "2026-12-10",
+          "datetime": "2026-12-10 11:34",
+          "title": "[특징주] 전자결제 관련주 전반적 강세…한국정보통신 17%↑ NHN KCP 9%↑",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635111"
+        },
+        {
+          "time": "12/10",
+          "date": "2026-12-10",
+          "datetime": "2026-12-10 21:44",
+          "title": "NHN KCP 자회사 링크 해킹, 매장 PIN·결제 내역 유출",
+          "press": "nbntv.co.kr",
+          "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028784"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 13:54",
+          "title": "[특징주] NHN KCP, 연말 소비·NFC 단말기 확대 기대감에 1만5000원 돌파",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306232"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 14:12",
+          "title": "NHN KCP 주가 9%대 도약…키움증권 중소형주 최선호주 신규 제시",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635492"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 16:02",
+          "title": "NHN KCP, 해외 가맹점 결제 75% 늘어…정규장 거래대금 701억원",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244766"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [],
+      "streak": 1
+    },
+    {
+      "code": "448900",
+      "name": "한국피아이엠",
+      "rate": 21.06,
+      "trading_value": 131923530000.0,
+      "summary": "한국피아이엠은 미국 휴머노이드 로봇 선도기업의 양산 공급업체로 공식 선정되며 초도 양산 발주 기대감에 급등했습니다.",
+      "analysis": {
+        "stock": "한국피아이엠",
+        "main_material": {
+          "title": "美 휴머노이드 선도기업 양산 공급업체 선정",
+          "reason": "미국 휴머노이드 로봇 선도기업의 양산 공급업체로 공식 등록되어 초도 양산 발주가 예정되어 있다는 소식이 부각되며 급등함.",
+          "event_type": "NEW",
+          "theme": [
+            "휴머노이드 로봇",
+            "로봇",
+            "자동차부품"
+          ],
+          "origin_date": "2026-12-11"
+        },
+        "secondary_materials": [],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "일부 피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등) 및 자동차부품 테마 상승 속 美 휴머노이드 로봇 양산 공급업체 선정 소식에 급등",
+            "date": "2026-12-11 17:00"
+          }
+        ],
+        "summary": "한국피아이엠은 미국 휴머노이드 로봇 선도기업의 양산 공급업체로 공식 선정되며 초도 양산 발주 기대감에 급등했습니다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "한국피아이엠, 美 휴머노이드 선도기업 양산 공급망 진입",
+        "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 '공식 등록'…\"초...",
+        "한국피아이엠, 북미 휴머노이드 밸류체인 진입",
+        "[특징주] 한국피아이엠, 美 로봇 공급에 상한가 근접",
+        "[특징주] 한국피아이엠, 美 휴머노이드 양산 공급업체 선정에 이틀째 2...",
+        "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 선정",
+        "[속보] 한국피아이엠 VI 잇따라 발동…주가 25% 급등",
+        "한국피아이엠, 美 휴머노이드 부품 공급에 20%대 급등[핫종목]",
+        "한국피아이엠 주가 23%대 급등…美 휴머노이드 부품 공급 기대감",
+        "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록",
+        "한국피아이엠, 美 휴머노이드 로봇 기업 양산 공급업체로 선정",
+        "한국피아이엠 21.05% 상승…장중 9만2,000원 기록",
+        "한국피아이엠 주가 장중 20%대 상승, 미국 휴머노이드 로봇 기업의 양산...",
+        "[특징주] 한국피아이엠, 美 휴머노이드 로봇 양산 공급사 선정에 19% 급...",
+        "코스닥 '급락'...로보티즈·RFHIC·한국피아이엠은 '활짝'",
+        "일부 피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등) 및 자동차부품 테마 상승 속 美 휴머노이드 로봇 양산 공급업체 선정 소식에 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:44",
+          "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급망 진입",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2659757"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:46",
+          "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 '공식 등록'…\"초...",
+          "press": "newsprime.co.kr",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=758809"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:46",
+          "title": "한국피아이엠, 북미 휴머노이드 밸류체인 진입",
+          "press": "edaily.co.kr",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02145126645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:54",
+          "title": "[특징주] 한국피아이엠, 美 로봇 공급에 상한가 근접",
+          "press": "newspim.com",
+          "link": "https://www.newspim.com/news/view/20261211000268"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:56",
+          "title": "[특징주] 한국피아이엠, 美 휴머노이드 양산 공급업체 선정에 이틀째 2...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306173"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:59",
+          "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 선정",
+          "press": "view.asiae.co.kr",
+          "link": "https://view.asiae.co.kr/article/2026121109592286547"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:06",
+          "title": "[속보] 한국피아이엠 VI 잇따라 발동…주가 25% 급등",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635390"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:25",
+          "title": "한국피아이엠, 美 휴머노이드 부품 공급에 20%대 급등[핫종목]",
+          "press": "news1.kr",
+          "link": "https://www.news1.kr/finance/general-stock/6383647"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:40",
+          "title": "한국피아이엠 주가 23%대 급등…美 휴머노이드 부품 공급 기대감",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635419"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 12:50",
+          "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록",
+          "press": "amenews.kr",
+          "link": "http://amenews.kr/news/view.php?idx=69089"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 13:44",
+          "title": "한국피아이엠, 美 휴머노이드 로봇 기업 양산 공급업체로 선정",
+          "press": "paxetv.com",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=289214"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 13:50",
+          "title": "한국피아이엠 21.05% 상승…장중 9만2,000원 기록",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244657"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 13:54",
+          "title": "한국피아이엠 주가 장중 20%대 상승, 미국 휴머노이드 로봇 기업의 양산...",
+          "press": "businesspost.co.kr",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454277"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 15:35",
+          "title": "[특징주] 한국피아이엠, 美 휴머노이드 로봇 양산 공급사 선정에 19% 급...",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9479"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 16:32",
+          "title": "코스닥 '급락'...로보티즈·RFHIC·한국피아이엠은 '활짝'",
+          "press": "choicenews.co.kr",
+          "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173976"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 17:00",
+          "title": "일부 피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등) 및 자동차부품 테마 상승 속 美 휴머노이드 로봇 양산 공급업체 선정 소식에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-12 09:00",
+          "title": "中 군용 휴머노이드 로봇 첫 공개…美와 AI 분쟁 심화되나[시사쇼]",
+          "press": "테마뉴스·로봇 · view.asiae.co.kr",
+          "link": "https://view.asiae.co.kr/article/2026121208440388493",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-12 07:42",
+          "title": "中, 주하이 에어쇼서 휴머노이드 병사·로봇 늑대 공개…무인 전력 과시",
+          "press": "테마뉴스·로봇 · theguru.co.kr",
+          "link": "https://www.theguru.co.kr/news/article.html?no=110971",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-12 07:00",
+          "title": "[2027 해외 유망주] 쌍환전동기계② 40년 정밀기어 내공, 로봇 시대에 빛...",
+          "press": "테마뉴스·로봇 · newspim.com",
+          "link": "https://www.newspim.com/news/view/20261211000580",
+          "theme_news": "로봇"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "로봇"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "160190",
+      "name": "하이젠알앤엠",
+      "rate": 20.0,
+      "trading_value": 52346734500.0,
+      "summary": "하이젠알앤엠은 CES 개최를 앞둔 로봇 시장 성장 기대감과 휴머노이드 로봇 부품 부각으로 급등했습니다.",
+      "analysis": {
+        "stock": "하이젠알앤엠",
+        "main_material": {
+          "title": "CES 기대감 및 로봇 테마 매수세 유입",
+          "reason": "CES를 앞두고 로봇 시장 급성장 전망과 휴머노이드 로봇 부품(서보모터, 액추에이터 등) 사업 기대감이 부각되며 매수세가 유입됨.",
+          "event_type": "NEW",
+          "theme": [
+            "로봇",
+            "CES"
+          ],
+          "origin_date": "2026-12-11"
+        },
+        "secondary_materials": [
+          {
+            "title": "전기차 공급망 반등 조짐에 따른 부품주 훈풍",
+            "event_type": "RECYCLED"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "브릴스",
+            "reason": "로봇 테마 강세 속 동반 급등 기사에 언급됨",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "레인보우로보틱스",
+            "reason": "로봇주 테마로 함께 묶여 기사에 언급됨",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "두산로보틱스",
+            "reason": "로봇주 테마로 함께 묶여 기사에 언급됨",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추...",
+            "date": "2026-12-11 10:50"
+          },
+          {
+            "headline": "하이젠알앤엠 주가 19.96% 도약…3만원선 돌파, 휴머노이드 로봇 부품 사...",
+            "date": "2026-12-11 10:52"
+          },
+          {
+            "headline": "[특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑",
+            "date": "2026-12-11 10:55"
+          }
+        ],
+        "summary": "하이젠알앤엠은 CES 개최를 앞둔 로봇 시장 성장 기대감과 휴머노이드 로봇 부품 부각으로 급등했습니다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "전기차 공급망 반등 조짐에 부품주 훈풍…현대모비스·하이젠알앤엠 '불...",
+        "하이젠알앤엠 주가, 급등세... 어떤 회사길래?",
+        "[특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추...",
+        "하이젠알앤엠 주가 19.96% 도약…3만원선 돌파, 휴머노이드 로봇 부품 사...",
+        "[특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑",
+        "하이젠알앤엠 3만원…장중 18.58% 상승",
+        "[특징주]하이젠알앤엠, 로봇 구동부품주 부각에 19.76% 급등",
+        "브릴스·하이젠알앤엠 급등…로봇株 강세",
+        "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강...",
+        "로봇 시장 급성장 전망 및 CES2027서 주요 기업 로봇 사업 공개 기대감 지속 등에 일부 로봇(산업용/협동로봇 등) 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 10:38",
+          "title": "전기차 공급망 반등 조짐에 부품주 훈풍…현대모비스·하이젠알앤엠 '불...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512444"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:02",
+          "title": "하이젠알앤엠 주가, 급등세... 어떤 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198886"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:50",
+          "title": "[특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306191"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:52",
+          "title": "하이젠알앤엠 주가 19.96% 도약…3만원선 돌파, 휴머노이드 로봇 부품 사...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635427"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:55",
+          "title": "[특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑",
+          "press": "newspim.com",
+          "link": "https://www.newspim.com/news/view/20261211000427"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 14:08",
+          "title": "하이젠알앤엠 3만원…장중 18.58% 상승",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244687"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 16:34",
+          "title": "[특징주]하이젠알앤엠, 로봇 구동부품주 부각에 19.76% 급등",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9490"
+        },
+        {
+          "time": "00:24",
+          "date": "2026-12-12",
+          "datetime": "2026-12-12 00:24",
+          "title": "브릴스·하이젠알앤엠 급등…로봇株 강세",
+          "press": "kjdaily.com",
+          "link": "http://www.kjdaily.com/article.php?aid=1797002492695184276"
+        },
+        {
+          "time": "08:44",
+          "date": "2026-12-12",
+          "datetime": "2026-12-12 08:44",
+          "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635703"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 17:00",
+          "title": "로봇 시장 급성장 전망 및 CES2027서 주요 기업 로봇 사업 공개 기대감 지속 등에 일부 로봇(산업용/협동로봇 등) 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-12 09:00",
+          "title": "中 군용 휴머노이드 로봇 첫 공개…美와 AI 분쟁 심화되나[시사쇼]",
+          "press": "테마뉴스·로봇 · view.asiae.co.kr",
+          "link": "https://view.asiae.co.kr/article/2026121208440388493",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-12 07:42",
+          "title": "中, 주하이 에어쇼서 휴머노이드 병사·로봇 늑대 공개…무인 전력 과시",
+          "press": "테마뉴스·로봇 · theguru.co.kr",
+          "link": "https://www.theguru.co.kr/news/article.html?no=110971",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-12 07:00",
+          "title": "[2027 해외 유망주] 쌍환전동기계② 40년 정밀기어 내공, 로봇 시대에 빛...",
+          "press": "테마뉴스·로봇 · newspim.com",
+          "link": "https://www.newspim.com/news/view/20261211000580",
+          "theme_news": "로봇"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "로봇"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "089850",
+      "name": "유비벨록스",
+      "rate": 11.34,
+      "trading_value": 27196283270.0,
+      "summary": "유비벨록스는 미국 NIST 및 한국형 양자내성암호(PQC) 기술을 적용한 보안칩 개발 완료 사실이 부각되며 AI 데이터센터 및 로봇 산업용 보안 솔루션 기대감으로 상승함.",
+      "analysis": {
+        "stock": "유비벨록스",
+        "main_material": {
+          "title": "미 NIST 양자내성암호(PQC) 적용 보안칩 개발 완료",
+          "reason": "미국 국립표준기술연구소(NIST) 양자내성암호 기술 및 한국형 양자내성암호 기술을 적용한 보안 IC 제품과 eSIM용 기술 개발 완료 사실이 부각되며 AI 데이터센터 및 로봇 보안 솔루션 공급 확대 기대감이 유입됨.",
+          "event_type": "NEW",
+          "theme": [
+            "보안",
+            "양자내성암호",
+            "PQC",
+            "전장"
+          ],
+          "origin_date": "2026-12-10"
+        },
+        "secondary_materials": [
+          {
+            "title": "바퀴 달린 디지털 플랫폼 전장 테마 흐름 동조",
+            "event_type": "FOLLOW_UP"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "유비벨록스, AI사이버 위협 대응 양자내성암호(PQC) 적용 보안 IC 제품 출...",
+            "date": "2026-12-10 08:45"
+          },
+          {
+            "headline": "美 NIST 양자내성암호(PQC) 적용 제품 개발 완료 사실 부각에 급등",
+            "date": "2026-12-11 17:00"
+          }
+        ],
+        "summary": "유비벨록스는 미국 NIST 및 한국형 양자내성암호(PQC) 기술을 적용한 보안칩 개발 완료 사실이 부각되며 AI 데이터센터 및 로봇 산업용 보안 솔루션 기대감으로 상승함.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "바퀴 달린 디지털 플랫폼으로 재편되는 자동차 시장…유비벨록스·HL만...",
+        "유비벨록스, AI사이버 위협 대응 양자내성암호(PQC) 적용 보안 IC 제품 출...",
+        "유비벨록스, '양자내성암호 탑재' 초소형·저사양 보안칩 출시한다…\"금...",
+        "연속 상승 랠리에 거래량까지 폭발…유비벨록스, 스마트 기기·핀테크 ...",
+        "[특징주] 유비벨록스, 차세대 PQC 보안칩 출시 계획·전장 테마 흐름 속...",
+        "유비벨록스, 5,440원까지 올랐다 4,705원 마감…거래대금 288억원대",
+        "유비벨록스 회전율 54.2%…한라캐스트 32.4%",
+        "美 NIST 양자내성암호(PQC) 적용 제품 개발 완료 사실 부각에 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 09:36",
+          "title": "바퀴 달린 디지털 플랫폼으로 재편되는 자동차 시장…유비벨록스·HL만...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512400"
+        },
+        {
+          "time": "12/10",
+          "date": "2026-12-10",
+          "datetime": "2026-12-10 08:45",
+          "title": "유비벨록스, AI사이버 위협 대응 양자내성암호(PQC) 적용 보안 IC 제품 출...",
+          "press": "view.asiae.co.kr",
+          "link": "https://view.asiae.co.kr/article/2026121008455185517"
+        },
+        {
+          "time": "12/10",
+          "date": "2026-12-10",
+          "datetime": "2026-12-10 09:08",
+          "title": "유비벨록스, '양자내성암호 탑재' 초소형·저사양 보안칩 출시한다…\"금...",
+          "press": "newsprime.co.kr",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=758573"
+        },
+        {
+          "time": "12/10",
+          "date": "2026-12-10",
+          "datetime": "2026-12-10 09:32",
+          "title": "연속 상승 랠리에 거래량까지 폭발…유비벨록스, 스마트 기기·핀테크 ...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512834"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 13:54",
+          "title": "[특징주] 유비벨록스, 차세대 PQC 보안칩 출시 계획·전장 테마 흐름 속...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306231"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 15:58",
+          "title": "유비벨록스, 5,440원까지 올랐다 4,705원 마감…거래대금 288억원대",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244760"
+        },
+        {
+          "time": "00:16",
+          "date": "2026-12-12",
+          "datetime": "2026-12-12 00:16",
+          "title": "유비벨록스 회전율 54.2%…한라캐스트 32.4%",
+          "press": "kjdaily.com",
+          "link": "http://www.kjdaily.com/article.php?aid=1797002008695185276"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 17:00",
+          "title": "美 NIST 양자내성암호(PQC) 적용 제품 개발 완료 사실 부각에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "보안",
+        "AI데이터센터",
+        "로봇"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "058730",
+      "name": "다스코",
+      "rate": 7.48,
+      "trading_value": 21439688400.0,
+      "summary": "다스코는 새만금 스마트그린 국가시범산업단지 재생에너지 공급 사업의 우선협상대상자로 선정되면서 주가가 상승했다.",
+      "analysis": {
+        "stock": "다스코",
+        "main_material": {
+          "title": "새만금 재생에너지 공급 우선협상대상자 선정",
+          "reason": "다스코가 새만금 스마트그린 국가시범산업단지 재생에너지 공급 선도사업의 우선협상대상자로 선정되었다는 공시와 관련 보도가 나오며 매수세가 유입되었다.",
+          "event_type": "CONFIRMATION",
+          "theme": [
+            "새만금",
+            "태양광",
+            "신재생에너지"
+          ],
+          "origin_date": "2026-12-11"
+        },
+        "secondary_materials": [
+          {
+            "title": "용인 성복동 공동주택 신축공사 수주",
+            "event_type": "CONFIRMATION"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "다스코, 새만금 스마트그린 국가산단 재생에너지 공급 우협 선정",
+            "date": "2026-12-11 10:35"
+          },
+          {
+            "headline": "다스코, 새만금 국가산단 재생에너지 공급 우협…주가 11%↑",
+            "date": "2026-12-11 12:08"
+          }
+        ],
+        "summary": "다스코는 새만금 스마트그린 국가시범산업단지 재생에너지 공급 사업의 우선협상대상자로 선정되면서 주가가 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "다스코, 매출 12.85% 규모 용인시 수지구 성복동 공동주택 공사 수주",
+        "다스코, 351억 규모 공동주택 신축공사 수주",
+        "[특징주] 다스코, 성복동 공동주택 공사 351억원 수주",
+        "다스코, 용인 성복동 공동주택 신축공사 351억원 수주",
+        "다스코, 화재때 연기배출 … 터널상부 개폐형방음판",
+        "다스코, 방음터널 상부 방음판에 태양광발전기능 접목",
+        "다스코 주가, 급등세... 무슨 회사길래?",
+        "다스코, 새만금 스마트그린 국가산단 재생에너지 공급 우협 선정",
+        "[특징주] 다스코, 새만금 국가산단 재생에너지 공급 우협…주가 11%↑",
+        "다스코, 새만금 태양광 사업 본격화…30MW 발전사업 우선협상대상자 선...",
+        "다스코, 새만금 30MW 태양광 사업 우선협상대상자 선정",
+        "새만금 스마트그린 국가시범산업단지 재생에너지 공급 선도사업 우선협상대상자 선정에 강세"
+      ],
+      "articles": [
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 10:20",
+          "title": "다스코, 매출 12.85% 규모 용인시 수지구 성복동 공동주택 공사 수주",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297107"
+        },
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 10:27",
+          "title": "다스코, 351억 규모 공동주택 신축공사 수주",
+          "press": "newsis.com",
+          "link": "https://www.newsis.com/view/NISX20261209_0003901546"
+        },
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 14:06",
+          "title": "[특징주] 다스코, 성복동 공동주택 공사 351억원 수주",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=419068"
+        },
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 14:44",
+          "title": "다스코, 용인 성복동 공동주택 신축공사 351억원 수주",
+          "press": "biz.heraldcorp.com",
+          "link": "https://biz.heraldcorp.com/article/10964176?ref=naver"
+        },
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 16:09",
+          "title": "다스코, 화재때 연기배출 … 터널상부 개폐형방음판",
+          "press": "mk.co.kr",
+          "link": "https://www.mk.co.kr/article/12230003"
+        },
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 16:10",
+          "title": "다스코, 방음터널 상부 방음판에 태양광발전기능 접목",
+          "press": "mk.co.kr",
+          "link": "https://www.mk.co.kr/article/12230009"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:20",
+          "title": "다스코 주가, 급등세... 무슨 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198889"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 10:35",
+          "title": "다스코, 새만금 스마트그린 국가산단 재생에너지 공급 우협 선정",
+          "press": "newsis.com",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905041"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 12:08",
+          "title": "[특징주] 다스코, 새만금 국가산단 재생에너지 공급 우협…주가 11%↑",
+          "press": "newsdream.kr",
+          "link": "http://www.newsdream.kr/news/articleView.html?idxno=124227"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 13:16",
+          "title": "다스코, 새만금 태양광 사업 본격화…30MW 발전사업 우선협상대상자 선...",
+          "press": "biz.heraldcorp.com",
+          "link": "https://biz.heraldcorp.com/article/10966817?ref=naver"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 17:19",
+          "title": "다스코, 새만금 30MW 태양광 사업 우선협상대상자 선정",
+          "press": "seoul.co.kr",
+          "link": "https://www.seoul.co.kr/news/society/2026/12/11/20261211500244?wlog_tag3=naver"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 17:00",
+          "title": "새만금 스마트그린 국가시범산업단지 재생에너지 공급 선도사업 우선협상대상자 선정에 강세",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "전력설비"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "199430",
+      "name": "케이엔알시스템",
+      "rate": 21.39,
+      "trading_value": 12416993500.0,
+      "summary": "케이엔알시스템은 현대모비스 인도법인 장비 수주 모멘텀과 로봇 테마 강세의 영향으로 급등했다.",
+      "analysis": {
+        "stock": "케이엔알시스템",
+        "main_material": {
+          "title": "로봇 시장 성장 및 테마 상승",
+          "reason": "로봇 시장 급성장 전망과 CES 2027 기대감 지속에 따른 피지컬 AI 및 로봇 테마 상승 속에서 급등함.",
+          "event_type": "RECYCLED",
+          "theme": [
+            "피지컬 AI",
+            "휴머노이드 로봇",
+            "로봇"
+          ],
+          "origin_date": "2026-12-11"
+        },
+        "secondary_materials": [
+          {
+            "title": "현대모비스 인도법인 장비 94만 달러 수주",
+            "event_type": "CONFIRMATION"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "케이엔알시스템, 현대모비스 인도법인 장비 94만 달러 수주",
+            "date": "2026-12-09 10:10"
+          },
+          {
+            "headline": "로봇 시장 급성장 전망 및 CES2027서 주요 기업 로봇 사업 공개 기대감 지속 등에 일부 피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등) 테마 상승 속 급등",
+            "date": "2026-12-11 17:00"
+          }
+        ],
+        "summary": "케이엔알시스템은 현대모비스 인도법인 장비 수주 모멘텀과 로봇 테마 강세의 영향으로 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "케이엔알시스템, 현대모비스 인도법인 장비 94만 달러 수주",
+        "케이엔알시스템, 현대모비스 인도서 94만달러 수주",
+        "케이엔알시스템, 2만원 넘어 장중 최고가로 마감",
+        "로봇 시장 급성장 전망 및 CES2027서 주요 기업 로봇 사업 공개 기대감 지속 등에 일부 피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등) 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 10:10",
+          "title": "케이엔알시스템, 현대모비스 인도법인 장비 94만 달러 수주",
+          "press": "dailian.co.kr",
+          "link": "https://www.dailian.co.kr/news/view/1724928/?sc=Naver"
+        },
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 14:42",
+          "title": "케이엔알시스템, 현대모비스 인도서 94만달러 수주",
+          "press": "the-today.com",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=94842"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 15:56",
+          "title": "케이엔알시스템, 2만원 넘어 장중 최고가로 마감",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244756"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 17:00",
+          "title": "로봇 시장 급성장 전망 및 CES2027서 주요 기업 로봇 사업 공개 기대감 지속 등에 일부 피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등) 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-12 09:00",
+          "title": "中 군용 휴머노이드 로봇 첫 공개…美와 AI 분쟁 심화되나[시사쇼]",
+          "press": "테마뉴스·로봇 · view.asiae.co.kr",
+          "link": "https://view.asiae.co.kr/article/2026121208440388493",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-12 07:42",
+          "title": "中, 주하이 에어쇼서 휴머노이드 병사·로봇 늑대 공개…무인 전력 과시",
+          "press": "테마뉴스·로봇 · theguru.co.kr",
+          "link": "https://www.theguru.co.kr/news/article.html?no=110971",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-12 07:00",
+          "title": "[2027 해외 유망주] 쌍환전동기계② 40년 정밀기어 내공, 로봇 시대에 빛...",
+          "press": "테마뉴스·로봇 · newspim.com",
+          "link": "https://www.newspim.com/news/view/20261211000580",
+          "theme_news": "로봇"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "로봇"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "310200",
+      "name": "애니플러스",
+      "rate": 11.22,
+      "trading_value": 19358887360.0,
+      "summary": "애니플러스는 정부의 불법 K-콘텐츠 사이트 폐쇄에 따른 토종 OTT 반사이익 기대감으로 상승했다.",
+      "analysis": {
+        "stock": "애니플러스",
+        "main_material": {
+          "title": "정부의 불법 K-콘텐츠 사이트 폐쇄 반사이익",
+          "reason": "정부가 불법 K-콘텐츠 사이트를 폐쇄하면서 토종 OTT인 애니플러스가 수혜를 입을 것이라는 기대감이 부각되며 주가가 상승했다.",
+          "event_type": "CONFIRMATION",
+          "theme": [
+            "OTT",
+            "콘텐츠"
+          ],
+          "origin_date": "2026-12-09"
+        },
+        "secondary_materials": [],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "정부 불법 K-콘텐츠 사이트 폐쇄에 토종 OTT 애니플러스 웃었다...가입자...",
+            "date": "2026-12-09 13:50"
+          },
+          {
+            "headline": "애니플러스 주가, 급등세... 이유는?",
+            "date": "2026-12-11 09:44"
+          }
+        ],
+        "summary": "애니플러스는 정부의 불법 K-콘텐츠 사이트 폐쇄에 따른 토종 OTT 반사이익 기대감으로 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "정부 불법 K-콘텐츠 사이트 폐쇄에 토종 OTT 애니플러스 웃었다...가입자...",
+        "애니플러스 주가, 급등세... 이유는?",
+        "애니플러스, 2,770원 마감…콘텐츠 유통사 거래량 698만주"
+      ],
+      "articles": [
+        {
+          "time": "12/09",
+          "date": "2026-12-09",
+          "datetime": "2026-12-09 13:50",
+          "title": "정부 불법 K-콘텐츠 사이트 폐쇄에 토종 OTT 애니플러스 웃었다...가입자...",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2657107"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 09:44",
+          "title": "애니플러스 주가, 급등세... 이유는?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198880"
+        },
+        {
+          "time": "12/11",
+          "date": "2026-12-11",
+          "datetime": "2026-12-11 15:58",
+          "title": "애니플러스, 2,770원 마감…콘텐츠 유통사 거래량 698만주",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244762"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "엔터/콘텐츠"
+      ],
+      "streak": 1
+    }
+  ],
+  "20261215": [
+    {
+      "code": "294570",
+      "name": "쿠콘",
+      "rate": 29.49,
+      "trading_value": 43577292000.0,
+      "summary": "쿠콘은 창립 20주년 기념 AI 및 결제 등 신사업 확장 기대감과 지역화폐 테마의 매수세 집중으로 상한가를 기록했다.",
+      "analysis": {
+        "stock": "쿠콘",
+        "main_material": {
+          "title": "지역화폐 테마 상승 및 AI·결제 사업 확대 기대감",
+          "reason": "창립 20주년을 맞아 AI, 글로벌 결제, 디지털자산 등 3대 성장축 확대 계획이 부각되고, 연말 쇼핑 대목 및 지역화폐·핀테크 관련 매수세가 유입되면서 상한가를 기록했다.",
+          "event_type": "NEW",
+          "theme": [
+            "지역화폐",
+            "전자결제",
+            "AI",
+            "핀테크"
+          ],
+          "origin_date": "2026-12-14"
+        },
+        "secondary_materials": [
+          {
+            "title": "창립 20주년 AI·글로벌 결제·디지털자산 3대 성장축 발표",
+            "event_type": "NEW"
+          },
+          {
+            "title": "의료·통신 마이데이터 사업 보류 및 중계전문기관 선회",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "웹케시",
+            "reason": "지역화폐 및 핀테크 관련 매수세 유입으로 동반 급등세 기록",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "쿠콘, 창립 20주년…AI·글로벌 결제·디지털자산 3대 성장축 확대",
+            "date": "2026-12-14 16:00"
+          },
+          {
+            "headline": "지역화폐 테마 상승 속 AI·스테이블코인 사업 확대 기대감 지속 등에 상한가",
+            "date": "2026-12-15 17:00"
+          }
+        ],
+        "summary": "쿠콘은 창립 20주년 기념 AI 및 결제 등 신사업 확장 기대감과 지역화폐 테마의 매수세 집중으로 상한가를 기록했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "쿠콘, 창립 20년… 금융 데이터 넘어 AI·결제로 확장",
+        "쿠콘, 창립 20주년…AI·글로벌 결제·디지털자산 3대 성장축 확대",
+        "창립 20주년 쿠콘, AI·글로벌 결제로 사업축 이동…MCP 상품 100종",
+        "[전자·IT 레이더] 쿠콘·카카오, AI 서비스 확대…창립 20주년 성장축·...",
+        "쿠콘, 창립 20주년…AI·글로벌 결제·디지털자산 3대 성장축으로",
+        "연말 쇼핑 대목 앞두고 전자결제株 '기지개'…쿠콘 두 자릿수 급등·카...",
+        "지역화폐 관련주 일제히 강세…웹케시 26%↑ 쿠콘 19%↑",
+        "[특징주] 웹케시, 지역화폐·핀테크 매수세 유입에 급등...B2B 기업자금관...",
+        "[특징주] 쿠콘, 지역화폐·전자결제 매수세 유입에 강세...비즈니스 데이...",
+        "쿠콘, 의료·통신 마이데이터 사업 보류…중계전문기관으로 선회",
+        "웹케시 26.73%·쿠콘 22.06% 급등…매드업·인텔리빅스도 강세",
+        "IT서비스 차익 매물 출회와 핀테크 매수 교차…더즌·쿠콘 수급 집중",
+        "쿠콘 주가, 급등세... 어떤 회사길래?",
+        "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+        "쿠콘 3만5350원 상한가…807억원 거래되며 상승률 1위",
+        "지역화폐 테마 상승 속 AI·스테이블코인 사업 확대 기대감 지속 등에 상한가"
+      ],
+      "articles": [
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 15:56",
+          "title": "쿠콘, 창립 20년… 금융 데이터 넘어 AI·결제로 확장",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513910"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 16:00",
+          "title": "쿠콘, 창립 20주년…AI·글로벌 결제·디지털자산 3대 성장축 확대",
+          "press": "thevaluenews.co.kr",
+          "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204361"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 16:42",
+          "title": "창립 20주년 쿠콘, AI·글로벌 결제로 사업축 이동…MCP 상품 100종",
+          "press": "gukjenews.com",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781542"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 16:50",
+          "title": "[전자·IT 레이더] 쿠콘·카카오, AI 서비스 확대…창립 20주년 성장축·...",
+          "press": "thevaluenews.co.kr",
+          "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204362"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 17:30",
+          "title": "쿠콘, 창립 20주년…AI·글로벌 결제·디지털자산 3대 성장축으로",
+          "press": "byline.network",
+          "link": "https://byline.network/?p=9004111222631932"
+        },
+        {
+          "time": "09:22",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:22",
+          "title": "연말 쇼핑 대목 앞두고 전자결제株 '기지개'…쿠콘 두 자릿수 급등·카...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514158"
+        },
+        {
+          "time": "10:10",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:10",
+          "title": "지역화폐 관련주 일제히 강세…웹케시 26%↑ 쿠콘 19%↑",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636293"
+        },
+        {
+          "time": "10:32",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:32",
+          "title": "[특징주] 웹케시, 지역화폐·핀테크 매수세 유입에 급등...B2B 기업자금관...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306456"
+        },
+        {
+          "time": "10:34",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:34",
+          "title": "[특징주] 쿠콘, 지역화폐·전자결제 매수세 유입에 강세...비즈니스 데이...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306457"
+        },
+        {
+          "time": "11:44",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 11:44",
+          "title": "쿠콘, 의료·통신 마이데이터 사업 보류…중계전문기관으로 선회",
+          "press": "newstomato.com",
+          "link": "http://www.newstomato.com/ReadNews.aspx?no=1324207&inflow=N"
+        },
+        {
+          "time": "12:48",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 12:48",
+          "title": "웹케시 26.73%·쿠콘 22.06% 급등…매드업·인텔리빅스도 강세",
+          "press": "kjdaily.com",
+          "link": "http://www.kjdaily.com/article.php?aid=1797306431695464276"
+        },
+        {
+          "time": "13:48",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 13:48",
+          "title": "IT서비스 차익 매물 출회와 핀테크 매수 교차…더즌·쿠콘 수급 집중",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514279"
+        },
+        {
+          "time": "14:06",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:06",
+          "title": "쿠콘 주가, 급등세... 어떤 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199642"
+        },
+        {
+          "time": "14:42",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:42",
+          "title": "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301349"
+        },
+        {
+          "time": "15:54",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 15:54",
+          "title": "쿠콘 3만5350원 상한가…807억원 거래되며 상승률 1위",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245448"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 17:00",
+          "title": "지역화폐 테마 상승 속 AI·스테이블코인 사업 확대 기대감 지속 등에 상한가",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "AI데이터센터",
+        "AI반도체/HBM",
+        "의료AI/헬스케어"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "052400",
+      "name": "코나아이",
+      "rate": 23.49,
+      "trading_value": 29458346000.0,
+      "summary": "코나아이는 지역화폐 및 온누리상품권 공급 확대와 예산 조기 집행 기대감에 따른 지역화폐 테마 상승으로 급등했다.",
+      "analysis": {
+        "stock": "코나아이",
+        "main_material": {
+          "title": "지역화폐 및 온누리상품권 공급 확대 기대감",
+          "reason": "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감으로 인해 지역화폐 테마가 상승하며 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "지역화폐",
+            "전자결제"
+          ],
+          "origin_date": "2026-12-14"
+        },
+        "secondary_materials": [
+          {
+            "title": "정치 테마주 부각 (탄핵정국 및 특정 정치인 관련)",
+            "event_type": "RECYCLED"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "쿠콘",
+            "reason": "지역화폐 및 핀테크 관련주로 동반 매수세가 유입되며 함께 강세를 보였다.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "웹케시",
+            "reason": "지역화폐 및 핀테크 관련 매수세 유입으로 동반 급등했다.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "지역사랑상품권 발행 32조 시대 열리나…코나아이·쿠콘 주가 껑충",
+            "date": "2026-12-14 14:04"
+          },
+          {
+            "headline": "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감 등에 지역화폐 테마 상승 속 급등",
+            "date": "2026-12-15 17:00"
+          }
+        ],
+        "summary": "코나아이는 지역화폐 및 온누리상품권 공급 확대와 예산 조기 집행 기대감에 따른 지역화폐 테마 상승으로 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "탄핵정국서 주목받은 정치 테마주 '코나아이' [급등주 지금은]",
+        "지역화폐 관련주 동반 강세…쿠콘·코나아이 두 자릿수 상승률 '눈길'",
+        "지역사랑상품권 발행 32조 시대 열리나…코나아이·쿠콘 주가 껑충",
+        "코나아이, 4거래일 하락 뒤 10.89% 반등",
+        "[특징주] 웹케시, 지역화폐·핀테크 매수세 유입에 급등...B2B 기업자금관...",
+        "[특징주] 쿠콘, 지역화폐·전자결제 매수세 유입에 강세...비즈니스 데이...",
+        "[속보] 코나아이 주가 17% 급등…VI 수차례 발동, 오후장 향방은?",
+        "코나아이 주가, 급등세... 어떤 회사길래?",
+        "[특징주] 코나아이 22% 급등…이젠 한준호 테마주로 변신?",
+        "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감 등에 지역화폐 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/13",
+          "date": "2026-12-13",
+          "datetime": "2026-12-13 11:00",
+          "title": "탄핵정국서 주목받은 정치 테마주 '코나아이' [급등주 지금은]",
+          "press": "newsis.com",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905767"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 13:44",
+          "title": "지역화폐 관련주 동반 강세…쿠콘·코나아이 두 자릿수 상승률 '눈길'",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636064"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 14:04",
+          "title": "지역사랑상품권 발행 32조 시대 열리나…코나아이·쿠콘 주가 껑충",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513838"
+        },
+        {
+          "time": "02:02",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 02:02",
+          "title": "코나아이, 4거래일 하락 뒤 10.89% 반등",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=422407"
+        },
+        {
+          "time": "10:32",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:32",
+          "title": "[특징주] 웹케시, 지역화폐·핀테크 매수세 유입에 급등...B2B 기업자금관...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306456"
+        },
+        {
+          "time": "10:34",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:34",
+          "title": "[특징주] 쿠콘, 지역화폐·전자결제 매수세 유입에 강세...비즈니스 데이...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306457"
+        },
+        {
+          "time": "14:22",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:22",
+          "title": "[속보] 코나아이 주가 17% 급등…VI 수차례 발동, 오후장 향방은?",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636371"
+        },
+        {
+          "time": "14:52",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:52",
+          "title": "코나아이 주가, 급등세... 어떤 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199654"
+        },
+        {
+          "time": "15:37",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 15:37",
+          "title": "[특징주] 코나아이 22% 급등…이젠 한준호 테마주로 변신?",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9609"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 17:00",
+          "title": "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감 등에 지역화폐 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "0039P0",
+      "name": "매드업",
+      "rate": 20.19,
+      "trading_value": 138889673250.0,
+      "summary": "매드업은 메타 '올해의 에이전시' 선정 및 카카오 파트너 수상 소식과 함께 AI 에이전트 및 글로벌 사업 성장 기대감이 부각되며 상승했다.",
+      "analysis": {
+        "stock": "매드업",
+        "main_material": {
+          "title": "메타 '올해의 에이전시' 선정 및 AI 테마 부각",
+          "reason": "메타 에이전시 퍼스트 어워즈 2026에서 최고상인 '에이전시 오브 더 이어'를 수상하고, AI 에이전트 및 글로벌 마케팅 사업 확장 기대감이 부각되며 주가가 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "지능형로봇/인공지능(AI)",
+            "메타 파트너"
+          ],
+          "origin_date": "2026-12-11"
+        },
+        "secondary_materials": [
+          {
+            "title": "2026 카카오 파트너스 커넥트 '파트너 오브 더 이어' 수상",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "지능형로봇/인공지능(AI) 테마 상승 속 메타 최고 파트너사 '올해의 에이전시'로 선정 부각 등에 급등",
+            "date": "2026-12-15 17:00"
+          },
+          {
+            "headline": "매드업, 2026 카카오 파트너스 커넥트에서 '파트너 오브 더 이어' 수상",
+            "date": "2026-12-15 09:26"
+          }
+        ],
+        "summary": "매드업은 메타 '올해의 에이전시' 선정 및 카카오 파트너 수상 소식과 함께 AI 에이전트 및 글로벌 사업 성장 기대감이 부각되며 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "매드업, 2026 카카오 파트너스 커넥트에서 '파트너 오브 더 이어' 수상",
+        "매드업, 2026 카카오 파트너스 커넥트 ‘파트너 오브 더 이어’ 수상",
+        "매드업 주가 25% 급등…정적 VI 두 차례 발동, 상한가 닿나",
+        "매드업, 카카오 파트너스 커넥트서 '파트너 오브 더 이어' 수상",
+        "매드업, 2026 카카오 파트너스 커넥트 '파트너 오브 더 이어' 수상",
+        "웹케시 26.73%·쿠콘 22.06% 급등…매드업·인텔리빅스도 강세",
+        "매드업 주가 24% 급등…메타·네이버·카카오 수상, 실적은",
+        "매드업 20.91% 뛰어 1만5150원…1046만 주 손바뀜",
+        "[서울데이터랩]코스닥 거래상위 종목 혼조…매드업 23% 급등, 엔키화이...",
+        "매드업 주가, 급등세... 어떤 회사길래?",
+        "지능형로봇/인공지능(AI) 테마 상승 속 메타 최고 파트너사 '올해의 에이전시'로 선정 부각 등에 급등"
+      ],
+      "articles": [
+        {
+          "time": "09:26",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:26",
+          "title": "매드업, 2026 카카오 파트너스 커넥트에서 '파트너 오브 더 이어' 수상",
+          "press": "beyondpost.co.kr",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=20261215092411953737600e7ec7_30"
+        },
+        {
+          "time": "09:28",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:28",
+          "title": "매드업, 2026 카카오 파트너스 커넥트 ‘파트너 오브 더 이어’ 수상",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2660904"
+        },
+        {
+          "time": "10:38",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:38",
+          "title": "매드업 주가 25% 급등…정적 VI 두 차례 발동, 상한가 닿나",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636319"
+        },
+        {
+          "time": "10:40",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:40",
+          "title": "매드업, 카카오 파트너스 커넥트서 '파트너 오브 더 이어' 수상",
+          "press": "thepublic.kr",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=331499"
+        },
+        {
+          "time": "12:06",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 12:06",
+          "title": "매드업, 2026 카카오 파트너스 커넥트 '파트너 오브 더 이어' 수상",
+          "press": "newsprime.co.kr",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=759269"
+        },
+        {
+          "time": "12:48",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 12:48",
+          "title": "웹케시 26.73%·쿠콘 22.06% 급등…매드업·인텔리빅스도 강세",
+          "press": "kjdaily.com",
+          "link": "http://www.kjdaily.com/article.php?aid=1797306431695464276"
+        },
+        {
+          "time": "13:00",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 13:00",
+          "title": "매드업 주가 24% 급등…메타·네이버·카카오 수상, 실적은",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301285"
+        },
+        {
+          "time": "14:10",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:10",
+          "title": "매드업 20.91% 뛰어 1만5150원…1046만 주 손바뀜",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245358"
+        },
+        {
+          "time": "14:33",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:33",
+          "title": "[서울데이터랩]코스닥 거래상위 종목 혼조…매드업 23% 급등, 엔키화이...",
+          "press": "seoul.co.kr",
+          "link": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500100?wlog_tag3=naver"
+        },
+        {
+          "time": "15:02",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 15:02",
+          "title": "매드업 주가, 급등세... 어떤 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199661"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 17:00",
+          "title": "지능형로봇/인공지능(AI) 테마 상승 속 메타 최고 파트너사 '올해의 에이전시'로 선정 부각 등에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "std_themes": [
+        "로봇"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "053580",
+      "name": "웹케시",
+      "rate": 31.98,
+      "trading_value": 16369766600.0,
+      "summary": "웹케시는 지역화폐 및 온누리상품권 공급 확대와 관련 예산 조기 집행 기대감이 부각되면서 핀테크 테마 내 매수세가 유입되어 상한가를 기록했다.",
+      "analysis": {
+        "stock": "웹케시",
+        "main_material": {
+          "title": "지역화폐 및 온누리상품권 공급 확대 기대감",
+          "reason": "정부의 지역화폐·온누리상품권 공급 확대 및 관련 예산 조기 집행 기대감이 부각되며 매수세가 유입되어 상한가를 기록함.",
+          "event_type": "NEW",
+          "theme": [
+            "지역화폐",
+            "핀테크"
+          ],
+          "origin_date": "2026-12-15"
+        },
+        "secondary_materials": [
+          {
+            "title": "AI 및 핀테크 관련주 동반 강세",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "쿠콘",
+            "reason": "지역화폐 및 핀테크 관련주로 함께 묶여 동반 급등함.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감 등에 지역화폐 테마 상승 속 상한가",
+            "date": "2026-12-15 17:00"
+          }
+        ],
+        "summary": "웹케시는 지역화폐 및 온누리상품권 공급 확대와 관련 예산 조기 집행 기대감이 부각되면서 핀테크 테마 내 매수세가 유입되어 상한가를 기록했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "지역화폐 관련주 일제히 강세…웹케시 26%↑ 쿠콘 19%↑",
+        "[상승주] 엠비디·웹케시·유수홀딩스 상한가…AI·핀테크주 강세",
+        "[특징주] 웹케시, 지역화폐·핀테크 매수세 유입에 급등...B2B 기업자금관...",
+        "[특징주] 쿠콘, 지역화폐·전자결제 매수세 유입에 강세...비즈니스 데이...",
+        "웹케시 26.73%·쿠콘 22.06% 급등…매드업·인텔리빅스도 강세",
+        "웹케시 주가, 상한가... 무슨 회사길래?",
+        "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+        "웹케시 8460원 상한가…236만 주 거래되며 29.95% 급등",
+        "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감 등에 지역화폐 테마 상승 속 상한가"
+      ],
+      "articles": [
+        {
+          "time": "10:10",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:10",
+          "title": "지역화폐 관련주 일제히 강세…웹케시 26%↑ 쿠콘 19%↑",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636293"
+        },
+        {
+          "time": "10:12",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:12",
+          "title": "[상승주] 엠비디·웹케시·유수홀딩스 상한가…AI·핀테크주 강세",
+          "press": "newstnt.com",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=734052"
+        },
+        {
+          "time": "10:32",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:32",
+          "title": "[특징주] 웹케시, 지역화폐·핀테크 매수세 유입에 급등...B2B 기업자금관...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306456"
+        },
+        {
+          "time": "10:34",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:34",
+          "title": "[특징주] 쿠콘, 지역화폐·전자결제 매수세 유입에 강세...비즈니스 데이...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306457"
+        },
+        {
+          "time": "12:48",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 12:48",
+          "title": "웹케시 26.73%·쿠콘 22.06% 급등…매드업·인텔리빅스도 강세",
+          "press": "kjdaily.com",
+          "link": "http://www.kjdaily.com/article.php?aid=1797306431695464276"
+        },
+        {
+          "time": "13:42",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 13:42",
+          "title": "웹케시 주가, 상한가... 무슨 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199630"
+        },
+        {
+          "time": "14:42",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:42",
+          "title": "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301349"
+        },
+        {
+          "time": "14:50",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:50",
+          "title": "웹케시 8460원 상한가…236만 주 거래되며 29.95% 급등",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245427"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 17:00",
+          "title": "지역화폐, 온누리상품권 등 공급 확대 및 관련 예산 3조5,000억원 설 연휴 조기 집행 기대감 등에 지역화폐 테마 상승 속 상한가",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "462860",
+      "name": "더즌",
+      "rate": 31.38,
+      "trading_value": 15380623515.0,
+      "summary": "IT서비스 섹터 내 차익 매물 출회와 핀테크 매수세가 교차하는 과정에서 더즌으로 수급이 집중되며 상한가를 기록했습니다.",
+      "analysis": {
+        "stock": "더즌",
+        "main_material": {
+          "title": "핀테크 및 IT서비스 관련 수급 집중",
+          "reason": "IT서비스 차익 매물 출회 속에서 핀테크 관련 매수세가 교차하며 더즌과 쿠콘 등 관련주로 수급이 집중되어 상한가를 기록함.",
+          "event_type": "NEW",
+          "theme": [
+            "핀테크",
+            "IT서비스"
+          ],
+          "origin_date": "2026-12-15"
+        },
+        "secondary_materials": [],
+        "related_stocks": [
+          {
+            "stock": "쿠콘",
+            "reason": "핀테크 및 IT서비스 수급 집중 과정에서 함께 상승세 기록",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "웹케시",
+            "reason": "핀테크 관련주 급등 국면에서 함께 언급됨",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "IT서비스 차익 매물 출회와 핀테크 매수 교차…더즌·쿠콘 수급 집중",
+            "date": "2026-12-15 13:48"
+          },
+          {
+            "headline": "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+            "date": "2026-12-15 14:42"
+          }
+        ],
+        "summary": "IT서비스 섹터 내 차익 매물 출회와 핀테크 매수세가 교차하는 과정에서 더즌으로 수급이 집중되며 상한가를 기록했습니다.",
+        "confidence": "MEDIUM"
+      },
+      "headlines": [
+        "IT서비스 차익 매물 출회와 핀테크 매수 교차…더즌·쿠콘 수급 집중",
+        "더즌 주가, 상한가... 무슨 회사길래?",
+        "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?"
+      ],
+      "articles": [
+        {
+          "time": "13:48",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 13:48",
+          "title": "IT서비스 차익 매물 출회와 핀테크 매수 교차…더즌·쿠콘 수급 집중",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514279"
+        },
+        {
+          "time": "13:52",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 13:52",
+          "title": "더즌 주가, 상한가... 무슨 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199639"
+        },
+        {
+          "time": "14:42",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:42",
+          "title": "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301349"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "std_themes": [],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "0011A0",
+      "name": "액스비스",
+      "rate": 20.43,
+      "trading_value": 22645116000.0,
+      "summary": "액스비스는 대기업과의 FC-BGA 기판용 레이저 드릴링 장비 공급 계약 체결을 통해 반도체 기판 시장에 진입하며 급등했다.",
+      "analysis": {
+        "stock": "액스비스",
+        "main_material": {
+          "title": "FC-BGA 레이저 장비 공급 계약",
+          "reason": "국내 대기업 계열 부품 기업과 반도체 기판(FC-BGA)용 레이저 드릴링 장비 공급 계약을 체결하며 반도체 기판 시장에 첫 진입하여 기술력을 인정받았다.",
+          "event_type": "NEW",
+          "theme": [
+            "반도체 장비",
+            "FC-BGA"
+          ],
+          "origin_date": "2026-12-15"
+        },
+        "secondary_materials": [],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "액스비스, 반도체 기판 시장 첫 진입… 대기업에 레이저 장비 공급",
+            "date": "2026-12-15 10:46"
+          },
+          {
+            "headline": "국내 대기업 계열 부품 기업과 FC-BGA 기판용 레이저 드릴링 장비 공급 계약 체결 소식에 급등",
+            "date": "2026-12-15 17:00"
+          }
+        ],
+        "summary": "액스비스는 대기업과의 FC-BGA 기판용 레이저 드릴링 장비 공급 계약 체결을 통해 반도체 기판 시장에 진입하며 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "액스비스, 반도체 기판 시장 첫 진입… 대기업에 레이저 장비 공급",
+        "삼성전기 밀리자 전자장비 흔들…액스비스·지에프아이 나홀로 '고공행...",
+        "국내 대기업 계열 부품 기업과 FC-BGA 기판용 레이저 드릴링 장비 공급 계약 체결 소식에 급등"
+      ],
+      "articles": [
+        {
+          "time": "10:46",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:46",
+          "title": "액스비스, 반도체 기판 시장 첫 진입… 대기업에 레이저 장비 공급",
+          "press": "thelec.kr",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66850"
+        },
+        {
+          "time": "14:54",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:54",
+          "title": "삼성전기 밀리자 전자장비 흔들…액스비스·지에프아이 나홀로 '고공행...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514326"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 17:00",
+          "title": "국내 대기업 계열 부품 기업과 FC-BGA 기판용 레이저 드릴링 장비 공급 계약 체결 소식에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "std_themes": [
+        "반도체"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "039980",
+      "name": "폴라리스AI",
+      "rate": 13.8,
+      "trading_value": 26557111130.0,
+      "summary": "'모두의 AI' 서비스 출시를 앞두고 AI 챗봇 및 AI에이전트 테마 전반에 매수세가 유입되면서 상승했다.",
+      "analysis": {
+        "stock": "폴라리스AI",
+        "main_material": {
+          "title": "모두의 AI 출시 및 AI 챗봇 테마 급등",
+          "reason": "'모두의 AI' 서비스 정식 출시를 앞두고 AI 챗봇 및 AI에이전트 테마에 매수세가 유입되며 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "AI 챗봇",
+            "AI에이전트"
+          ],
+          "origin_date": "2026-12-15"
+        },
+        "secondary_materials": [
+          {
+            "title": "공공 SI 및 AI융합 사업 부각",
+            "event_type": "FOLLOW_UP"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "이노테나",
+            "reason": "AI 챗봇 및 AI 관련 테마주로 함께 강세를 보였다.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "네오사피엔스",
+            "reason": "'모두의 AI' 출시 관련 테마로 함께 급등했다.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[특징주] 폴라리스AI, AI 챗봇 테마 매수세 유입에 급등...공공 SI·AI융합...",
+            "date": "2026-12-15 09:28"
+          },
+          {
+            "headline": "'모두의 AI' 서비스 정식 출시 등에 AI 챗봇(챗GPT 등) 테마 상승 속 급등",
+            "date": "2026-12-15 17:00"
+          }
+        ],
+        "summary": "'모두의 AI' 서비스 출시를 앞두고 AI 챗봇 및 AI에이전트 테마 전반에 매수세가 유입되면서 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "[속보] AI 챗봇 관련주 장초반 강세…폴라리스AI·이노테나 두자릿수 상...",
+        "[특징주] 이노테나, 양자내성암호 해외 수주·AI 데이터 플랫폼 부각에...",
+        "[특징주] 폴라리스AI, AI 챗봇 테마 매수세 유입에 급등...공공 SI·AI융합...",
+        "[특징주] '모두의AI' 공개 앞두고 참여사 주가 혼조…AI에이전트주는 급...",
+        "[특징주] '모두의 AI' 출시 앞두고 AI株 강세…네오사피엔스 25%↑",
+        "[특징주] '모두의AI' 공개 앞두고…AI에이전트주 급등",
+        "[증시 오늘(15일) 주요 특징주] 대형 반도체 약세에 코스피 5,000선 턱걸...",
+        "[특징주] 외국인 '루닛·카카오', 기관 '한국타이어앤테크놀로지'...삼성...",
+        "[특징주] '모두의AI' 참여사 주가 혼조 마감…AI에이전트주↑(종합)",
+        "'모두의 AI' 서비스 정식 출시 등에 AI 챗봇(챗GPT 등) 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "09:10",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:10",
+          "title": "[속보] AI 챗봇 관련주 장초반 강세…폴라리스AI·이노테나 두자릿수 상...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636262"
+        },
+        {
+          "time": "09:22",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:22",
+          "title": "[특징주] 이노테나, 양자내성암호 해외 수주·AI 데이터 플랫폼 부각에...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306405"
+        },
+        {
+          "time": "09:28",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:28",
+          "title": "[특징주] 폴라리스AI, AI 챗봇 테마 매수세 유입에 급등...공공 SI·AI융합...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306406"
+        },
+        {
+          "time": "09:38",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:38",
+          "title": "[특징주] '모두의AI' 공개 앞두고 참여사 주가 혼조…AI에이전트주는 급...",
+          "press": "yna.co.kr",
+          "link": "https://www.yna.co.kr/view/AKR20261215049300008?input=1195m"
+        },
+        {
+          "time": "09:40",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:40",
+          "title": "[특징주] '모두의 AI' 출시 앞두고 AI株 강세…네오사피엔스 25%↑",
+          "press": "newspim.com",
+          "link": "https://www.newspim.com/news/view/20261215000236"
+        },
+        {
+          "time": "10:02",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:02",
+          "title": "[특징주] '모두의AI' 공개 앞두고…AI에이전트주 급등",
+          "press": "hansbiz.co.kr",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894105"
+        },
+        {
+          "time": "10:10",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:10",
+          "title": "[증시 오늘(15일) 주요 특징주] 대형 반도체 약세에 코스피 5,000선 턱걸...",
+          "press": "thefairnews.co.kr",
+          "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97676"
+        },
+        {
+          "time": "11:28",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 11:28",
+          "title": "[특징주] 외국인 '루닛·카카오', 기관 '한국타이어앤테크놀로지'...삼성...",
+          "press": "newstnt.com",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=734087"
+        },
+        {
+          "time": "15:50",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 15:50",
+          "title": "[특징주] '모두의AI' 참여사 주가 혼조 마감…AI에이전트주↑(종합)",
+          "press": "yna.co.kr",
+          "link": "https://www.yna.co.kr/view/AKR20261215049351008?input=1195m"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 17:00",
+          "title": "'모두의 AI' 서비스 정식 출시 등에 AI 챗봇(챗GPT 등) 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [],
+      "streak": 1,
+      "infostock_checked": true
+    }
+  ],
+  "20261216": [
+    {
+      "code": "039610",
+      "name": "화성밸브",
+      "rate": 19.09,
+      "trading_value": 4152437480.0,
+      "summary": "화성밸브는 트럼프 대통령의 G20 알래스카 LNG 사업 한·일 협력 강조 발언에 따른 피팅·밸브 및 가스관 테마 상승으로 급등함.",
+      "analysis": {
+        "stock": "화성밸브",
+        "main_material": {
+          "title": "트럼프 G20 알래스카 LNG 한·일 협력 강조",
+          "reason": "트럼프 대통령이 G20에서 알래스카 LNG 사업에 대한 한·일 협력을 강조하면서 피팅·밸브 및 남·북·러 가스관사업 테마가 상승함.",
+          "event_type": "NEW",
+          "theme": [
+            "피팅/밸브",
+            "남-북-러 가스관사업",
+            "LNG"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "트럼프 대통령, G20서 알래스카 LNG 사업 한·일 협력 강조 등에 피팅(관이음쇠)/밸브/ 남-북-러 가스관사업 테마 상승 속 급등",
+            "date": "2026-12-16 17:00"
+          }
+        ],
+        "summary": "화성밸브는 트럼프 대통령의 G20 알래스카 LNG 사업 한·일 협력 강조 발언에 따른 피팅·밸브 및 가스관 테마 상승으로 급등함.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "화성밸브 6,930원으로 17.06% 상승…거래량 585만 주",
+        "트럼프 대통령, G20서 알래스카 LNG 사업 한·일 협력 강조 등에 피팅(관이음쇠)/밸브/ 남-북-러 가스관사업 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:52",
+          "title": "화성밸브 6,930원으로 17.06% 상승…거래량 585만 주",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245774"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "트럼프 대통령, G20서 알래스카 LNG 사업 한·일 협력 강조 등에 피팅(관이음쇠)/밸브/ 남-북-러 가스관사업 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-16 13:22",
+          "title": "19일 이재명-트럼프 4번째 정상회담… ‘알래스카 LNG’ 담판 지을까",
+          "press": "테마뉴스·알래스카 · segyebiz.com",
+          "link": "http://www.segyebiz.com/newsView/20261216510407?OutUrl=naver",
+          "theme_news": "알래스카"
+        },
+        {
+          "datetime": "2026-12-16 16:44",
+          "title": "韓日 정상 앞에서 ‘알래스카 LNG’ 꺼낸 트럼프… 韓 에너지·대미투자...",
+          "press": "테마뉴스·알래스카 · metroseoul.co.kr",
+          "link": "https://www.metroseoul.co.kr/article/20261216501051",
+          "theme_news": "알래스카"
+        },
+        {
+          "datetime": "2026-12-16 12:04",
+          "title": "트럼프, 이 대통령 앞에서 또 '알래스카 LNG'…\"연 2천만t 추가 수송\"",
+          "press": "테마뉴스·알래스카 · gokorea.kr",
+          "link": "https://www.gokorea.kr/news/articleView.html?idxno=889435",
+          "theme_news": "알래스카"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "LNG/가스"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "008970",
+      "name": "KBI동양철관",
+      "rate": 29.75,
+      "trading_value": 27808826760.0,
+      "summary": "트럼프 대통령의 '알래스카 LNG' 사업 재언급과 한일 협력 강조에 따른 강관 및 인프라 수요 기대감으로 급등함.",
+      "analysis": {
+        "stock": "KBI동양철관",
+        "main_material": {
+          "title": "트럼프 알래스카 LNG 사업 재언급",
+          "reason": "트럼프 대통령이 G20 등에서 알래스카 LNG 사업 및 한일 협력을 강조하면서 강관 및 철강 중소형주에 대한 인프라 수요 기대감으로 급등함.",
+          "event_type": "NEW",
+          "theme": [
+            "강관업체",
+            "철강중소형주",
+            "알래스카LNG"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [],
+        "related_stocks": [
+          {
+            "stock": "금강철강",
+            "reason": "알래스카 LNG 재언급 관련 강관·철강 테마로 동반 강세 기록",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "이렘",
+            "reason": "강관업체 관련주로 함께 묶여 주가 강세",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "하이스틸",
+            "reason": "강관 및 철강 관련주로 동반 상승",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "\"알래스카 LNG\" 재언급한 트럼프…KBI동양철관·금강철강 강세",
+            "date": "2026-12-16 10:00"
+          },
+          {
+            "headline": "트럼프 대통령, G20서 알래스카 LNG 사업 한·일 협력 강조 등에 철강 중소형/ 강관업체(Steel pipe) 테마 상승 속 급등",
+            "date": "2026-12-16 17:00"
+          }
+        ],
+        "summary": "트럼프 대통령의 '알래스카 LNG' 사업 재언급과 한일 협력 강조에 따른 강관 및 인프라 수요 기대감으로 급등함.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "\"알래스카 LNG\" 재언급한 트럼프…KBI동양철관·금강철강 강세",
+        "KBI동양철관 주가 급등세... 왜?",
+        "강관업체 관련주 대체로 강세…KBI동양철관 17% 급등, 이렘·하이스틸도...",
+        "강관·인프라 수요 기대에 철강 중소형주 껑충… KBI동양철관 '펄펄 끓네...",
+        "트럼프 '알래스카 LNG' 재언급에 KBI동양철관 19% 급등[핫종목]",
+        "[특징주] KBI동양철관, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에...",
+        "KBI동양철관 주가 장중 23% 급등 이유…트럼프 알래스카 LNG 재언급, 실제...",
+        "[특징주] KBI동양철강 장중 26%↑.... 트럼프 알래스카 LNG 사업 재언급...",
+        "KBI동양철관 5천만 주 거래…1,430원으로 27.22% 상승",
+        "KBI동양철관 1430원 마감…거래량 5076만주",
+        "트럼프 대통령, G20서 알래스카 LNG 사업 한·일 협력 강조 등에 철강 중소형/ 강관업체(Steel pipe)/ 남-북-러 가스관사업 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:00",
+          "title": "\"알래스카 LNG\" 재언급한 트럼프…KBI동양철관·금강철강 강세",
+          "press": "newsis.com",
+          "link": "https://www.newsis.com/view/NISX20261216_0003910812"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:32",
+          "title": "KBI동양철관 주가 급등세... 왜?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199814"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:38",
+          "title": "강관업체 관련주 대체로 강세…KBI동양철관 17% 급등, 이렘·하이스틸도...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636638"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:52",
+          "title": "강관·인프라 수요 기대에 철강 중소형주 껑충… KBI동양철관 '펄펄 끓네...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514700"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 11:57",
+          "title": "트럼프 '알래스카 LNG' 재언급에 KBI동양철관 19% 급등[핫종목]",
+          "press": "news1.kr",
+          "link": "https://www.news1.kr/finance/market-exr/6388684"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:28",
+          "title": "[특징주] KBI동양철관, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306501"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:46",
+          "title": "KBI동양철관 주가 장중 23% 급등 이유…트럼프 알래스카 LNG 재언급, 실제...",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302164"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:08",
+          "title": "[특징주] KBI동양철강 장중 26%↑.... 트럼프 알래스카 LNG 사업 재언급...",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2661629"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:48",
+          "title": "KBI동양철관 5천만 주 거래…1,430원으로 27.22% 상승",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245767"
+        },
+        {
+          "time": "02:04",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 02:04",
+          "title": "KBI동양철관 1430원 마감…거래량 5076만주",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=423758"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "트럼프 대통령, G20서 알래스카 LNG 사업 한·일 협력 강조 등에 철강 중소형/ 강관업체(Steel pipe)/ 남-북-러 가스관사업 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-16 15:04",
+          "title": "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에 10...",
+          "press": "테마뉴스·강관 · widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306527",
+          "theme_news": "강관"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "철강/금속",
+        "LNG/가스"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "448900",
+      "name": "한국피아이엠",
+      "rate": 12.5,
+      "trading_value": 32084325800.0,
+      "summary": "한국피아이엠은 200% 무상증자 결정 소식이 전해지며 주주가치 제고 기대감으로 급등했다.",
+      "analysis": {
+        "stock": "한국피아이엠",
+        "main_material": {
+          "title": "1주당 2주 배정 무상증자 결정",
+          "reason": "보통주 1주당 2주를 배정하는 200% 무상증자를 결정하면서 주주가치 제고 기대감으로 주가가 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "무상증자"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [
+          {
+            "title": "美 휴머노이드 로봇용 관절 소재 첫 양산 수주",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "한국피아이엠, 1주당 2주 배정 무상증자 결정…주권매매거래정지",
+            "date": "2026-12-16 14:24"
+          },
+          {
+            "headline": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주",
+            "date": "2026-12-15 16:00"
+          }
+        ],
+        "summary": "한국피아이엠은 200% 무상증자 결정 소식이 전해지며 주주가치 제고 기대감으로 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "한국피아이엠, 美 휴머노이드社 로봇용 초정밀 소재 첫 양산 수주",
+        "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주",
+        "[속보] 한국피아이엠, 1주당 2주 배정 무상증자 결정…주권매매거래정지",
+        "한국피아이엠, 200% 무상증자…로봇 신사업 성장 기대",
+        "한국피아이엠, 주당 2주 배정 무상증자 결정",
+        "한국피아이엠, 무상증자 사유로 주권매매거래 일시 정지",
+        "한국피아이엠, 주당 2주 무상증자…\"주주가치 제고\"",
+        "한국피아이엠, 1주당 2주 배정 200% 무상증자 결정…주주가치 제고",
+        "한국피아이엠, 로봇 사업 확대 속 무상증자 추진",
+        "한국피아이엠, 200% 무상증자…‘주주가치 제고’",
+        "1주당 2주 무상증자 결정한 한국피아이엠…10만2800원 마감",
+        "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
+        "[특징주] 한국피아이엠, 무상증자 결정에 20%대 급등",
+        "한국피아이엠, 200% 무상증자 결정",
+        "한국피아이엠 주가 20% 급등 이유는? 200% 무상증자…신주 받으려면",
+        "주당 2주 배정 무상증자 결정에 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 12:40",
+          "title": "한국피아이엠, 美 휴머노이드社 로봇용 초정밀 소재 첫 양산 수주",
+          "press": "amenews.kr",
+          "link": "http://amenews.kr/news/view.php?idx=69134"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 16:00",
+          "title": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주",
+          "press": "paxetv.com",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=289494"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:24",
+          "title": "[속보] 한국피아이엠, 1주당 2주 배정 무상증자 결정…주권매매거래정지",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636731"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:26",
+          "title": "한국피아이엠, 200% 무상증자…로봇 신사업 성장 기대",
+          "press": "newspim.com",
+          "link": "https://www.newspim.com/news/view/20261216000820"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:26",
+          "title": "한국피아이엠, 주당 2주 배정 무상증자 결정",
+          "press": "biz.heraldcorp.com",
+          "link": "https://biz.heraldcorp.com/article/10971420?ref=naver"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:28",
+          "title": "한국피아이엠, 무상증자 사유로 주권매매거래 일시 정지",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302186"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:38",
+          "title": "한국피아이엠, 주당 2주 무상증자…\"주주가치 제고\"",
+          "press": "edaily.co.kr",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=03486646645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:02",
+          "title": "한국피아이엠, 1주당 2주 배정 200% 무상증자 결정…주주가치 제고",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2661746"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:04",
+          "title": "한국피아이엠, 로봇 사업 확대 속 무상증자 추진",
+          "press": "hansbiz.co.kr",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894996"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:10",
+          "title": "한국피아이엠, 200% 무상증자…‘주주가치 제고’",
+          "press": "amenews.kr",
+          "link": "http://amenews.kr/news/view.php?idx=69163"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:50",
+          "title": "1주당 2주 무상증자 결정한 한국피아이엠…10만2800원 마감",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245772"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 16:17",
+          "title": "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
+          "press": "hankyung.com",
+          "link": "https://www.hankyung.com/article/2026121642496"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 16:30",
+          "title": "[특징주] 한국피아이엠, 무상증자 결정에 20%대 급등",
+          "press": "biztribune.co.kr",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364508"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:36",
+          "title": "한국피아이엠, 200% 무상증자 결정",
+          "press": "irobotnews.com",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50144"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:56",
+          "title": "한국피아이엠 주가 20% 급등 이유는? 200% 무상증자…신주 받으려면",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302362"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "주당 2주 배정 무상증자 결정에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-16 21:16",
+          "title": "연구원 퇴근 뒤 로봇이 밤새 신물질 합성한다…JW홀딩스, '피지컬 AI' 자...",
+          "press": "테마뉴스·로봇 · ttlnews.com",
+          "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172881",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-17 00:04",
+          "title": "현대차 로봇, 내년 美 택배 업무 투입",
+          "press": "테마뉴스·로봇 · ksilbo.co.kr",
+          "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075458",
+          "theme_news": "로봇"
+        },
+        {
+          "datetime": "2026-12-16 22:34",
+          "title": "JW홀딩스, 엑스탈파이와 AI·로봇 기반 시스템 국내 독점 판매 계약",
+          "press": "테마뉴스·로봇 · lawissue.co.kr",
+          "link": "https://www.lawissue.co.kr/view.php?ud=202612162137581653f34b3b3f63_12",
+          "theme_news": "로봇"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "주주환원"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "036540",
+      "name": "SFA반도체",
+      "rate": 17.82,
+      "trading_value": 46980154400.0,
+      "summary": "SFA반도체는 필리핀 법인 대규모 투자 계획 발표와 AI·HBM 후공정 수요 확대 기대감이 부각되며 급등했습니다.",
+      "analysis": {
+        "stock": "SFA반도체",
+        "main_material": {
+          "title": "필리핀 법인 투자 대폭 확대 및 AI·HBM 후공정 수혜 기대",
+          "reason": "필리핀 투자계획 규모가 대폭 확대된 가운데, AI 및 HBM 후공정 수요 증가 기대감이 겹치며 매수세가 유입되어 급등했습니다.",
+          "event_type": "NEW",
+          "theme": [
+            "반도체 관련주",
+            "AI/HBM",
+            "후공정"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [
+          {
+            "title": "기관 중심의 순매수 유입 및 트럼프 반도체 관련 발언",
+            "event_type": "FOLLOW_UP"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "[더벨][SFA반도체, 필리핀 '빅베팅'] 투자계획 14배 뛰었다…필리핀에 1...",
+            "date": "2026-12-16 11:02"
+          },
+          {
+            "headline": "[특징주] SFA반도체, AI·HBM 후공정 수요 확대 기대감에 19%대 급등",
+            "date": "2026-12-16 13:20"
+          }
+        ],
+        "summary": "SFA반도체는 필리핀 법인 대규모 투자 계획 발표와 AI·HBM 후공정 수요 확대 기대감이 부각되며 급등했습니다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "SFA반도체, 기관 270억 순매수·외국인 198억 순매도",
+        "[더벨][SFA반도체, 필리핀 '빅베팅'] 투자계획 14배 뛰었다…필리핀에 1...",
+        "SFA반도체 주가 17% 급등…기관 315만주 순매수 이후 외국인 가세",
+        "AI·HBM 투자 확대에 반도체 장비주 요동… SFA반도체 매수 유입 봇물",
+        "[특징주] SFA반도체, AI·HBM 후공정 수요 확대 기대감에 19%대 급등",
+        "SFA반도체 17.25% 올라 인기종목 상승률 1위…장중 1만원 넘겨",
+        "코스닥 '하락'...심텍·SFA반도체·미래에셋벤처투자는 '껑충'",
+        "트럼프 \"美, 중국에 더 많은 반도체 수출 용의\" 언급 소식 등에 반도체 관련주 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 07:34",
+          "title": "SFA반도체, 기관 270억 순매수·외국인 198억 순매도",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=421818"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 11:02",
+          "title": "[더벨][SFA반도체, 필리핀 '빅베팅'] 투자계획 14배 뛰었다…필리핀에 1...",
+          "press": "thebell.co.kr",
+          "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612140908391480104619"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 12:50",
+          "title": "SFA반도체 주가 17% 급등…기관 315만주 순매수 이후 외국인 가세",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302141"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:02",
+          "title": "AI·HBM 투자 확대에 반도체 장비주 요동… SFA반도체 매수 유입 봇물",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514738"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:20",
+          "title": "[특징주] SFA반도체, AI·HBM 후공정 수요 확대 기대감에 19%대 급등",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306498"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:52",
+          "title": "SFA반도체 17.25% 올라 인기종목 상승률 1위…장중 1만원 넘겨",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245626"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 16:30",
+          "title": "코스닥 '하락'...심텍·SFA반도체·미래에셋벤처투자는 '껑충'",
+          "press": "choicenews.co.kr",
+          "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174087"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "트럼프 \"美, 중국에 더 많은 반도체 수출 용의\" 언급 소식 등에 반도체 관련주 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "반도체",
+        "AI반도체/HBM"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "rate": 9.61,
+      "trading_value": 149719150100.0,
+      "summary": "삼성전자의 AI 반도체 기업 리벨리온 투자 검토 소식에 초기 투자사인 미래에셋벤처투자가 수혜주로 부각되며 상승했다.",
+      "analysis": {
+        "stock": "미래에셋벤처투자",
+        "main_material": {
+          "title": "삼성전자의 리벨리온 투자 검토 소식",
+          "reason": "삼성전자가 AI 반도체 스타트업 리벨리온에 대한 대규모 투자 검토 소식이 전해지면서, 초기 투자사인 미래에셋벤처투자가 수혜주로 부각되어 주가가 급등했다.",
+          "event_type": "FOLLOW_UP",
+          "theme": [
+            "AI반도체",
+            "창투사"
+          ],
+          "origin_date": "2026-12-14"
+        },
+        "secondary_materials": [
+          {
+            "title": "벤처투자 회수 시장 활성화 및 모태펀드 출자 확대 기대감",
+            "event_type": "RECYCLED"
+          },
+          {
+            "title": "컬리 상장 재추진 기대감 및 스페이스X 관련주 부각",
+            "event_type": "RECYCLED"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "SV인베스트먼트",
+            "reason": "삼성전자의 리벨리온 투자 검토 소식에 동일한 투자 관련주로 함께 부각됨.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "아주IB투자",
+            "reason": "벤처투자 온기 확산 관련주로 함께 언급됨.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[특징주] 미래에셋벤처투자, 삼성전자 리벨리온 3000억 투자 검토 소식...",
+            "date": "2026-12-14 10:50"
+          },
+          {
+            "headline": "삼성전자 리벨리온 점찍자…투자사 미래에셋벤처·SV인베 주가 ‘쑥’",
+            "date": "2026-12-14 14:17"
+          }
+        ],
+        "summary": "삼성전자의 AI 반도체 기업 리벨리온 투자 검토 소식에 초기 투자사인 미래에셋벤처투자가 수혜주로 부각되며 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "[특징주] 미래에셋벤처투자, 삼성전자 리벨리온 3000억 투자 검토 소식...",
+        "[특징주] 미래에셋벤처투자, 삼성전자 '리벨리온 투자' 검토 소식 영향...",
+        "삼성전자 리벨리온 점찍자…투자사 미래에셋벤처·SV인베 주가 ‘쑥’ ...",
+        "미래에셋벤처투자에 860억원 거래…장중 2만1,800원 찍고 1만9,860원",
+        "삼성전자 리벨리온 투자 검토에…SV인베 21%·미래에셋벤처 9%↑",
+        "[종목 브리핑] 미래에셋벤처투자 8.85% 상승 마감",
+        "\"회수 시장 문 열렸다\" 벤처투자 온기 확산에... 아주IB투자·미래에셋벤...",
+        "흑자 체력 갖춘 컬리, 상장 문 다시 열리나…미래에셋벤처투자 주가 '촉...",
+        "모태펀드 출자 확대 기대…미래에셋벤처투자 등 창투사株 '기세등등'",
+        "미래에셋벤처투자 주가, 급등세... 무슨 회사길래?",
+        "미래에셋벤처투자 주가 10% 급등…리벨리온 투자 1140억, 실제 수혜는?",
+        "스페이스X 관련주 희비…미래에셋벤처투자·한미반도체 '웃음꽃'",
+        "미래에셋벤처투자 2만2300원…거래량 771만주, 장중 2만3950원까지",
+        "코스닥 '하락'...심텍·SFA반도체·미래에셋벤처투자는 '껑충'"
+      ],
+      "articles": [
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 10:50",
+          "title": "[특징주] 미래에셋벤처투자, 삼성전자 리벨리온 3000억 투자 검토 소식...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306304"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 11:22",
+          "title": "[특징주] 미래에셋벤처투자, 삼성전자 '리벨리온 투자' 검토 소식 영향...",
+          "press": "jeonmae.co.kr",
+          "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322096"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 14:17",
+          "title": "삼성전자 리벨리온 점찍자…투자사 미래에셋벤처·SV인베 주가 ‘쑥’ ...",
+          "press": "sedaily.com",
+          "link": "https://www.sedaily.com/article/20126398?ref=naver"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 14:30",
+          "title": "미래에셋벤처투자에 860억원 거래…장중 2만1,800원 찍고 1만9,860원",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245081"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 15:44",
+          "title": "삼성전자 리벨리온 투자 검토에…SV인베 21%·미래에셋벤처 9%↑",
+          "press": "newsquest.co.kr",
+          "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307069"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 05:58",
+          "title": "[종목 브리핑] 미래에셋벤처투자 8.85% 상승 마감",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=422502"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 09:12",
+          "title": "\"회수 시장 문 열렸다\" 벤처투자 온기 확산에... 아주IB투자·미래에셋벤...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514147"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 09:38",
+          "title": "흑자 체력 갖춘 컬리, 상장 문 다시 열리나…미래에셋벤처투자 주가 '촉...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514641"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 09:42",
+          "title": "모태펀드 출자 확대 기대…미래에셋벤처투자 등 창투사株 '기세등등'",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514644"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:10",
+          "title": "미래에셋벤처투자 주가, 급등세... 무슨 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199808"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 12:14",
+          "title": "미래에셋벤처투자 주가 10% 급등…리벨리온 투자 1140억, 실제 수혜는?",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302109"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:44",
+          "title": "스페이스X 관련주 희비…미래에셋벤처투자·한미반도체 '웃음꽃'",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514755"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:10",
+          "title": "미래에셋벤처투자 2만2300원…거래량 771만주, 장중 2만3950원까지",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245663"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 16:30",
+          "title": "코스닥 '하락'...심텍·SFA반도체·미래에셋벤처투자는 '껑충'",
+          "press": "choicenews.co.kr",
+          "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174087"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "AI반도체/HBM",
+        "반도체"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "032620",
+      "name": "GC메디아이",
+      "rate": 13.44,
+      "trading_value": 10605562880.0,
+      "summary": "GC메디아이는 3분기 누적 영업이익 121억원 달성 소식이 전해지며 주가가 상승했다.",
+      "analysis": {
+        "stock": "GC메디아이",
+        "main_material": {
+          "title": "3분기 누적 영업이익 121억원 달성",
+          "reason": "3분기 누적 영업이익이 121억원을 기록했다는 소식이 전해지며 실적 호조에 따른 매수세가 유입된 것으로 추정된다.",
+          "event_type": "NEW",
+          "theme": [
+            "실적호조"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "GC메디아이 주가, 급등세... 무슨 회사길래?",
+            "date": "2026-12-16 10:38"
+          },
+          {
+            "headline": "GC메디아이 3,570원으로 13.69% 상승…3분기 누적 영업익 121억원",
+            "date": "2026-12-16 15:52"
+          }
+        ],
+        "summary": "GC메디아이는 3분기 누적 영업이익 121억원 달성 소식이 전해지며 주가가 상승했다.",
+        "confidence": "MEDIUM"
+      },
+      "headlines": [
+        "GC메디아이 주가, 급등세... 무슨 회사길래?",
+        "GC메디아이 3,570원으로 13.69% 상승…3분기 누적 영업익 121억원"
+      ],
+      "articles": [
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:38",
+          "title": "GC메디아이 주가, 급등세... 무슨 회사길래?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199843"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:52",
+          "title": "GC메디아이 3,570원으로 13.69% 상승…3분기 누적 영업익 121억원",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245779"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [],
+      "streak": 1
+    },
+    {
+      "code": "054450",
+      "name": "텔레칩스",
+      "rate": 14.63,
+      "trading_value": 24368253840.0,
+      "summary": "텔레칩스는 자율주행, 온디바이스 AI 및 시스템반도체 관련 테마 속에서 매수세가 몰리며 상승했다.",
+      "analysis": {
+        "stock": "텔레칩스",
+        "main_material": {
+          "title": "자율주행 및 온디바이스 AI 테마 강세",
+          "reason": "자율주행차 및 시스템반도체 관련 테마가 상승하는 가운데 온디바이스 AI 기대감이 겹치며 주가가 급등했다.",
+          "event_type": null,
+          "theme": [
+            "자율주행",
+            "온디바이스 AI",
+            "시스템반도체"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [
+          {
+            "title": "유럽 테슬라 관련주 부각",
+            "event_type": "RECYCLED"
+          },
+          {
+            "title": "한규한 전 삼성전기 부사장 COO 영입",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "LG이노텍",
+            "reason": "유럽 테슬라 관련주로 함께 묶여 기사에 언급됨",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "텔레칩스 주가 장중 25% 급등·거래량 167배…자율주행 기대 속 실적은?",
+            "date": "2026-12-16 13:20"
+          },
+          {
+            "headline": "[특징주] 텔레칩스, 자율주행·온디바이스 AI·시스템반도체 동반 강세...",
+            "date": "2026-12-16 13:24"
+          }
+        ],
+        "summary": "텔레칩스는 자율주행, 온디바이스 AI 및 시스템반도체 관련 테마 속에서 매수세가 몰리며 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "“글로벌 공략 강화” 텔레칩스, 한규한 전 삼성전기 부사장 COO 영입",
+        "유럽 27개국 문 연 테슬라…LG이노텍·텔레칩스에 쏠리는 눈",
+        "텔레칩스 주가, 급등세... 왜?",
+        "텔레칩스 주가 장중 25% 급등·거래량 167배…자율주행 기대 속 실적은?",
+        "[특징주] 텔레칩스, 자율주행·온디바이스 AI·시스템반도체 동반 강세...",
+        "텔레칩스 9,030원 마감…장중 9,900원 찍고 14.74% 상승",
+        "반도체 관련주, 자율주행차 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:51",
+          "title": "“글로벌 공략 강화” 텔레칩스, 한규한 전 삼성전기 부사장 COO 영입",
+          "press": "munhwa.com",
+          "link": "https://www.munhwa.com/article/11638884?ref=naver"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 04:22",
+          "title": "유럽 27개국 문 연 테슬라…LG이노텍·텔레칩스에 쏠리는 눈",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514524"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 09:30",
+          "title": "텔레칩스 주가, 급등세... 왜?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199798"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:20",
+          "title": "텔레칩스 주가 장중 25% 급등·거래량 167배…자율주행 기대 속 실적은?",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302153"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 13:24",
+          "title": "[특징주] 텔레칩스, 자율주행·온디바이스 AI·시스템반도체 동반 강세...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306500"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:52",
+          "title": "텔레칩스 9,030원 마감…장중 9,900원 찍고 14.74% 상승",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245777"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "반도체 관련주, 자율주행차 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "로봇",
+        "AI반도체/HBM",
+        "반도체"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "118990",
+      "name": "모트렉스",
+      "rate": 12.76,
+      "trading_value": 11405271240.0,
+      "summary": "모트렉스는 닷과의 로보택시 인포테인먼트 솔루션 'GAM' 사업화 업무협약 체결 소식 및 자율주행 테마 강세의 영향으로 상승했다.",
+      "analysis": {
+        "stock": "모트렉스",
+        "main_material": {
+          "title": "닷과 로보택시 솔루션 'GAM' 사업화 MOU",
+          "reason": "모트렉스가 닷과 업무협약을 맺고 교통약자 등을 위한 로보택시 인포테인먼트(IVI) 솔루션 'GAM' 사업화를 추진한다는 소식이 부각되며 상승함.",
+          "event_type": "NEW",
+          "theme": [
+            "자율주행차",
+            "로보택시"
+          ],
+          "origin_date": "2026-12-15"
+        },
+        "secondary_materials": [
+          {
+            "title": "EU 테슬라 자율주행 승인 가결 등 자율주행 테마 강세",
+            "event_type": "RECYCLED"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "닷",
+            "reason": "모트렉스와 로보택시 솔루션 'GAM' 사업화 업무협약을 체결한 파트너사",
+            "relation": "BUSINESS"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "모트렉스, 닷과 업무협약…로보택시 솔루션 'GAM' 사업화",
+            "date": "2026-12-15 08:19"
+          },
+          {
+            "headline": "[특징주] 모트렉스, 자율주행차 테마 강세 속 로보택시 행보 부각에 13%...",
+            "date": "2026-12-16 10:00"
+          }
+        ],
+        "summary": "모트렉스는 닷과의 로보택시 인포테인먼트 솔루션 'GAM' 사업화 업무협약 체결 소식 및 자율주행 테마 강세의 영향으로 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "모트렉스, 닷과 업무협약…로보택시 솔루션 'GAM' 사업화",
+        "모트렉스-닷, 로보택시 IVI 솔루션 사업화 MOU",
+        "모트렉스, 닷과 로보택시 솔루션 'GAM' 사업화 업무협약 체결",
+        "모트렉스·닷, 로보택시 인포테인먼트 'GAM' 사업화 맞손…교통약자 모...",
+        "모트렉스, 닷과 로보택시 솔루션 사업화 업무협약 체결",
+        "모트렉스, 닷과 로보택시 솔루션 'GAM' 사업화 업무협약",
+        "[특징주] 모트렉스, 자율주행차 테마 강세 속 로보택시 행보 부각에 13%...",
+        "모트렉스, 닷과 로보택시 인포테인먼트 솔루션 'GAM' 사업화 업무협약",
+        "EU 자동차기술위원회(TCMV), 테슬라 자율주행 사용 승인안 가결 소식 등에 자율주행차 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 08:19",
+          "title": "모트렉스, 닷과 업무협약…로보택시 솔루션 'GAM' 사업화",
+          "press": "view.asiae.co.kr",
+          "link": "https://view.asiae.co.kr/article/2026121508193935129"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 08:46",
+          "title": "모트렉스-닷, 로보택시 IVI 솔루션 사업화 MOU",
+          "press": "newsis.com",
+          "link": "https://www.newsis.com/view/NISX20261215_0003908928"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 08:49",
+          "title": "모트렉스, 닷과 로보택시 솔루션 'GAM' 사업화 업무협약 체결",
+          "press": "newspim.com",
+          "link": "https://www.newspim.com/news/view/20261215000083"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:06",
+          "title": "모트렉스·닷, 로보택시 인포테인먼트 'GAM' 사업화 맞손…교통약자 모...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306434"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 10:34",
+          "title": "모트렉스, 닷과 로보택시 솔루션 사업화 업무협약 체결",
+          "press": "newslock.co.kr",
+          "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142564"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 14:32",
+          "title": "모트렉스, 닷과 로보택시 솔루션 'GAM' 사업화 업무협약",
+          "press": "bloter.net",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681416"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:00",
+          "title": "[특징주] 모트렉스, 자율주행차 테마 강세 속 로보택시 행보 부각에 13%...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306489"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:44",
+          "title": "모트렉스, 닷과 로보택시 인포테인먼트 솔루션 'GAM' 사업화 업무협약",
+          "press": "the-stock.kr",
+          "link": "https://www.the-stock.kr/news/articleView.html?idxno=34090"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "EU 자동차기술위원회(TCMV), 테슬라 자율주행 사용 승인안 가결 소식 등에 자율주행차 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-16 23:46",
+          "title": "BMW iX3, '2026 올해의 안전한 차' 선정⋯ 전기차 안전성도 최고 등급",
+          "press": "테마뉴스·전기차 · autodaily.co.kr",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603085",
+          "theme_news": "전기차"
+        },
+        {
+          "datetime": "2026-12-16 20:10",
+          "title": "BMW iX3, 자동차안전도평가 10개 차종 중 1위… 전기차 안전성도 유일한...",
+          "press": "테마뉴스·전기차 · biztribune.co.kr",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364545",
+          "theme_news": "전기차"
+        },
+        {
+          "datetime": "2026-12-16 18:12",
+          "title": "BMW iX3, 안전 평가서 종합 최고점·전기차 유일 '1등급'",
+          "press": "테마뉴스·전기차 · m-i.kr",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2031963",
+          "theme_news": "전기차"
+        },
+        {
+          "datetime": "2026-12-17 00:33",
+          "title": "머스크 설득 2년만에… EU, 테슬라 자율주행 허용",
+          "press": "테마뉴스·자율주행 · chosun.com",
+          "link": "https://www.chosun.com/economy/auto/2026/12/17/Q2NOV2R6EBCMHGJSD7PS7OEJ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "theme_news": "자율주행"
+        },
+        {
+          "datetime": "2026-12-16 21:50",
+          "title": "EU 테슬라 자율주행 허용에도 한국은 \"안전성 확보해야\"(종합)",
+          "press": "테마뉴스·자율주행 · yna.co.kr",
+          "link": "https://www.yna.co.kr/view/AKR20261216186400003?input=1195m",
+          "theme_news": "자율주행"
+        },
+        {
+          "datetime": "2026-12-16 18:18",
+          "title": "EU, ‘테슬라 자율주행’ 27개국 전역 허용…머스크 “지지 감사”",
+          "press": "테마뉴스·자율주행 · news.kbs.co.kr",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740508&ref=A",
+          "theme_news": "자율주행"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "로봇"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "071090",
+      "name": "하이스틸",
+      "rate": 9.34,
+      "trading_value": 8100022620.0,
+      "summary": "하이스틸은 지난해 매출의 약 69%에 달하는 1,780억 원 규모의 미국 배관용 강관 공급계약 체결 모멘텀과 트럼프의 '알래스카 LNG' 재언급에 따른 강관주 전반의 강세로 상승했다.",
+      "analysis": {
+        "stock": "하이스틸",
+        "main_material": {
+          "title": "1,780억 원 규모 배관용 강관 공급계약 체결",
+          "reason": "지난해 매출액 대비 69%에 달하는 대규모 미국향 배관용 강관 공급계약 체결 소식이 지속되며 주가 상승 모멘텀으로 작용했다.",
+          "event_type": "CONFIRMATION",
+          "theme": [
+            "강관주",
+            "철강",
+            "알래스카 LNG"
+          ],
+          "origin_date": "2026-12-14"
+        },
+        "secondary_materials": [
+          {
+            "title": "트럼프 '알래스카 LNG' 재언급에 따른 강관주 강세",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "KBI동양철관",
+            "reason": "강관업체 관련주 강세 속 동반 급등",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "이렘",
+            "reason": "강관업체 관련주로 함께 부각",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "넥스틸",
+            "reason": "알래스카 LNG 수급 관련주로 함께 언급",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "하이스틸, 1780억원 규모 배관용 강관 공급계약 체결…지난해 매출액 대...",
+            "date": "2026-12-14 14:16"
+          },
+          {
+            "headline": "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에 10...",
+            "date": "2026-12-16 15:04"
+          }
+        ],
+        "summary": "하이스틸은 지난해 매출의 약 69%에 달하는 1,780억 원 규모의 미국 배관용 강관 공급계약 체결 모멘텀과 트럼프의 '알래스카 LNG' 재언급에 따른 강관주 전반의 강세로 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "하이스틸, 매출 69.39% 규모 미국 배관용 강관 공급 계약 체결",
+        "하이스틸, 1780억원 규모 배관용 강관 공급계약 체결…지난해 매출액 대...",
+        "하이스틸, 美·日 송유관 1781억 수주…연매출 70% 한번에",
+        "하이스틸, 美 법인에 1780억 규모 배관용 강관 공급",
+        "하이스틸, 1,700억원 규모 미국 프로젝트 수주",
+        "하이스틸, 2025년 매출 69% 규모 강관 공급 계약",
+        "하이스틸, 미국향 1781억 송유관 수주…韓·美·日 에너지 협력 '첫발'",
+        "강관업체 관련주 대체로 강세…KBI동양철관 17% 급등, 이렘·하이스틸도...",
+        "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 영향 +6%대 상승",
+        "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에 10...",
+        "하이스틸·넥스틸로 번진 알래스카 LNG 수급...발주·납품 실효성 따져보...",
+        "철강 중소형/ 강관업체(Steel pipe)/ 남-북-러 가스관사업 테마 상승 속 1,780.80억원(최근 매출액대비 69.39%) 규모 공급계약 체결 모멘텀 지속에 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 14:14",
+          "title": "하이스틸, 매출 69.39% 규모 미국 배관용 강관 공급 계약 체결",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300549"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 14:16",
+          "title": "하이스틸, 1780억원 규모 배관용 강관 공급계약 체결…지난해 매출액 대...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636077"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 15:18",
+          "title": "하이스틸, 美·日 송유관 1781억 수주…연매출 70% 한번에",
+          "press": "newstopkorea.com",
+          "link": "https://www.newstopkorea.com/ko-kr/articles/49705"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 16:06",
+          "title": "하이스틸, 美 법인에 1780억 규모 배관용 강관 공급",
+          "press": "financialpost.co.kr",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306737"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 19:12",
+          "title": "하이스틸, 1,700억원 규모 미국 프로젝트 수주",
+          "press": "snmnews.com",
+          "link": "http://www.snmnews.com/news/articleView.html?idxno=578706"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 02:46",
+          "title": "하이스틸, 2025년 매출 69% 규모 강관 공급 계약",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=422424"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 08:58",
+          "title": "하이스틸, 미국향 1781억 송유관 수주…韓·美·日 에너지 협력 '첫발'",
+          "press": "ferrotimes.com",
+          "link": "http://www.ferrotimes.com/news/articleView.html?idxno=52071"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 10:38",
+          "title": "강관업체 관련주 대체로 강세…KBI동양철관 17% 급등, 이렘·하이스틸도...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636638"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 11:22",
+          "title": "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 영향 +6%대 상승",
+          "press": "jeonmae.co.kr",
+          "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323081"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 15:04",
+          "title": "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에 10...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306527"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:02",
+          "title": "하이스틸·넥스틸로 번진 알래스카 LNG 수급...발주·납품 실효성 따져보...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514896"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "철강 중소형/ 강관업체(Steel pipe)/ 남-북-러 가스관사업 테마 상승 속 1,780.80억원(최근 매출액대비 69.39%) 규모 공급계약 체결 모멘텀 지속에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-16 13:28",
+          "title": "[특징주] KBI동양철관, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에...",
+          "press": "테마뉴스·강관 · widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306501",
+          "theme_news": "강관"
+        }
+      ],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "철강/금속",
+        "LNG/가스"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "092870",
+      "name": "엑시콘",
+      "rate": 12.35,
+      "trading_value": 19547504800.0,
+      "summary": "엑시콘은 차세대 인터페이스 CXL 기대감 및 반도체 관련주 상승 흐름을 타고 상승했다.",
+      "analysis": {
+        "stock": "엑시콘",
+        "main_material": {
+          "title": "차세대 인터페이스 CXL 기대감 부각",
+          "reason": "차세대 인터페이스인 CXL(Compute Express Link) 관련 수혜 기대감이 유입되며 주가가 상승했다.",
+          "event_type": "FOLLOW_UP",
+          "theme": [
+            "CXL",
+            "반도체"
+          ],
+          "origin_date": "2026-12-16"
+        },
+        "secondary_materials": [
+          {
+            "title": "트럼프의 대중국 반도체 수출 언급에 따른 반도체 관련주 상승",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "티엘비",
+            "reason": "CXL 관련주로 함께 언급됨",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "차세대 인터페이스 CXL에 들썩이는데… 엑시콘·티엘비 주가 향방 가를...",
+            "date": "2026-12-16 14:24"
+          },
+          {
+            "headline": "트럼프 '美, 중국에 더 많은 반도체 수출 용의' 언급 소식 등에 반도체 관련주 상승 속 급등",
+            "date": "2026-12-16 17:00"
+          }
+        ],
+        "summary": "엑시콘은 차세대 인터페이스 CXL 기대감 및 반도체 관련주 상승 흐름을 타고 상승했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "차세대 인터페이스 CXL에 들썩이는데… 엑시콘·티엘비 주가 향방 가를...",
+        "트럼프 \"美, 중국에 더 많은 반도체 수출 용의\" 언급 소식 등에 반도체 관련주 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:24",
+          "title": "차세대 인터페이스 CXL에 들썩이는데… 엑시콘·티엘비 주가 향방 가를...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514788"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 17:00",
+          "title": "트럼프 \"美, 중국에 더 많은 반도체 수출 용의\" 언급 소식 등에 반도체 관련주 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "infostock_checked": true,
+      "std_themes": [
+        "AI반도체/HBM",
+        "반도체",
+        "전력설비"
+      ],
+      "streak": 1
+    }
+  ],
+  "20261217": [
+    {
+      "code": "136540",
+      "name": "윈스테크넷",
+      "rate": 31.35,
+      "trading_value": 112859447850.0,
+      "summary": "윈스테크넷은 자회사 딥포인트와 함께 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과해 고성능 AI 활용 권한을 확보했다는 소식에 급등했다.",
+      "analysis": {
+        "stock": "윈스테크넷",
+        "main_material": {
+          "title": "앤트로픽 사이버보안 검증(CVP) 심사 통과",
+          "reason": "자회사 딥포인트와 함께 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과하여 고성능 AI 모델 활용 권한(레드팀 및 디펜스 권한)을 확보하고 AI 기반 보안 기술 발전 기대감이 부각됨.",
+          "event_type": "NEW",
+          "theme": [
+            "보안주",
+            "AI 보안",
+            "인공지능"
+          ],
+          "origin_date": "2026-12-17"
+        },
+        "secondary_materials": [
+          {
+            "title": "정보보안주 테마 전반의 강세",
+            "event_type": "MARKET_THEME"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "딥포인트",
+            "reason": "윈스테크넷의 자회사로 함께 앤트로픽 CVP 심사를 통과하여 디펜스 권한을 획득함.",
+            "relation": "BUSINESS"
+          },
+          {
+            "stock": "벨로크",
+            "reason": "해킹 우려 및 정보보안주 테마 상승 속 동반 상승함.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "안랩",
+            "reason": "보안주 테마 상승 속 함께 급등함.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한...",
+            "date": "2026-12-17 10:58"
+          },
+          {
+            "headline": "보안주(정보) 테마 상승 속 자회사 딥포인트와 앤트로픽 사이버보안 검증 프로그램(CVP) 심사 통과 소식에 급등",
+            "date": "2026-12-17 17:00"
+          }
+        ],
+        "summary": "윈스테크넷은 자회사 딥포인트와 함께 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과해 고성능 AI 활용 권한을 확보했다는 소식에 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한...",
+        "윈스테크넷·딥포인트, 앤트로픽 고성능 AI 보안 활용 권한 확보",
+        "윈스테크넷, 앤트로픽 사이버보안 검증 '뚫었다'…\"고도화 AI 모델 활용...",
+        "윈스테크넷·딥포인트, 앤트로픽 사이버보안 검증 통과",
+        "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과…각각 레드팀ㆍ방어 권한...",
+        "윈스테크넷 주가 22% 급등…앤트로픽 AI 보안 권한 확보, 의미는?",
+        "[특징주] 윈스테크넷, 앤트로픽 AI 보안 검증 통과·보안주 강세에 22%대...",
+        "[특징주] 벨로크, 해킹 우려 속 정보보안주 급등에 11%대 상승",
+        "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과...AI 보안 검증·방어 권...",
+        "윈스테크넷 21.53% 뛰어…거래대금 1,194억 원, 26~50위 상승률 선두",
+        "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과",
+        "[시큐리티 포커스] SK쉴더스 '5대 보안 인사이트'·윈스테크넷 '앤트로픽...",
+        "윈스테크넷-딥포인트, 앤트로픽 '사이버보안 검증 프로그램' 심사 통과",
+        "[특징주] 보안주, 연일 '불기둥'…안랩·윈스테크넷·엔키화이트햇 20%대...",
+        "[오늘의 특징주] 삼기·자화전자 상한가…휴머노이드 로봇 공급망 기대...",
+        "보안주(정보) 테마 상승 속 자회사 딥포인트와 앤트로픽 사이버보안 검증 프로그램(CVP) 심사 통과 소식에 급등"
+      ],
+      "articles": [
+        {
+          "time": "10:58",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:58",
+          "title": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한...",
+          "press": "boannews.com",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148063"
+        },
+        {
+          "time": "11:06",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:06",
+          "title": "윈스테크넷·딥포인트, 앤트로픽 고성능 AI 보안 활용 권한 확보",
+          "press": "paxetv.com",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=289664"
+        },
+        {
+          "time": "11:10",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:10",
+          "title": "윈스테크넷, 앤트로픽 사이버보안 검증 '뚫었다'…\"고도화 AI 모델 활용...",
+          "press": "newsprime.co.kr",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=759643"
+        },
+        {
+          "time": "11:26",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:26",
+          "title": "윈스테크넷·딥포인트, 앤트로픽 사이버보안 검증 통과",
+          "press": "datanet.co.kr",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301380"
+        },
+        {
+          "time": "11:36",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:36",
+          "title": "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과…각각 레드팀ㆍ방어 권한...",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2662154"
+        },
+        {
+          "time": "13:08",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:08",
+          "title": "윈스테크넷 주가 22% 급등…앤트로픽 AI 보안 권한 확보, 의미는?",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303012"
+        },
+        {
+          "time": "13:22",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:22",
+          "title": "[특징주] 윈스테크넷, 앤트로픽 AI 보안 검증 통과·보안주 강세에 22%대...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306568"
+        },
+        {
+          "time": "13:34",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:34",
+          "title": "[특징주] 벨로크, 해킹 우려 속 정보보안주 급등에 11%대 상승",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306570"
+        },
+        {
+          "time": "13:44",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:44",
+          "title": "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과...AI 보안 검증·방어 권...",
+          "press": "dailysecu.com",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210303"
+        },
+        {
+          "time": "13:54",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:54",
+          "title": "윈스테크넷 21.53% 뛰어…거래대금 1,194억 원, 26~50위 상승률 선두",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246031"
+        },
+        {
+          "time": "14:24",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:24",
+          "title": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과",
+          "press": "hansbiz.co.kr",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895478"
+        },
+        {
+          "time": "16:06",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:06",
+          "title": "[시큐리티 포커스] SK쉴더스 '5대 보안 인사이트'·윈스테크넷 '앤트로픽...",
+          "press": "newsworks.co.kr",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907172"
+        },
+        {
+          "time": "16:42",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:42",
+          "title": "윈스테크넷-딥포인트, 앤트로픽 '사이버보안 검증 프로그램' 심사 통과",
+          "press": "it-b.co.kr",
+          "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91180"
+        },
+        {
+          "time": "16:59",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:59",
+          "title": "[특징주] 보안주, 연일 '불기둥'…안랩·윈스테크넷·엔키화이트햇 20%대...",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9733"
+        },
+        {
+          "time": "17:46",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:46",
+          "title": "[오늘의 특징주] 삼기·자화전자 상한가…휴머노이드 로봇 공급망 기대...",
+          "press": "ppss.kr",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=327193"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:00",
+          "title": "보안주(정보) 테마 상승 속 자회사 딥포인트와 앤트로픽 사이버보안 검증 프로그램(CVP) 심사 통과 소식에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "보안"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "059090",
+      "name": "미코",
+      "rate": 14.93,
+      "trading_value": 45770736250.0,
+      "summary": "미코는 자회사 현대중공업파워시스템의 흡수합병 추진 소식과 수소연료전지(SOFC) 테마 강세에 힘입어 급등했다.",
+      "analysis": {
+        "stock": "미코",
+        "main_material": {
+          "title": "비상장 자회사 현대중공업파워시스템 흡수합병 추진",
+          "reason": "발전설비 자회사인 현대중공업파워시스템이 상장 모사인 미코를 흡수합병하는 방안을 추진하고 실사에 착수했다는 소식이 전해지며 주가가 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "수소에너지",
+            "고체산화물연료전지(SOFC)"
+          ],
+          "origin_date": "2026-12-17"
+        },
+        "secondary_materials": [
+          {
+            "title": "데이터센터 전력 해법 SOFC 직격 수혜 기대",
+            "event_type": "FOLLOW_UP"
+          },
+          {
+            "title": "미국 반도체지수 급등에 따른 반도체 관련주 동반 강세",
+            "event_type": "MARKET_THEME"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "엘티씨",
+            "reason": "고체산화물 연료전지(SOFC) 관련주로 함께 부각됨",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[단독] 현대중공업파워시스템, 상장 모회사 미코 흡수합병 추진... 중복...",
+            "date": "2026-12-17 11:22"
+          },
+          {
+            "headline": "반도체 관련주/ 고체산화물 연료전지(SOFC)/ 수소에너지(수소차/연료전지 등) 테마 상승 속 자회사 현대중공업파워시스템의 동사 흡수합병 추진 소식 등에 급등",
+            "date": "2026-12-17 17:00"
+          }
+        ],
+        "summary": "미코는 자회사 현대중공업파워시스템의 흡수합병 추진 소식과 수소연료전지(SOFC) 테마 강세에 힘입어 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "우지원 둘째딸 '한예종' 합격... 첫째딸 '미코 진' 이어 겹경사 맞은 아...",
+        "우지원, ‘자식 농사’ 대박?…첫째 딸은 미코 ‘진’, 둘째 딸은 한예...",
+        "우지원, 자식 농사 대박이네...첫째딸 미코 진에 이어 둘째딸 한예종 합...",
+        "‘미코 진’ 아빠 우지원 겹경사…둘째 딸 한예종 합격, 포즈부터 압도...",
+        "우지원 둘째 딸, 한예종 무용원 합격…미코 '진' 첫째 딸 이어 '자식농사...",
+        "우지원 두딸 대박 경사..서윤 미코眞→나윤 한예종 합격 \"눈물겹다\"[스타...",
+        "\"자식농사 대박\" 우지원, 첫째 딸 미코 眞 이어 둘째 딸 한예종 합격",
+        "데이터센터 전력 해법으로 부상… SOFC 직격 수혜주 엘티씨·미코",
+        "미코 NXT 애프터마켓 2만2050원…KRX 종가보다 700원 높아",
+        "[특징주] 반도체주, 美 반도체지수 6% 급등.. 일제히 '강세'",
+        "[특징주] 코미코 주가 7%대↑... 삼성전자·SK하이닉스 동반 상승",
+        "미코·티앤이코리아 주가 두자릿수 상승률…고체산화물 연료전지(SOFC) 관...",
+        "[단독] 현대중공업파워시스템, 상장 모회사 미코 흡수합병 추진... 중복...",
+        "미코 15.46% 뛰어 2만4650원…누적 매출 1조원 넘어",
+        "[특징주] 외국인, 삼성전자·아주IB투자 매수…기관도 삼성전자 선호",
+        "반도체 관련주/ 고체산화물 연료전지(SOFC)/ 수소에너지(수소차/연료전지 등) 테마 상승 속 자회사 현대중공업파워시스템의 동사 흡수합병 추진 소식 등에 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 18:52",
+          "title": "우지원 둘째딸 '한예종' 합격... 첫째딸 '미코 진' 이어 겹경사 맞은 아...",
+          "press": "insight.co.kr",
+          "link": "https://www.insight.co.kr/news/586127"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 21:01",
+          "title": "우지원, ‘자식 농사’ 대박?…첫째 딸은 미코 ‘진’, 둘째 딸은 한예...",
+          "press": "biz.heraldcorp.com",
+          "link": "https://biz.heraldcorp.com/article/10969160?ref=naver"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 21:16",
+          "title": "우지원, 자식 농사 대박이네...첫째딸 미코 진에 이어 둘째딸 한예종 합...",
+          "press": "joynews24.com",
+          "link": "http://www.joynews24.com/view/2037291"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 06:02",
+          "title": "‘미코 진’ 아빠 우지원 겹경사…둘째 딸 한예종 합격, 포즈부터 압도...",
+          "press": "sportsseoul.com",
+          "link": "https://www.sportsseoul.com/news/read/1656530?ref=naver"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 08:29",
+          "title": "우지원 둘째 딸, 한예종 무용원 합격…미코 '진' 첫째 딸 이어 '자식농사...",
+          "press": "fnnews.com",
+          "link": "https://www.fnnews.com/news/202612150819544325"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 11:28",
+          "title": "우지원 두딸 대박 경사..서윤 미코眞→나윤 한예종 합격 \"눈물겹다\"[스타...",
+          "press": "starnewskorea.com",
+          "link": "https://www.starnewskorea.com/star/2026/12/15/2026121511203597369"
+        },
+        {
+          "time": "12/15",
+          "date": "2026-12-15",
+          "datetime": "2026-12-15 13:56",
+          "title": "\"자식농사 대박\" 우지원, 첫째 딸 미코 眞 이어 둘째 딸 한예종 합격",
+          "press": "tvdaily.co.kr",
+          "link": "http://www.tvdaily.co.kr/read.php3?aid=17973080761813499002"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 14:58",
+          "title": "데이터센터 전력 해법으로 부상… SOFC 직격 수혜주 엘티씨·미코",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514801"
+        },
+        {
+          "time": "03:50",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 03:50",
+          "title": "미코 NXT 애프터마켓 2만2050원…KRX 종가보다 700원 높아",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=423801"
+        },
+        {
+          "time": "09:24",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:24",
+          "title": "[특징주] 반도체주, 美 반도체지수 6% 급등.. 일제히 '강세'",
+          "press": "g-enews.com",
+          "link": "https://www.g-enews.com/view.php?ud=20261217091158799744093b5d4e_1"
+        },
+        {
+          "time": "09:28",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:28",
+          "title": "[특징주] 코미코 주가 7%대↑... 삼성전자·SK하이닉스 동반 상승",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200100"
+        },
+        {
+          "time": "10:42",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:42",
+          "title": "미코·티앤이코리아 주가 두자릿수 상승률…고체산화물 연료전지(SOFC) 관...",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637045"
+        },
+        {
+          "time": "11:22",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:22",
+          "title": "[단독] 현대중공업파워시스템, 상장 모회사 미코 흡수합병 추진... 중복...",
+          "press": "biz.chosun.com",
+          "link": "https://biz.chosun.com/stock/market_trend/2026/12/17/O3BH2MZRWJEDNH6OQTJWNRGYHM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+        },
+        {
+          "time": "14:14",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:14",
+          "title": "미코 15.46% 뛰어 2만4650원…누적 매출 1조원 넘어",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246069"
+        },
+        {
+          "time": "14:40",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:40",
+          "title": "[특징주] 외국인, 삼성전자·아주IB투자 매수…기관도 삼성전자 선호",
+          "press": "newstnt.com",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=734666"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:00",
+          "title": "반도체 관련주/ 고체산화물 연료전지(SOFC)/ 수소에너지(수소차/연료전지 등) 테마 상승 속 자회사 현대중공업파워시스템의 동사 흡수합병 추진 소식 등에 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "지배구조/M&A"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "025770",
+      "name": "한국정보통신",
+      "rate": 15.76,
+      "trading_value": 98592233520.0,
+      "summary": "한국정보통신은 당일 장중 주가 급등과 함께 주식담보 계약 정정 사항이 공개되며 매수세가 유입되어 상승했다.",
+      "analysis": {
+        "stock": "한국정보통신",
+        "main_material": {
+          "title": "장중 주가 급등 및 주식담보 계약 정정",
+          "reason": "당일 장중 17.68%까지 급등하는 흐름 속에서 주식담보 계약 정정 공시가 공개되며 시장의 관심을 받았다.",
+          "event_type": "NEW",
+          "theme": [
+            "핀테크",
+            "결제"
+          ],
+          "origin_date": "2026-12-17"
+        },
+        "secondary_materials": [
+          {
+            "title": "누적 매출 증가 및 영업이익 감소 실적 발표",
+            "event_type": "RECYCLED"
+          }
+        ],
+        "related_stocks": [],
+        "evidence": [
+          {
+            "headline": "한국정보통신 장중 17.68% 올라…주식담보 계약 정정도 공개",
+            "date": "2026-12-17 13:46"
+          }
+        ],
+        "summary": "한국정보통신은 당일 장중 주가 급등과 함께 주식담보 계약 정정 사항이 공개되며 매수세가 유입되어 상승했다.",
+        "confidence": "MEDIUM"
+      },
+      "headlines": [
+        "한국정보통신 1만240원 마감…누적 매출 늘고 영업익 줄어",
+        "[종목 브리핑] 한국정보통신 이틀째 하락…1만240원 마감",
+        "[인사] 한국정보통신진흥협회(KAIT)",
+        "[인사]한국정보통신진흥협회(KAIT)",
+        "[인사] 한국정보통신진흥협회(KAIT)",
+        "[인사] 한국정보통신진흥협회(KAIT)",
+        "[인사] 한국정보통신진흥협회",
+        "[인사] 한국정보통신진흥협회(KAIT)",
+        "[인사] 한국정보통신진흥협회(KAIT)",
+        "한국정보통신 장중 17.68% 올라…주식담보 계약 정정도 공개",
+        "[인사] 한국정보통신진흥협회(KAIT)",
+        "[인사] 한국정보통신진흥협회"
+      ],
+      "articles": [
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 16:12",
+          "title": "한국정보통신 1만240원 마감…누적 매출 늘고 영업익 줄어",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245803"
+        },
+        {
+          "time": "06:54",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 06:54",
+          "title": "[종목 브리핑] 한국정보통신 이틀째 하락…1만240원 마감",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=423882"
+        },
+        {
+          "time": "09:39",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:39",
+          "title": "[인사] 한국정보통신진흥협회(KAIT)",
+          "press": "etnews.com",
+          "link": "https://www.etnews.com/20261217000074"
+        },
+        {
+          "time": "09:40",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:40",
+          "title": "[인사]한국정보통신진흥협회(KAIT)",
+          "press": "news.bbsi.co.kr",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125413"
+        },
+        {
+          "time": "09:47",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:47",
+          "title": "[인사] 한국정보통신진흥협회(KAIT)",
+          "press": "edaily.co.kr",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02197606645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "time": "09:52",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:52",
+          "title": "[인사] 한국정보통신진흥협회(KAIT)",
+          "press": "news1.kr",
+          "link": "https://www.news1.kr/it-science/cc-newmedia/6389813"
+        },
+        {
+          "time": "10:00",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:00",
+          "title": "[인사] 한국정보통신진흥협회",
+          "press": "dnews.co.kr",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612170944195130716"
+        },
+        {
+          "time": "10:08",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:08",
+          "title": "[인사] 한국정보통신진흥협회(KAIT)",
+          "press": "ddaily.co.kr",
+          "link": "https://www.ddaily.co.kr/page/view/2026121710070989174"
+        },
+        {
+          "time": "10:14",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:14",
+          "title": "[인사] 한국정보통신진흥협회(KAIT)",
+          "press": "digitaltoday.co.kr",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723336"
+        },
+        {
+          "time": "13:46",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:46",
+          "title": "한국정보통신 장중 17.68% 올라…주식담보 계약 정정도 공개",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246023"
+        },
+        {
+          "time": "14:00",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:00",
+          "title": "[인사] 한국정보통신진흥협회(KAIT)",
+          "press": "goodkyung.com",
+          "link": "https://www.goodkyung.com/news/articleView.html?idxno=294591"
+        },
+        {
+          "time": "19:02",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 19:02",
+          "title": "[인사] 한국정보통신진흥협회",
+          "press": "public25.com",
+          "link": "https://www.public25.com/news/articleView.html?idxno=60443"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "general",
+      "std_themes": [],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "rate": 30.0,
+      "trading_value": 315904380000.0,
+      "summary": "안랩은 잇따른 해킹 사고와 AI 보안 위협 속에서 정보보안 수요 확대 기대감이 부각되며 상한가(30.00%)를 기록했다.",
+      "analysis": {
+        "stock": "안랩",
+        "main_material": {
+          "title": "잇따른 해킹 피해 및 보안 위협",
+          "reason": "해킹 사고가 속출하고 AI 해킹 우려와 금융권 보안 투자 확대 필요성이 부각되면서 정보보안주 전반의 매수세가 유입되어 상한가를 기록함.",
+          "event_type": "NEW",
+          "theme": [
+            "보안주",
+            "정보보안",
+            "AI 보안"
+          ],
+          "origin_date": "2026-12-17"
+        },
+        "secondary_materials": [
+          {
+            "title": "AI 보안 및 규제 수혜 기대감",
+            "event_type": "FOLLOW_UP"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "엔키화이트햇",
+            "reason": "해킹 공포 및 정보보안주 강세 테마로 동반 상승함.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "윈스테크넷",
+            "reason": "보안주 강세 테마로 동반 부각됨.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "지니언스",
+            "reason": "금융권 보안 투자 확대 수혜 기대감으로 함께 주목받음.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[특징주]",
+            "date": "2026-12-17 11:02"
+          },
+          {
+            "headline": "안랩, AI 보안·규제 수혜 업고 '질주'…시총 3조 보안 대장주 굳힌다",
+            "date": "2026-12-17 13:22"
+          },
+          {
+            "headline": "AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등에 보안주(정보) 테마 상승 속 급등",
+            "date": "2026-12-17 17:00"
+          }
+        ],
+        "summary": "안랩은 잇따른 해킹 사고와 AI 보안 위협 속에서 정보보안 수요 확대 기대감이 부각되며 상한가(30.00%)를 기록했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[특징주]",
+        "[속보] 안랩 주가 19% 급등…장중 30만원 터치, VI 수차례 발동",
+        "[특징주] 윈스테크넷, 앤트로픽 AI 보안 검증 통과·보안주 강세에 22%대...",
+        "안랩, AI 보안·규제 수혜 업고 '질주'…시총 3조 보안 대장주 굳힌다",
+        "[특징주] 벨로크, 해킹 우려 속 정보보안주 급등에 11%대 상승",
+        "[특징주] 네오티스, 반도체 기판 테마 매수세 유입에 급등...PCB용 마이크...",
+        "안랩, 장중 30만원 넘어…인기 종목 가운데 상승률 1위",
+        "[특징주] 해킹 피해 속출에 보안주 주목…안랩, 21%대 상승",
+        "[ET특징주]안랩, 해킹 사고에 따른 보안 수요 확대 기대감에 상승세",
+        "[특징주] 테스, 국내 고객사 퀄 완료·미국 반도체 훈풍에 9만8000원선 돌...",
+        "코스닥 '활짝'...휴림로봇·안랩·지니언스·루닛 '껑충'",
+        "[오늘의 특징주] LG씨엔에스·안랩·예스티",
+        "[특징주] 보안주, 연일 '불기둥'…안랩·윈스테크넷·엔키화이트햇 20%대...",
+        "금융권 보안 투자 확대 불가피… 지니언스·안랩 등 관련주 주목을",
+        "[오늘의 특징주] 삼기·자화전자 상한가…휴머노이드 로봇 공급망 기대...",
+        "AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등에 보안주(정보) 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "11:02",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:02",
+          "title": "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[특징주]",
+          "press": "dailian.co.kr",
+          "link": "https://www.dailian.co.kr/news/view/1728473/?sc=Naver"
+        },
+        {
+          "time": "11:20",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 11:20",
+          "title": "[속보] 안랩 주가 19% 급등…장중 30만원 터치, VI 수차례 발동",
+          "press": "cbci.co.kr",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637065"
+        },
+        {
+          "time": "13:22",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:22",
+          "title": "[특징주] 윈스테크넷, 앤트로픽 AI 보안 검증 통과·보안주 강세에 22%대...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306568"
+        },
+        {
+          "time": "13:22",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:22",
+          "title": "안랩, AI 보안·규제 수혜 업고 '질주'…시총 3조 보안 대장주 굳힌다",
+          "press": "g-enews.com",
+          "link": "https://www.g-enews.com/view.php?ud=202612171136248628923c501012_1"
+        },
+        {
+          "time": "13:34",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:34",
+          "title": "[특징주] 벨로크, 해킹 우려 속 정보보안주 급등에 11%대 상승",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306570"
+        },
+        {
+          "time": "13:36",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:36",
+          "title": "[특징주] 네오티스, 반도체 기판 테마 매수세 유입에 급등...PCB용 마이크...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306571"
+        },
+        {
+          "time": "13:38",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:38",
+          "title": "안랩, 장중 30만원 넘어…인기 종목 가운데 상승률 1위",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245998"
+        },
+        {
+          "time": "14:16",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:16",
+          "title": "[특징주] 해킹 피해 속출에 보안주 주목…안랩, 21%대 상승",
+          "press": "ajunews.com",
+          "link": "https://www.ajunews.com/view/20261217141025246"
+        },
+        {
+          "time": "14:38",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:38",
+          "title": "[ET특징주]안랩, 해킹 사고에 따른 보안 수요 확대 기대감에 상승세",
+          "press": "etnews.com",
+          "link": "https://www.etnews.com/20261217000351"
+        },
+        {
+          "time": "15:24",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 15:24",
+          "title": "[특징주] 테스, 국내 고객사 퀄 완료·미국 반도체 훈풍에 9만8000원선 돌...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306616"
+        },
+        {
+          "time": "16:26",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:26",
+          "title": "코스닥 '활짝'...휴림로봇·안랩·지니언스·루닛 '껑충'",
+          "press": "choicenews.co.kr",
+          "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174126"
+        },
+        {
+          "time": "16:52",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:52",
+          "title": "[오늘의 특징주] LG씨엔에스·안랩·예스티",
+          "press": "bigtanews.co.kr",
+          "link": "https://www.bigtanews.co.kr/article/view/big202612170009"
+        },
+        {
+          "time": "16:59",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:59",
+          "title": "[특징주] 보안주, 연일 '불기둥'…안랩·윈스테크넷·엔키화이트햇 20%대...",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9733"
+        },
+        {
+          "time": "17:18",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:18",
+          "title": "금융권 보안 투자 확대 불가피… 지니언스·안랩 등 관련주 주목을",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515400"
+        },
+        {
+          "time": "17:46",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:46",
+          "title": "[오늘의 특징주] 삼기·자화전자 상한가…휴머노이드 로봇 공급망 기대...",
+          "press": "ppss.kr",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=327193"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:00",
+          "title": "AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등에 보안주(정보) 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "보안"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    },
+    {
+      "code": "042510",
+      "name": "라온시큐어",
+      "rate": 14.49,
+      "trading_value": 53448221000.0,
+      "summary": "라온시큐어는 해킹 피해 속출 및 AI 보안 우려 부각에 따른 정보보안 테마 전반의 매수세 유입으로 상승했습니다.",
+      "analysis": {
+        "stock": "라온시큐어",
+        "main_material": {
+          "title": "해킹 및 AI 보안 위협 속 정보보안주 강세",
+          "reason": "해킹 피해 속출 및 AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등으로 정보보안 테마에 매수세가 유입되며 급등함.",
+          "event_type": "NEW",
+          "theme": [
+            "보안주",
+            "생체인식",
+            "정보보안"
+          ],
+          "origin_date": "2026-12-17"
+        },
+        "secondary_materials": [
+          {
+            "title": "비대면 인증 확대 기대감에 따른 생체인식주 주목",
+            "event_type": "FOLLOW_UP"
+          },
+          {
+            "title": "투자경고종목 지정 및 매매거래정지 예고",
+            "event_type": "NEGATIVE"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "안랩",
+            "reason": "해킹 피해 확산에 따른 보안주 테마 동반 상승",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "벨로크",
+            "reason": "해킹 우려 속 정보보안주 동반 급등",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등에 보안주(정보)/ 양자암호/양자컴퓨팅 테마 상승 속 급등",
+            "date": "2026-12-17 17:00"
+          },
+          {
+            "headline": "해킹·위변조 공포가 키운 돈길?... 라온시큐어 15% 솟구치고 보안주 '폭...",
+            "date": "2026-12-17 16:18"
+          }
+        ],
+        "summary": "라온시큐어는 해킹 피해 속출 및 AI 보안 우려 부각에 따른 정보보안 테마 전반의 매수세 유입으로 상승했습니다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "[더벨][보안주 랠리, 옥석 가리기] 라온시큐어, 역성장에 가려진 '화이트...",
+        "라온시큐어 오후 2만8,300원…분기 흑자에도 1~9월 영업손실",
+        "라온시큐어, 투자경고종목 이어 주가 급등 시 매매거래정지 예고",
+        "[라온시큐어 리스크] 이순형·이정아, 금융보안 체계 전환… AI·디지털...",
+        "3만원 찍은 라온시큐어, 종가는 2만4150원…13.44% 하락",
+        "라온시큐어, 장중 3만원 찍고 13.44% 하락 마감",
+        "[특징주] 엔키화이트햇, 보안 테마 매수세 유입에 하루 만에 반등...공격...",
+        "비대면 인증 확대 기대… 라온시큐어 등 생체인식株 '함박웃음'",
+        "라온시큐어 주가, 급등세... 왜?",
+        "[특징주] 윈스테크넷, 앤트로픽 AI 보안 검증 통과·보안주 강세에 22%대...",
+        "[특징주] 벨로크, 해킹 우려 속 정보보안주 급등에 11%대 상승",
+        "라온시큐어 11.39% 상승…오전 2만6천원서 오후 2만6,900원",
+        "[특징주] 해킹 피해 속출에 보안주 주목…안랩, 21%대 상승",
+        "해킹·위변조 공포가 키운 돈길?... 라온시큐어 15% 솟구치고 보안주 '폭...",
+        "AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등에 보안주(정보)/ 양자암호/양자컴퓨팅 테마 상승 속 급등"
+      ],
+      "articles": [
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 11:02",
+          "title": "[더벨][보안주 랠리, 옥석 가리기] 라온시큐어, 역성장에 가려진 '화이트...",
+          "press": "thebell.co.kr",
+          "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091440301000107742"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 13:58",
+          "title": "라온시큐어 오후 2만8,300원…분기 흑자에도 1~9월 영업손실",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245034"
+        },
+        {
+          "time": "12/14",
+          "date": "2026-12-14",
+          "datetime": "2026-12-14 20:14",
+          "title": "라온시큐어, 투자경고종목 이어 주가 급등 시 매매거래정지 예고",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300796"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 12:52",
+          "title": "[라온시큐어 리스크] 이순형·이정아, 금융보안 체계 전환… AI·디지털...",
+          "press": "newsclaim.co.kr",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087141"
+        },
+        {
+          "time": "12/16",
+          "date": "2026-12-16",
+          "datetime": "2026-12-16 16:10",
+          "title": "3만원 찍은 라온시큐어, 종가는 2만4150원…13.44% 하락",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245798"
+        },
+        {
+          "time": "05:00",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 05:00",
+          "title": "라온시큐어, 장중 3만원 찍고 13.44% 하락 마감",
+          "press": "vegannews.co.kr",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=423831"
+        },
+        {
+          "time": "09:52",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 09:52",
+          "title": "[특징주] 엔키화이트햇, 보안 테마 매수세 유입에 하루 만에 반등...공격...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306556"
+        },
+        {
+          "time": "10:52",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:52",
+          "title": "비대면 인증 확대 기대… 라온시큐어 등 생체인식株 '함박웃음'",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515133"
+        },
+        {
+          "time": "10:54",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 10:54",
+          "title": "라온시큐어 주가, 급등세... 왜?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200172"
+        },
+        {
+          "time": "13:22",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:22",
+          "title": "[특징주] 윈스테크넷, 앤트로픽 AI 보안 검증 통과·보안주 강세에 22%대...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306568"
+        },
+        {
+          "time": "13:34",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:34",
+          "title": "[특징주] 벨로크, 해킹 우려 속 정보보안주 급등에 11%대 상승",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306570"
+        },
+        {
+          "time": "13:58",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 13:58",
+          "title": "라온시큐어 11.39% 상승…오전 2만6천원서 오후 2만6,900원",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246038"
+        },
+        {
+          "time": "14:16",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 14:16",
+          "title": "[특징주] 해킹 피해 속출에 보안주 주목…안랩, 21%대 상승",
+          "press": "ajunews.com",
+          "link": "https://www.ajunews.com/view/20261217141025246"
+        },
+        {
+          "time": "16:18",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 16:18",
+          "title": "해킹·위변조 공포가 키운 돈길?... 라온시큐어 15% 솟구치고 보안주 '폭...",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515340"
+        },
+        {
+          "time": "장마감",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 17:00",
+          "title": "AI 해킹 우려 지속, 구글 사이버 보안 특화 AI 공개 소식 등에 보안주(정보)/ 양자암호/양자컴퓨팅 테마 상승 속 급등",
+          "press": "인포스탁 증시요약",
+          "link": "https://infostock.co.kr/MarketNews/TodaySummary"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "보안"
+      ],
+      "streak": 1,
+      "infostock_checked": true
+    }
+  ],
+  "20261218": [
+    {
+      "code": "032190",
+      "name": "다우데이타",
+      "rate": 28.44,
+      "trading_value": 69429516750.0,
+      "summary": "다우데이타는 BTQ와의 양자보안 합작 추진 및 금융권 해킹 이슈 속 양자내성암호 진출 소식이 부각되며 상한가를 기록했다.",
+      "analysis": {
+        "stock": "다우데이타",
+        "main_material": {
+          "title": "BTQ 양자보안 사업 협력 및 양자내성암호 진출",
+          "reason": "BTQ와의 양자보안 합작 추진 및 금융 특화 양자내성암호 진출 소식이 전해지며 주가가 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "양자보안",
+            "보안주"
+          ],
+          "origin_date": "2026-12-18"
+        },
+        "secondary_materials": [
+          {
+            "title": "잇따른 금융권 해킹 사고 및 정부 보안대책에 따른 보안주 강세",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "페스카로",
+            "reason": "해킹 사고 및 보안주 강세 테마에 묶여 동반 상한가를 기록했다.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "오픈베이스",
+            "reason": "보안 테마 수급 유입으로 함께 강세를 보였다.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[특징주] 다우데이타, 금융 특화 양자내성암호 진출·보안주 강세에 2만...",
+            "date": "2026-12-18 09:42"
+          },
+          {
+            "headline": "다우데이타 주가 25% 급등…BTQ 양자보안 합작 추진, 최소 사용료 114억원...",
+            "date": "2026-12-18 11:32"
+          }
+        ],
+        "summary": "다우데이타는 BTQ와의 양자보안 합작 추진 및 금융권 해킹 이슈 속 양자내성암호 진출 소식이 부각되며 상한가를 기록했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "잇따른 해킹 사건에 보안주 동반상승…다우데이타 24%↑",
+        "다우데이타 주가, 급등세... 이유는?",
+        "[특징주] 보안株, 잇단 금융권 해킹 사고에 강세… 다우데이타, 27% 급등",
+        "[특징주] 다우데이타, 금융 특화 양자내성암호 진출·보안주 강세에 2만...",
+        "[특징주] 윈스테크넷, 국내 1위 IPS 기술력 부각…보안주 매수세 유입에...",
+        "[H-스톡]보안株, 잇단 금융권 해킹에 이틀째 강세···다우데이타 22%↑",
+        "다우데이타 주가 25% 급등…BTQ 양자보안 합작 추진, 최소 사용료 114억원...",
+        "[특징주] 다우데이타, 양자보안 사업 협력 보도에 상한가",
+        "다우데이타, 2만4750원 상한가…거래량 281만주 넘어",
+        "[특징주] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
+        "[특징주] 오픈베이스, 보안 테마 수급 유입에 강세…네트워크 보안·AI ...",
+        "[ET특징주]다우데이타, 양자보안 사업 협력 보도에 상승세",
+        "[특징주] 해킹 사고에 정부 보안대책까지…페스카로·다우데이타 상한가",
+        "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자...",
+        "[상한가 종목] 다우데이타-풍원정밀 이어 아이엠비디엑스 등 마감"
+      ],
+      "articles": [
+        {
+          "time": "09:25",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:25",
+          "title": "잇따른 해킹 사건에 보안주 동반상승…다우데이타 24%↑",
+          "press": "mt.co.kr",
+          "link": "https://www.mt.co.kr/stock/2026/12/18/2026121809241867363"
+        },
+        {
+          "time": "09:26",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:26",
+          "title": "다우데이타 주가, 급등세... 이유는?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200375"
+        },
+        {
+          "time": "09:36",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:36",
+          "title": "[특징주] 보안株, 잇단 금융권 해킹 사고에 강세… 다우데이타, 27% 급등",
+          "press": "biz.chosun.com",
+          "link": "https://biz.chosun.com/stock/stock_general/2026/12/18/S7L4I5RPMBARHFLVRYH5SNLZGI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+        },
+        {
+          "time": "09:42",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:42",
+          "title": "[특징주] 다우데이타, 금융 특화 양자내성암호 진출·보안주 강세에 2만...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306624"
+        },
+        {
+          "time": "09:46",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:46",
+          "title": "[특징주] 윈스테크넷, 국내 1위 IPS 기술력 부각…보안주 매수세 유입에...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306627"
+        },
+        {
+          "time": "10:34",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 10:34",
+          "title": "[H-스톡]보안株, 잇단 금융권 해킹에 이틀째 강세···다우데이타 22%↑",
+          "press": "finomy.com",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=270393"
+        },
+        {
+          "time": "11:32",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 11:32",
+          "title": "다우데이타 주가 25% 급등…BTQ 양자보안 합작 추진, 최소 사용료 114억원...",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303880"
+        },
+        {
+          "time": "13:28",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 13:28",
+          "title": "[특징주] 다우데이타, 양자보안 사업 협력 보도에 상한가",
+          "press": "ajunews.com",
+          "link": "https://www.ajunews.com/view/20261218132247789"
+        },
+        {
+          "time": "13:54",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 13:54",
+          "title": "다우데이타, 2만4750원 상한가…거래량 281만주 넘어",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246441"
+        },
+        {
+          "time": "14:22",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:22",
+          "title": "[특징주] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306684"
+        },
+        {
+          "time": "14:26",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:26",
+          "title": "[특징주] 오픈베이스, 보안 테마 수급 유입에 강세…네트워크 보안·AI ...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306686"
+        },
+        {
+          "time": "15:24",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 15:24",
+          "title": "[ET특징주]다우데이타, 양자보안 사업 협력 보도에 상승세",
+          "press": "etnews.com",
+          "link": "https://www.etnews.com/20261218000366"
+        },
+        {
+          "time": "17:26",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 17:26",
+          "title": "[특징주] 해킹 사고에 정부 보안대책까지…페스카로·다우데이타 상한가",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9793"
+        },
+        {
+          "time": "17:37",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 17:37",
+          "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자...",
+          "press": "ppss.kr",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=327492"
+        },
+        {
+          "time": "21:30",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 21:30",
+          "title": "[상한가 종목] 다우데이타-풍원정밀 이어 아이엠비디엑스 등 마감",
+          "press": "econonews.co.kr",
+          "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448899"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "보안"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "012210",
+      "name": "삼미금속",
+      "rate": 17.17,
+      "trading_value": 35084405160.0,
+      "summary": "삼미금속은 원전 테마에 매수세가 집중되고 발전설비 단조품 생산 및 과거 원전 부품 계약 이력이 부각되며 17% 이상 급등했다.",
+      "analysis": {
+        "stock": "삼미금속",
+        "main_material": {
+          "title": "원전 테마 수급 집중 및 발전설비 단조품 부각",
+          "reason": "원전주 전반에 매수세가 유입되는 가운데, 발전설비 단조품을 생산하며 두산에너빌리티 원전 부품 계약 이력이 부각되어 주가가 급등했다.",
+          "event_type": "NEW",
+          "theme": [
+            "원자력발전"
+          ],
+          "origin_date": "2026-12-18"
+        },
+        "secondary_materials": [
+          {
+            "title": "두산에너빌리티 원전 부품 121억원 계약 주목",
+            "event_type": "FOLLOW_UP"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "오르비텍",
+            "reason": "원전 테마로 동반 매수세가 유입되며 함께 급등함",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "두산에너빌리티",
+            "reason": "원전 부품 계약 등 사업적 연관성 존재",
+            "relation": "BUSINESS"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "원전주 다시 불붙었다… 삼미금속·오르비텍 급등에 매수 온기 확산",
+            "date": "2026-12-18 11:18"
+          },
+          {
+            "headline": "[특징주] 삼미금속, 원전 테마 수급 집중에 강세…발전설비 단조품 생산...",
+            "date": "2026-12-18 13:14"
+          },
+          {
+            "headline": "삼미금속 주가 17% 급등…두산에너빌리티 원전 부품 121억원 계약 주목",
+            "date": "2026-12-18 15:14"
+          }
+        ],
+        "summary": "삼미금속은 원전 테마에 매수세가 집중되고 발전설비 단조품 생산 및 과거 원전 부품 계약 이력이 부각되며 17% 이상 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "원전주 다시 불붙었다… 삼미금속·오르비텍 급등에 매수 온기 확산",
+        "[특징주] 오르비텍, 원전주 매수세 유입에 급등…방사선관리·원전해체...",
+        "[특징주] 삼미금속, 원전 테마 수급 집중에 강세…발전설비 단조품 생산...",
+        "삼미금속, 587만주 넘게 거래되며 17.10% 상승…장중 8490원",
+        "삼미금속 주가 17% 급등…두산에너빌리티 원전 부품 121억원 계약 주목"
+      ],
+      "articles": [
+        {
+          "time": "11:18",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 11:18",
+          "title": "원전주 다시 불붙었다… 삼미금속·오르비텍 급등에 매수 온기 확산",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515677"
+        },
+        {
+          "time": "11:38",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 11:38",
+          "title": "[특징주] 오르비텍, 원전주 매수세 유입에 급등…방사선관리·원전해체...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306677"
+        },
+        {
+          "time": "13:14",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 13:14",
+          "title": "[특징주] 삼미금속, 원전 테마 수급 집중에 강세…발전설비 단조품 생산...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306680"
+        },
+        {
+          "time": "13:58",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 13:58",
+          "title": "삼미금속, 587만주 넘게 거래되며 17.10% 상승…장중 8490원",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246450"
+        },
+        {
+          "time": "15:14",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 15:14",
+          "title": "삼미금속 주가 17% 급등…두산에너빌리티 원전 부품 121억원 계약 주목",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304058"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-18 17:08",
+          "title": "한수원, '하이누리' ISO 인증… AI 원전 운영 혁신",
+          "press": "테마뉴스·원전 · biztribune.co.kr",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364716",
+          "theme_news": "원전"
+        },
+        {
+          "datetime": "2026-12-18 17:00",
+          "title": "한수원, 원전 특화 AI 플랫폼 국제 인증…안전·책임 경영체계 구축",
+          "press": "테마뉴스·원전 · news2day.co.kr",
+          "link": "https://www.news2day.co.kr/article/20261218500286",
+          "theme_news": "원전"
+        },
+        {
+          "datetime": "2026-12-18 16:02",
+          "title": "한수원, 원전 특화 AI 플랫폼 '하이누리' 국제표준 인증 획득",
+          "press": "테마뉴스·원전 · newscj.com",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3458696",
+          "theme_news": "원전"
+        },
+        {
+          "datetime": "2026-12-18 20:14",
+          "title": "UC 버클리 조선 고문헌 4000책, '아사미문고'서 '김구문고'로",
+          "press": "테마뉴스·조선 · newsworks.co.kr",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907389",
+          "theme_news": "조선"
+        },
+        {
+          "datetime": "2026-12-18 20:02",
+          "title": "UC 버클리 소장 조선 고문헌 4천 권 '김구 문고' 명명",
+          "press": "테마뉴스·조선 · ytn.co.kr",
+          "link": "https://www.ytn.co.kr/_ln/0103_202612182002549836",
+          "theme_news": "조선"
+        },
+        {
+          "datetime": "2026-12-18 19:32",
+          "title": "일제강점기 반출 조선 고문헌, 美 UC 버클리 '김구문고' 편입",
+          "press": "테마뉴스·조선 · kfenews.co.kr",
+          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670357",
+          "theme_news": "조선"
+        }
+      ],
+      "news_source": "featured",
+      "std_themes": [
+        "원전"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "0015S0",
+      "name": "페스카로",
+      "rate": 27.57,
+      "trading_value": 6394220040.0,
+      "summary": "잇따른 해킹 사고 발생과 정부 보안 대책 수혜 기대감으로 보안주 테마에 매수세가 몰리며 급등함.",
+      "analysis": {
+        "stock": "페스카로",
+        "main_material": {
+          "title": "잇따른 해킹 사고와 보안주 동반 강세",
+          "reason": "금융권 등 잇단 해킹 사건 발생과 정부 보안 대책 마련 속에서 보안주 전반에 매수세가 유입되며 급등함.",
+          "event_type": "NEW",
+          "theme": [
+            "보안",
+            "차량용보안"
+          ],
+          "origin_date": "2026-12-18"
+        },
+        "secondary_materials": [
+          {
+            "title": "글로벌 IT기업 협력 및 완성차 사이버보안 프로젝트 논의 부각",
+            "event_type": "NEW"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "다우데이타",
+            "reason": "해킹 사고 및 보안주 테마 확산 속에서 동반 급등.",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "오픈베이스",
+            "reason": "보안 테마 수급 유입에 따른 동반 강세.",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "잇따른 해킹 사건에 보안주 동반상승…다우데이타 24%↑",
+            "date": "2026-12-18 09:25"
+          },
+          {
+            "headline": "페스카로, 글로벌 IT기업 손잡고 車 사이버보안 공급망 확대…국내외 완...",
+            "date": "2026-12-18 10:42"
+          },
+          {
+            "headline": "[특징주] 해킹 사고에 정부 보안대책까지…페스카로·다우데이타 상한가",
+            "date": "2026-12-18 17:26"
+          }
+        ],
+        "summary": "잇따른 해킹 사고 발생과 정부 보안 대책 수혜 기대감으로 보안주 테마에 매수세가 몰리며 급등함.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "잇따른 해킹 사건에 보안주 동반상승…다우데이타 24%↑",
+        "[특징주] 보안株, 잇단 금융권 해킹 사고에 강세… 다우데이타, 27% 급등",
+        "[특징주] 다우데이타, 금융 특화 양자내성암호 진출·보안주 강세에 2만...",
+        "[특징주] 윈스테크넷, 국내 1위 IPS 기술력 부각…보안주 매수세 유입에...",
+        "페스카로, 글로벌 IT기업 손잡고 車 사이버보안 공급망 확대…국내외 완...",
+        "페스카로, 1만원선 올라서며 24.88% 급등…차량 보안 사업 3분기 매출 12...",
+        "[특징주] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
+        "[특징주] 오픈베이스, 보안 테마 수급 유입에 강세…네트워크 보안·AI ...",
+        "[특징주] 해킹 사고에 정부 보안대책까지…페스카로·다우데이타 상한가"
+      ],
+      "articles": [
+        {
+          "time": "09:25",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:25",
+          "title": "잇따른 해킹 사건에 보안주 동반상승…다우데이타 24%↑",
+          "press": "mt.co.kr",
+          "link": "https://www.mt.co.kr/stock/2026/12/18/2026121809241867363"
+        },
+        {
+          "time": "09:36",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:36",
+          "title": "[특징주] 보안株, 잇단 금융권 해킹 사고에 강세… 다우데이타, 27% 급등",
+          "press": "biz.chosun.com",
+          "link": "https://biz.chosun.com/stock/stock_general/2026/12/18/S7L4I5RPMBARHFLVRYH5SNLZGI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+        },
+        {
+          "time": "09:42",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:42",
+          "title": "[특징주] 다우데이타, 금융 특화 양자내성암호 진출·보안주 강세에 2만...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306624"
+        },
+        {
+          "time": "09:46",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:46",
+          "title": "[특징주] 윈스테크넷, 국내 1위 IPS 기술력 부각…보안주 매수세 유입에...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306627"
+        },
+        {
+          "time": "10:42",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 10:42",
+          "title": "페스카로, 글로벌 IT기업 손잡고 車 사이버보안 공급망 확대…국내외 완...",
+          "press": "financialpost.co.kr",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307597"
+        },
+        {
+          "time": "14:04",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:04",
+          "title": "페스카로, 1만원선 올라서며 24.88% 급등…차량 보안 사업 3분기 매출 12...",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246455"
+        },
+        {
+          "time": "14:22",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:22",
+          "title": "[특징주] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306684"
+        },
+        {
+          "time": "14:26",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:26",
+          "title": "[특징주] 오픈베이스, 보안 테마 수급 유입에 강세…네트워크 보안·AI ...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306686"
+        },
+        {
+          "time": "17:26",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 17:26",
+          "title": "[특징주] 해킹 사고에 정부 보안대책까지…페스카로·다우데이타 상한가",
+          "press": "moneystorm.kr",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9793"
+        }
+      ],
+      "theme_news": [],
+      "news_source": "featured",
+      "std_themes": [
+        "보안"
+      ],
+      "streak": 1
+    },
+    {
+      "code": "115440",
+      "name": "우리넷",
+      "rate": 20.47,
+      "trading_value": 70757956840.0,
+      "summary": "우리넷은 정부의 국가 핵심 인프라 PQC(양자내성암호) 전환 촉진 소식과 양자암호통신 성장 전망 및 수혜 기대감이 부각되면서 급등했다.",
+      "analysis": {
+        "stock": "우리넷",
+        "main_material": {
+          "title": "정부 양자보안 및 PQC 전환 촉진 소식",
+          "reason": "정부의 국가 핵심 인프라 PQC(양자내성암호) 전환 촉진 소식과 증권가의 양자암호통신 수혜 전망이 부각되며 매수세가 유입되었다.",
+          "event_type": "FOLLOW_UP",
+          "theme": [
+            "양자암호통신",
+            "양자보안",
+            "통신장비"
+          ],
+          "origin_date": "2026-12-18"
+        },
+        "secondary_materials": [
+          {
+            "title": "광통신 및 통신장비 테마 강세",
+            "event_type": "RECYCLED"
+          }
+        ],
+        "related_stocks": [
+          {
+            "stock": "한국첨단소재",
+            "reason": "양자내성 보안 서비스 고도화 및 테마 강세 동반 상승",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "라이콤",
+            "reason": "광통신 관련 테마로 함께 묶임",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "코위버",
+            "reason": "광통신 및 통신장비 테마로 함께 묶임",
+            "relation": "MARKET_THEME"
+          },
+          {
+            "stock": "자람테크놀로지",
+            "reason": "통신장비 매수세 유입 테마 동반 상승",
+            "relation": "MARKET_THEME"
+          }
+        ],
+        "evidence": [
+          {
+            "headline": "[특징주] 우리넷, 증권가 양자암호통신 수혜 전망·테마 강세에 13%대 급...",
+            "date": "2026-12-18 09:42"
+          },
+          {
+            "headline": "[특징주] 양자보안주, 정부 국가 핵심 인프라 PQC 전환 촉진 소식에 상승...",
+            "date": "2026-12-18 14:54"
+          },
+          {
+            "headline": "우리넷 주가 21% 급등…양자암호 성장 전망·목표주가 2만5000원, 소송 변...",
+            "date": "2026-12-18 15:22"
+          }
+        ],
+        "summary": "우리넷은 정부의 국가 핵심 인프라 PQC(양자내성암호) 전환 촉진 소식과 양자암호통신 성장 전망 및 수혜 기대감이 부각되면서 급등했다.",
+        "confidence": "HIGH"
+      },
+      "headlines": [
+        "구리선 한계 넘는 광통신… 라이콤·우리넷·코위버 투자 기회 커지나",
+        "[특징주] 한국첨단소재, 양자내성 보안 서비스 고도화·테마 강세에 25%...",
+        "[특징주] 우리넷, 증권가 양자암호통신 수혜 전망·테마 강세에 13%대 급...",
+        "[특징주] 자람테크놀로지, 통신장비 매수세 유입에 급등…XGSPON 통신반도...",
+        "우리넷 주가, 급등세... 이유는?",
+        "우리넷, 1만3000원대 올라서며 16% 상승…거래대금 770억 원 넘어",
+        "[특징주] 양자보안주, 정부 국가 핵심 인프라 PQC 전환 촉진 소식에 상승...",
+        "우리넷 주가 21% 급등…양자암호 성장 전망·목표주가 2만5000원, 소송 변...",
+        "[오늘의 특징주] 현대모비스·우리넷·지투지바이오"
+      ],
+      "articles": [
+        {
+          "time": "12/17",
+          "date": "2026-12-17",
+          "datetime": "2026-12-17 06:32",
+          "title": "구리선 한계 넘는 광통신… 라이콤·우리넷·코위버 투자 기회 커지나",
+          "press": "pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514987"
+        },
+        {
+          "time": "09:30",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:30",
+          "title": "[특징주] 한국첨단소재, 양자내성 보안 서비스 고도화·테마 강세에 25%...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306619"
+        },
+        {
+          "time": "09:42",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:42",
+          "title": "[특징주] 우리넷, 증권가 양자암호통신 수혜 전망·테마 강세에 13%대 급...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306625"
+        },
+        {
+          "time": "09:48",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:48",
+          "title": "[특징주] 자람테크놀로지, 통신장비 매수세 유입에 급등…XGSPON 통신반도...",
+          "press": "widedaily.com",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306628"
+        },
+        {
+          "time": "09:56",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 09:56",
+          "title": "우리넷 주가, 급등세... 이유는?",
+          "press": "ggilbo.com",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200389"
+        },
+        {
+          "time": "14:20",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:20",
+          "title": "우리넷, 1만3000원대 올라서며 16% 상승…거래대금 770억 원 넘어",
+          "press": "job-post.co.kr",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246481"
+        },
+        {
+          "time": "14:54",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 14:54",
+          "title": "[특징주] 양자보안주, 정부 국가 핵심 인프라 PQC 전환 촉진 소식에 상승...",
+          "press": "etoday.co.kr",
+          "link": "https://www.etoday.co.kr/news/view/2662765"
+        },
+        {
+          "time": "15:22",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 15:22",
+          "title": "우리넷 주가 21% 급등…양자암호 성장 전망·목표주가 2만5000원, 소송 변...",
+          "press": "topstarnews.net",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304064"
+        },
+        {
+          "time": "16:48",
+          "date": "2026-12-18",
+          "datetime": "2026-12-18 16:48",
+          "title": "[오늘의 특징주] 현대모비스·우리넷·지투지바이오",
+          "press": "bigtanews.co.kr",
+          "link": "https://www.bigtanews.co.kr/article/view/big202612180009"
+        }
+      ],
+      "theme_news": [
+        {
+          "datetime": "2026-12-18 19:06",
+          "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투자…내년 3월 착공",
+          "press": "테마뉴스·데이터센터 · gpkorea.com",
+          "link": "https://www.gpkorea.com/news/articleView.html?idxno=149788",
+          "theme_news": "데이터센터"
+        },
+        {
+          "datetime": "2026-12-18 18:10",
+          "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투자… 내년 3월 착공",
+          "press": "테마뉴스·데이터센터 · digitalchosun.dizzo.com",
+          "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/18/2026121880235.html",
+          "theme_news": "데이터센터"
+        },
+        {
+          "datetime": "2026-12-18 21:38",
+          "title": "군산 새만금 AI 데이터센터, 내년 3월 착공",
+          "press": "테마뉴스·데이터센터 · kfenews.co.kr",
+          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670317",
+          "theme_news": "데이터센터"
+        },
+        {
+          "datetime": "2026-12-17 17:29",
+          "title": "中 CXMT, 통신장비업체 ZTE에 4천551억 투자…지분 3% 확보",
+          "press": "테마뉴스·통신장비 · yna.co.kr",
+          "link": "https://www.yna.co.kr/view/AKR20261217167900089?input=1195m",
+          "theme_news": "통신장비"
+        },
+        {
+          "datetime": "2026-12-18 11:29",
+          "title": "中 CXMT, 통신장비업체 ZTE에 4500억원 투자… AI 인프라 협력",
+          "press": "테마뉴스·통신장비 · biz.chosun.com",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/18/3W3ESBREQNBZ5AEWZORXZGFYFM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "theme_news": "통신장비"
+        },
+        {
+          "datetime": "2026-12-18 08:52",
+          "title": "해킹 막는 양자암호통신 시대…통신장비주 부활의 날갯짓",
+          "press": "테마뉴스·통신장비 · pinpointnews.co.kr",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515551",
+          "theme_news": "통신장비"
+        }
+      ],
+      "news_source": "featured",
+      "std_themes": [
+        "보안",
+        "광통신/통신장비"
+      ],
+      "streak": 1
+    }
+  ]
+}

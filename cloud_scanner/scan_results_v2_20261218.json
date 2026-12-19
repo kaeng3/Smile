@@ -1,0 +1,98 @@
+[
+  {
+    "code": "023590",
+    "name": "다우기술",
+    "close": 38950,
+    "rate": 7.596685082872928,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "017960",
+    "name": "한국카본",
+    "close": 13830,
+    "rate": 8.89763779527559,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "136540",
+    "name": "윈스테크넷",
+    "close": 25150,
+    "rate": 9.586056644880173,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "032620",
+    "name": "GC메디아이",
+    "close": 4290,
+    "rate": 6.319702602230483,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "012210",
+    "name": "삼미금속",
+    "close": 8740,
+    "rate": 12.774193548387098,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "115440",
+    "name": "우리넷",
+    "close": 13060,
+    "rate": 13.763066202090593,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "052460",
+    "name": "아이크래프트",
+    "close": 10090,
+    "rate": 11.123348017621145,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "297890",
+    "name": "HB솔루션",
+    "close": 1701,
+    "rate": 12.5,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "338220",
+    "name": "뷰노",
+    "close": 7720,
+    "rate": 11.3997113997114,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "389020",
+    "name": "자람테크놀로지",
+    "close": 12860,
+    "rate": 14.108251996450754,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "062970",
+    "name": "한국첨단소재",
+    "close": 2755,
+    "rate": 17.23404255319149,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "021040",
+    "name": "대호특수강",
+    "close": 2615,
+    "rate": 14.442013129102845,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

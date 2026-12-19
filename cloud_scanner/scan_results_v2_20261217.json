@@ -1,0 +1,90 @@
+[
+  {
+    "code": "001450",
+    "name": "현대해상",
+    "close": 44900,
+    "rate": 19.256308100929616,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "000370",
+    "name": "한화손해보험",
+    "close": 7345,
+    "rate": 12.480857580398162,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "053610",
+    "name": "프로텍",
+    "close": 79800,
+    "rate": 10.220994475138122,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "025770",
+    "name": "한국정보통신",
+    "close": 12210,
+    "rate": 15.188679245283017,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "136540",
+    "name": "윈스테크넷",
+    "close": 22950,
+    "rate": 15.55891238670695,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "032620",
+    "name": "GC메디아이",
+    "close": 4035,
+    "rate": 7.887700534759358,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "419050",
+    "name": "삼기에너지솔루션즈",
+    "close": 1805,
+    "rate": 13.379396984924623,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "456070",
+    "name": "이엔셀",
+    "close": 7060,
+    "rate": 15.359477124183007,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "065170",
+    "name": "비엘팜텍",
+    "close": 1669,
+    "rate": 7.469414037347071,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "263810",
+    "name": "상신전자",
+    "close": 3075,
+    "rate": 14.52513966480447,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "317240",
+    "name": "TS트릴리온",
+    "close": 5230,
+    "rate": 11.871657754010695,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]

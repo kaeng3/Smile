@@ -1,0 +1,66 @@
+[
+  {
+    "code": "332570",
+    "name": "PS일렉트로닉스",
+    "close": 8310,
+    "rate": 10.358565737051793,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "118990",
+    "name": "모트렉스",
+    "close": 6420,
+    "rate": 11.846689895470384,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "008970",
+    "name": "KBI동양철관",
+    "close": 1320,
+    "rate": 19.026149684400362,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "038290",
+    "name": "마크로젠",
+    "close": 13980,
+    "rate": 15.346534653465346,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "054450",
+    "name": "텔레칩스",
+    "close": 9090,
+    "rate": 17.59379042690815,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "053580",
+    "name": "웹케시",
+    "close": 9810,
+    "rate": 19.634146341463417,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "0007C0",
+    "name": "아크릴",
+    "close": 14760,
+    "rate": 14.329976762199845,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  },
+  {
+    "code": "011330",
+    "name": "유니켐",
+    "close": 7130,
+    "rate": 8.19423368740516,
+    "match_type": "predictive",
+    "pattern": "양음양 v2 패턴 1 (눌림목)"
+  }
+]
